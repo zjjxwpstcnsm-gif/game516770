@@ -1,5 +1,336 @@
 [
   {
+    "id": "6ae08269e491a3d6d3dd",
+    "title": "Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also canceled",
+    "url": "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled",
+    "source": "PC Gamer",
+    "published_at": "2026-11-29T03:38:38+00:00",
+    "collected_at": "2026-11-29T15:30:28+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Make sense?",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "56cd9382cdb3b8410e9d",
+    "title": "Card Builder 1.2.5 — Tokens & Tags",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852994627",
+    "source": "Steam 官方公告",
+    "published_at": "2026-11-29T02:05:53+00:00",
+    "collected_at": "2026-11-29T15:30:25+08:00",
+    "game_ids": [
+      "steam-5122130"
+    ],
+    "category": "industry",
+    "summary": "Game tokensCreate a token deck alongside your card decks. Mix sizes in one token deck, use a shared back, or design a different back for each piece.Choose from 22 outline shapes or draw your own on the canvas. Use the grid, snapping, and millimetre measurements to place the edges.Export individual PNGs, a sprite atlas, or tokens for Tabletop Simulator. For print, lay out a PDF punch sheet and save matching SVG cut lines. Inline tags Put images, text, or numbers inside a text box. For example, li",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "422b564322dc8d23a8ea",
+    "title": "No, you won't be able to kill the alien in Alien Isolation 2: 'You can't escape, you can't kill it'",
+    "url": "https://www.pcgamer.com/games/horror/no-you-wont-be-able-to-kill-the-alien-in-alien-isolation-2-you-cant-escape-you-cant-kill-it",
+    "source": "PC Gamer",
+    "published_at": "2026-11-29T01:22:19+00:00",
+    "collected_at": "2026-11-29T15:30:28+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Making the alien despawn by glitching it through a wall doesn't count.",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "9a4768160ab3d5aa0245",
+    "title": "AlterMage v1.0.9",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852994311",
+    "source": "Steam 官方公告",
+    "published_at": "2026-11-28T22:27:51+00:00",
+    "collected_at": "2026-11-29T15:30:21+08:00",
+    "game_ids": [
+      "steam-4085920"
+    ],
+    "category": "industry",
+    "summary": "Hey all, Another small hotfix to address an issue with some levels not getting marked completed after collecting all the items. Apologies for the overly frequent updates, but please let me know if you face any issues, and I'll be happy to address them. Cheers!! - Justin Bug Fixes Resolved a race condition preventing levels from being marked completed on load",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "3432b82511d97769247b",
+    "title": "Rockstar knows GTA 6 players might 'reject' the morality system, but believes it 'changes what GTA can be'",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-knows-gta-6-players-might-reject-the-morality-system-but-believes-it-changes-what-gta-can-be",
+    "source": "PC Gamer",
+    "published_at": "2026-11-28T20:46:21+00:00",
+    "collected_at": "2026-11-29T15:30:28+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Rockstar North co-studio head Rob Nelson said it was designed for players who choose to engage with it.",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "848a8566f301565121b3",
+    "title": "GTA 6 money glitch earns you $1M in 5 minutes, but it's so easy it'll probably be fixed soon",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/new-gta-6-money-glitch-stash-bag-dupe",
+    "source": "PC Gamer",
+    "published_at": "2026-11-28T18:29:10+00:00",
+    "collected_at": "2026-11-29T15:30:28+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Try it while you can.",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "48206aa10187c890c5d2",
+    "title": "Every GTA game that never came to PC, ranked",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/every-gta-game-that-never-came-to-pc-ranked",
+    "source": "PC Gamer",
+    "published_at": "2026-11-28T18:00:00+00:00",
+    "collected_at": "2026-11-29T15:30:28+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "4K 120fps port of GTA 2 for Game Boy Color when?",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "d8ca55cc12588ada0f64",
+    "title": "This RTX 5070 gaming laptop just dropped in price again for Cyber Monday – Ryzen 7, 1 TB SSD, and 16 GB of DDR5",
+    "url": "https://www.pcgamer.com/hardware/gaming-laptops/forget-the-turkey-the-best-thing-on-your-plate-this-thanksgiving-is-this-rtx-5070-laptop-for-just-usd1-299",
+    "source": "PC Gamer",
+    "published_at": "2026-11-28T17:37:00+00:00",
+    "collected_at": "2026-11-27T03:09:58+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "It's actually cheaper now than it was over Black Friday.",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "b4ed73018de69529a77f",
+    "title": "Do you think 3-4 hour long MMO dungeons should make a comeback?",
+    "url": "https://www.pcgamer.com/games/mmo/do-you-think-3-4-hour-long-mmo-dungeons-should-make-a-comeback",
+    "source": "PC Gamer",
+    "published_at": "2026-11-28T17:00:00+00:00",
+    "collected_at": "2026-11-29T15:30:28+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "After 4 hours in Blackrock Depths, I'm not sure anymore.",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "02c0c7daec6151642e7d",
+    "title": "GTA 6 has successfully done what only one other game has ever managed: a good nightclub",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-has-successfully-done-what-only-one-other-game-has-ever-managed-a-good-nightclub",
+    "source": "PC Gamer",
+    "published_at": "2026-11-28T16:00:00+00:00",
+    "collected_at": "2026-11-29T15:30:28+08:00",
+    "game_ids": [
+      "steam-5537900"
+    ],
+    "category": "industry",
+    "summary": "I'm obsessed with Leonida's nightlife.",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "2eea79d9d034d551155a",
+    "title": "Queen's Domain review: The finest metroidvania ever made",
+    "url": "https://www.pcgamer.com/games/rpg/queens-domain-review",
+    "source": "PC Gamer",
+    "published_at": "2026-11-28T15:00:00+00:00",
+    "collected_at": "2026-11-29T15:30:28+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "50 hours, four endings, and 52 achievements of pure videogames.",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "d4a4b1143d2e04e5a6cf",
+    "title": "The Imagine Dragons capture-the-flag game, Last Flag, is one of the most innovative shooters of 2026 and deserved better",
+    "url": "https://www.pcgamer.com/games/third-person-shooter/the-imagine-dragons-capture-the-flag-game-last-flag-is-one-of-the-most-innovative-shooters-of-2026-and-deserved-better",
+    "source": "PC Gamer",
+    "published_at": "2026-11-28T15:00:00+00:00",
+    "collected_at": "2026-11-29T15:30:28+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Night Street Games' team-based shooter may not be perfect, but it is pretty clever.",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "29fc9a7950e501cc62e7",
+    "title": "Team Ninja producer says the Nioh studio uses AI 'to streamline certain workflows', but insists 'deciding how to craft the game and what makes it enjoyable must be done by humans'",
+    "url": "https://www.pcgamer.com/gaming-industry/game-development/team-ninja-producer-says-the-nioh-studio-uses-ai-to-streamline-certain-workflows-but-insists-deciding-how-to-craft-the-game-and-what-makes-it-enjoyable-must-be-done-by-humans",
+    "source": "PC Gamer",
+    "published_at": "2026-11-28T14:07:37+00:00",
+    "collected_at": "2026-11-29T15:30:28+08:00",
+    "game_ids": [
+      "steam-648800"
+    ],
+    "category": "industry",
+    "summary": "\"Using AI itself should never be the goal.\"",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "474278bede5952a38892",
+    "title": "A purported remake of The Simpsons: Hit & Run may have been scrapped, after a developer says their project was part of 'a gaggle of cancellations'",
+    "url": "https://www.pcgamer.com/gaming-industry/a-purported-remake-of-the-simpsons-hit-and-run-may-have-been-scrapped-after-a-developer-says-their-project-was-part-of-a-gaggle-of-cancellations",
+    "source": "PC Gamer",
+    "published_at": "2026-11-28T12:24:39+00:00",
+    "collected_at": "2026-11-29T15:30:28+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "\"If you don't make the game, you can't make the money.\"",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "973dccd755f0c9ff749a",
+    "title": "The cancelled Doom 4 was 'actually a fun game', according to a former id Software developer, but it had one big problem",
+    "url": "https://www.pcgamer.com/games/fps/the-cancelled-doom-4-was-actually-a-fun-game-according-to-a-former-id-software-developer-but-it-had-one-big-problem",
+    "source": "PC Gamer",
+    "published_at": "2026-11-28T10:52:25+00:00",
+    "collected_at": "2026-11-29T15:30:28+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "\"The problem is always that it's not Doom.\"",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "50fc91135c637d8160d7",
+    "title": "Cyber Monday gaming mouse deals 2026",
+    "url": "https://www.pcgamer.com/hardware/gaming-mice/cyber-monday-gaming-mouse-deals",
+    "source": "PC Gamer",
+    "published_at": "2026-11-28T10:10:17+00:00",
+    "collected_at": "2026-11-29T15:30:28+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "I'm done with Black Friday, bring on the Cyber Monday mouse deals!",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "a8f382569b86af441e2f",
+    "title": "The Eminence in Shadow: Phantom Echoes launches May 13, 2027",
+    "url": "https://www.gematsu.com/2026/11/the-eminence-in-shadow-phantom-echoes-launches-may-13-2027",
+    "source": "Gematsu",
+    "published_at": "2026-11-28T09:15:56+00:00",
+    "collected_at": "2026-11-29T15:30:27+08:00",
+    "game_ids": [],
+    "category": "release",
+    "summary": "Roguelite action game The Eminence in Shadow: Phantom Echoes will launch for PlayStation 5, Switch &hellip;",
+    "verification_status": "reported",
+    "credibility_score": 80,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
     "id": "bb0fef89ab0ae2a87ed9",
     "title": "Via Libera 0.12.2: you asked, we fixed it",
     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852992411",
@@ -9,6 +340,27 @@
     "game_ids": [],
     "category": "industry",
     "summary": "A faster first lesson: the recommended lesson is now \"Braking and stopping on the mark\": the train starts ready and moves within a minute. Cab preparation (the real procedure, about 15 minutes) becomes lesson two. Fast-forward made clear: every standing wait in the guide now says \"hold F6 to fast-forward\". Sky on OpenGL: PCs that start the game in compatibility graphics mode (older graphics cards) now show the sky. HUD delay fixed: after a gentle departure, the HUD could briefly show a false del",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "85a6ae7cc63667478ce9",
+    "title": "AlterMage v1.0.8",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852991859",
+    "source": "Steam 官方公告",
+    "published_at": "2026-11-28T01:12:56+00:00",
+    "collected_at": "2026-11-29T15:30:21+08:00",
+    "game_ids": [
+      "steam-4085920"
+    ],
+    "category": "industry",
+    "summary": "Hey all, Just pushing out a mini update with a couple fixes and adjustments. Hope everyone had a nice Thanksgiving! Cheers! Fix for levels with AlterStones sometimes not getting marked completed when all collectibles found (if this happened to you, simply return to the level and it will be marked completed if you already have everything there) Removed 26th memory core from Spirit Temple Moved some memory cores on Ravine level to better highlight boss room entrance",
     "verification_status": "verified",
     "credibility_score": 95,
     "limitations": [
@@ -186,6 +538,25 @@
       "仅使用公开订阅摘要，未存储网页全文"
     ],
     "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "9e14496b4360e091c019",
+    "title": "A Huge Thank You & Our First Post-Launch Update/Patch!",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852990268",
+    "source": "Steam 官方公告",
+    "published_at": "2026-11-27T16:13:39+00:00",
+    "collected_at": "2026-11-29T15:30:19+08:00",
+    "game_ids": [],
+    "category": "release",
+    "summary": "Hello Railrunners!It's been a little over a week since Australia Did It: End-of-the-World Railway Defense Business finally left the station, and what a journey it's been already!First and foremost, we want to say a massive THANK YOU to everyone who has supported the game since launch!From your Steam reviews and feedback to the strategies, ridiculous unit combinations, constant confused arguments and debates about why “Australia” is in the game’s title and discoveries you've been sharing with us,",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
     "summary_status": "source_excerpt",
     "summary_language": null
   },
@@ -643,7 +1014,7 @@
     "collected_at": "2026-11-27T03:09:58+08:00",
     "game_ids": [],
     "category": "industry",
-    "summary": "The big day is here, surely someone wants to give us a big ol' SSD deal...",
+    "summary": "Black Friday came and went... the were SSD deals, but now what? Cyber Monday, that's what.",
     "verification_status": "reported",
     "credibility_score": 75,
     "limitations": [
@@ -912,25 +1283,6 @@
     "game_ids": [],
     "category": "industry",
     "summary": "Grab the lotion.",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "d8ca55cc12588ada0f64",
-    "title": "Forget the turkey, the best thing on your plate this Thanksgiving is this RTX 5070 laptop for just $1,300",
-    "url": "https://www.pcgamer.com/hardware/gaming-laptops/forget-the-turkey-the-best-thing-on-your-plate-this-thanksgiving-is-this-rtx-5070-laptop-for-just-usd1-299",
-    "source": "PC Gamer",
-    "published_at": "2026-11-26T12:00:26+00:00",
-    "collected_at": "2026-11-27T03:09:58+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "And there's a 32 GB version for a tiny bit more.",
     "verification_status": "reported",
     "credibility_score": 75,
     "limitations": [
@@ -1711,6 +2063,27 @@
     "summary_language": null
   },
   {
+    "id": "49c1cd07192a3ef77c67",
+    "title": "AlterMage v1.0.7 - Swimming Bug Fixes and Tweaks",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852979995",
+    "source": "Steam 官方公告",
+    "published_at": "2026-11-25T06:43:35+00:00",
+    "collected_at": "2026-11-29T15:30:21+08:00",
+    "game_ids": [
+      "steam-4085920"
+    ],
+    "category": "industry",
+    "summary": "Hey all, this update is focused on improving and fixing various issues with swimming affecting some players. If you face any issues yourself, feel free to let me know and I'll get them addressed as soon as I can. Thanks! Updates Reduced health drain rate when drowning, and adjusted damage to trigger periodically to avoid hurt sound spam Bug Fixes Fix for slow swimming speed affecting some players Fix for energy and health draining too fast for some players when underwater or drowning",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
     "id": "a4e398a1d928f65f4443",
     "title": "Analyst estimates Call of Duty lost 44% of its players when GTA 6 came out, and unlike fans of its live-service competitors they've been slow to come back",
     "url": "https://www.pcgamer.com/gaming-industry/analyst-says-call-of-duty-lost-an-estimated-44-percent-of-its-players-when-gta-6-came-out-and-unlike-fans-of-its-live-service-competitors-theyve-been-slow-to-come-back",
@@ -1802,6 +2175,25 @@
       "仅使用公开订阅摘要，未存储网页全文"
     ],
     "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "ed86008dcfcc278ee2db",
+    "title": "Overfull Rack Fix",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852979305",
+    "source": "Steam 官方公告",
+    "published_at": "2026-11-25T01:01:20+00:00",
+    "collected_at": "2026-11-29T15:30:15+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Update – 25 November - Fixed cables pushing out through the sides and roof of very full racks. - Side panels now always go on, no matter how many cables a rack has. Existing saves are safe and will tidy themselves up on load.",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
     "summary_status": "source_excerpt",
     "summary_language": null
   },
@@ -2165,6 +2557,27 @@
       "仅使用公开订阅摘要，未存储网页全文"
     ],
     "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "e6048506e6fd5196a06b",
+    "title": "Maglev Driver 1.3",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110446915",
+    "source": "Steam 官方公告",
+    "published_at": "2026-11-24T16:38:19+00:00",
+    "collected_at": "2026-11-29T15:30:23+08:00",
+    "game_ids": [
+      "steam-5507480"
+    ],
+    "category": "industry",
+    "summary": "The Z0 now has a full passenger cabin, with a passenger view available when ATO is active. Stations detail pass: elevators and stairs to the concourse, and barriers at each end. AI trains now pull forward past the terminal platform at the end of their run instead of despawning. Fix: rice fields can no longer overlap roads.",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
     "summary_status": "source_excerpt",
     "summary_language": null
   },
@@ -3049,6 +3462,27 @@
     "summary_language": null
   },
   {
+    "id": "e7330e511177d64279bb",
+    "title": "Maglev Driver 1.2",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110441924",
+    "source": "Steam 官方公告",
+    "published_at": "2026-11-23T14:41:32+00:00",
+    "collected_at": "2026-11-29T15:30:23+08:00",
+    "game_ids": [
+      "steam-5507480"
+    ],
+    "category": "industry",
+    "summary": "Live road traffic: cars follow the roads, stop at signals and junctions, queue, and park More immersive cab view: gear lever, ATO switch, advisory displays and in-cab train door monitoring Fix: Overrunning an intermediate platform now counts as a missed stop instead of soft-locking the run Two new Steam achievements: complete a full Timetable run under ATO, and… find the secret",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
     "id": "4993d053ae83c6f8363a",
     "title": "Jensen Huang has been reinstated as Nvidia CEO: 'I take this responsibility with the greatest humility and renewed commitment'",
     "url": "https://www.pcgamer.com/hardware/graphics-cards/jensen-huang-has-been-reinstated-as-nvidia-ceo-i-take-this-responsibility-with-the-greatest-humility-and-renewed-commitment",
@@ -3279,6 +3713,27 @@
     "summary_language": null
   },
   {
+    "id": "7bf9ad40140d1c5f6cce",
+    "title": "AlterMage v1.0.5",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110440289",
+    "source": "Steam 官方公告",
+    "published_at": "2026-11-23T03:51:41+00:00",
+    "collected_at": "2026-11-29T15:30:21+08:00",
+    "game_ids": [
+      "steam-4085920"
+    ],
+    "category": "industry",
+    "summary": "Updates Added new endgame cut scenes and updated final terminal text Updated dialog for some endings Reduced Dark One attack speed and movement speed slightly 20% of attribute & element levels are now kept when entering new game plus Added a few more enemies to Initiation for new game plus New music added for big levels in fire region Updated look of Great Eye boss Bug Fixes Fix for Phylactery artifact not descending if Wind Serpent is defeated, but player leaves and returns to Wind Temple witho",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
     "id": "d4d23033cc8807a85392",
     "title": "This Week’s Japanese Game Releases: Azur Promilia, Expelled from Paradise: The Stellar Angel, more",
     "url": "https://www.gematsu.com/2026/11/this-weeks-japanese-game-releases-azur-promilia-expelled-from-paradise-the-stellar-angel-more",
@@ -3391,6 +3846,25 @@
       "仅使用公开订阅摘要，未存储网页全文"
     ],
     "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "cafaaf43982fba683922",
+    "title": "busy-room performance fix",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110439504",
+    "source": "Steam 官方公告",
+    "published_at": "2026-11-22T20:30:06+00:00",
+    "collected_at": "2026-11-29T15:30:15+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "- Fixed: the game froze for several seconds every time you seated a cable, used Auto-Dress or placed a trace, once a room was about half full. It was worst with lots of cables running between racks through the overhead tray. These actions are now close to instant. - Improved: smoother frame rate in busy rooms while carrying long cables and routing them along crowded trays. - Note: the first time you load an existing save after this update, it may take a little longer than usual while the game re",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
     "summary_status": "source_excerpt",
     "summary_language": null
   },
@@ -3581,6 +4055,27 @@
       "仅使用公开订阅摘要，未存储网页全文"
     ],
     "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "26961c856f1e3d9db065",
+    "title": "Maglev Driver 1.1.1",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110438715",
+    "source": "Steam 官方公告",
+    "published_at": "2026-11-22T15:10:08+00:00",
+    "collected_at": "2026-11-29T15:30:23+08:00",
+    "game_ids": [
+      "steam-5507480"
+    ],
+    "category": "industry",
+    "summary": "Alongside 1.1.0's dynamic soundtrack, ATO and driver-operated animated doors, the 1.1.1 polish patch adds: Replays Music now follows gameplay, and announcements play back. New Station Arrival and Station Departure events. Doors cam and an orbit camera at intermediate stops. Scenery Junctions with traffic lights, crossings and road signs. Curving side roads. Car parks with parked cars and turning circles at dead ends. Driveways and concrete aprons for every building. More detailed ground texture.",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
     "summary_status": "source_excerpt",
     "summary_language": null
   },
@@ -3811,6 +4306,27 @@
       "仅使用公开订阅摘要，未存储网页全文"
     ],
     "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "b6e93ae9e91a6c001c56",
+    "title": "Maglev Driver 1.1",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110437126",
+    "source": "Steam 官方公告",
+    "published_at": "2026-11-21T23:29:11+00:00",
+    "collected_at": "2026-11-29T15:30:23+08:00",
+    "game_ids": [
+      "steam-5507480"
+    ],
+    "category": "industry",
+    "summary": "Dynamic soundtrack Five original 90s-fusion tracks that follow your driving (Title, Rolling, Levitating, Dwell and Emergency) and crossfade as you go. ATO (Timetable mode) Press O and the train drives itself to the signals and onto the STOP marker. Any input takes back control, and emergencies are yours to handle. ATO legs aren't scored. Animated, driver-operated doors Open and close the doors yourself at every stop (D). They're animated, with platform-screen doors and a new Doors cam, and they ",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
     "summary_status": "source_excerpt",
     "summary_language": null
   },
@@ -4248,6 +4764,27 @@
     "game_ids": [],
     "category": "industry",
     "summary": "Hi, thanks for playing everyone :) Just pushed a small patch: Lower Star Death Tax. To make early game less punishing when losing on Shallows you now keep x5 more stars than before, and x2 on other boards. A bunch of crash fixes. Thanks for reporting the crashes, let us know if there are more! A few minor bug fixes. certain combos not counting Four Of A Kind, infinite stars from an easter egg, endings being skipped, and clicks going off after switching between fullscreen and windowed mid-run. 🫡",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "7c9c16ef870fdbf88557",
+    "title": "Card Builder 1.1.0 — Monsters & Effects",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110434510",
+    "source": "Steam 官方公告",
+    "published_at": "2026-11-21T03:22:11+00:00",
+    "collected_at": "2026-11-29T15:30:25+08:00",
+    "game_ids": [
+      "steam-5122130"
+    ],
+    "category": "industry",
+    "summary": "Card Builder 1.1.0 — Monsters & Effects 16 new monster assets, new text and object effects, and fixes for editing and export. Card Builder 1.1.0 adds The Story of Pixels: Monster Pack, new effects for your cards, and fixes for editing and export. 🎨 What's newMonster Pack — 8 monster illustrations and 8 matching portraits for private and commercial use in finished projects.Reflection, Mirror and Echo — use them on text, shapes and images. Negative spacing lets you bring reflections closer or over",
     "verification_status": "verified",
     "credibility_score": 95,
     "limitations": [
@@ -5622,6 +6159,27 @@
     "summary_language": null
   },
   {
+    "id": "f0fe724c8c1fb701023a",
+    "title": "AlterMage v1.0.4 - Quality of Life Improvements & Bug Fixes",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110429572",
+    "source": "Steam 官方公告",
+    "published_at": "2026-11-19T19:01:14+00:00",
+    "collected_at": "2026-11-29T15:30:21+08:00",
+    "game_ids": [
+      "steam-4085920"
+    ],
+    "category": "industry",
+    "summary": "Hey all, I'm continuing to address any major bugs or pain points for players as they come in. If you've run into any issues yourself, or would like to offer feedback to improve the game, feel free to share your feedback here, on the forums, or via the AlterMage social media! Cheers! Increased player’s base swim speed Buffed swim speed boost from blue robes Increased energy drain rate while underwater to compensate for speed boost Added additional switch in Wind Temple maze to allow players to es",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
     "id": "0dd13b6eff3966fe4b29",
     "title": "Update 1.2: the second week",
     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110429562",
@@ -6021,6 +6579,27 @@
     "summary_language": null
   },
   {
+    "id": "28f9660c675a9d305cef",
+    "title": "AlterMage v1.0.3 - Hotfix",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110428365",
+    "source": "Steam 官方公告",
+    "published_at": "2026-11-19T13:39:14+00:00",
+    "collected_at": "2026-11-29T15:30:21+08:00",
+    "game_ids": [
+      "steam-4085920"
+    ],
+    "category": "industry",
+    "summary": "Hey all, just another mini hot-fix here to address some post launch issues. If you run into any issues yourself, please reach out and I'll be happy to address them too. Cheers! Fix for lava on Forge level lowering without requiring both valves to be activated Reduced volume on a couple of lava animations",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
     "id": "c9d3150691d3b9b67925",
     "title": "OLED monitor shipments have doubled from last year, and all I can say is it's well deserved",
     "url": "https://www.pcgamer.com/hardware/gaming-monitors/oled-monitor-shipments-have-doubled-from-last-year-and-all-i-can-say-is-its-well-deserved",
@@ -6325,6 +6904,25 @@
     "summary_language": null
   },
   {
+    "id": "7a0758a137d69d8afc14",
+    "title": "Changes to Orders.",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110427148",
+    "source": "Steam 官方公告",
+    "published_at": "2026-11-19T05:35:25+00:00",
+    "collected_at": "2026-11-29T15:30:15+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Under the improved order system, you now have a requested switch and patch pairing requirement. This provides a sense of direction and keeps you moving while offering a stronger payout. As always, following orders is incentivized with the bonus but there is no enforcement and you can connect all the ports up however you wish and be as chaotic or tidy as you wish. Thank you to everyone who has played and left feedback",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
     "id": "3cc7e1759a686ac249b4",
     "title": "Ao Oni: The Horror of Blueberry Onsen Plus and Ao Oni 2 coming to PS5 on December 17",
     "url": "https://www.gematsu.com/2026/11/ao-oni-the-horror-of-blueberry-onsen-plus-and-ao-oni-2-coming-to-ps5-on-december-17",
@@ -6374,6 +6972,27 @@
     "game_ids": [],
     "category": "industry",
     "summary": "Fellow Greymanes, Here are the fixes and improvements that have been added this patch. Update ScheduleThe patch is rolling out across all platforms. Please refer to the Update section below to see the state of the patch for each platform. UpdateSteam (PC): Patch available now Steam (Mac): Patch available now Patch DetailsImproved the Inventory so that Treasure Maps, Wanted Posters, books, and similar items can now be examined directly from it.Select View Details > Examine in the Inventory to che",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "db3c8e244a6ce28e2fb2",
+    "title": "AlterMage v1.0.2 - Hotfix",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110427002",
+    "source": "Steam 官方公告",
+    "published_at": "2026-11-19T04:27:26+00:00",
+    "collected_at": "2026-11-29T15:30:21+08:00",
+    "game_ids": [
+      "steam-4085920"
+    ],
+    "category": "industry",
+    "summary": "Hey everyone, just pushing out a couple of quick bug fixes. If you run into any bugs or issues yourself, please let me know and I'll be happy to get them fixed. Cheers! Fixed issue with new game plus interactable not being accessible if after defeating the boss the player leaves the level and returns Fix for switch in Marshlands level not working, preventing progression to boss",
     "verification_status": "verified",
     "credibility_score": 95,
     "limitations": [
@@ -7211,6 +7830,25 @@
     "summary_language": null
   },
   {
+    "id": "7af2cbd32dca12c4e590",
+    "title": "v1.0.1 - Achievements fixed",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110425063",
+    "source": "Steam 官方公告",
+    "published_at": "2026-11-18T16:47:32+00:00",
+    "collected_at": "2026-11-29T15:30:17+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Achievements now unlock on Steam. Any achievements you already earned will unlock automatically the next time you play, so there's nothing to redo. Thanks to everyone who reported it!",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
     "id": "90b2893600b350e99d78",
     "title": "Chinese AI firms and 'other restricted entities' blocked from remotely accessing American AI chips, which I'm surprised wasn't already a thing",
     "url": "https://www.pcgamer.com/software/ai/chinese-ai-firms-and-other-restricted-entities-blocked-from-remotely-accessing-american-ai-chips-which-im-surprised-wasnt-already-a-thing",
@@ -7838,6 +8476,25 @@
     "summary_language": null
   },
   {
+    "id": "1b8845609fe80fa13d03",
+    "title": "Minor Balance and Tweaks.",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849458702695406",
+    "source": "Steam 官方公告",
+    "published_at": "2026-11-17T21:14:34+00:00",
+    "collected_at": "2026-11-29T15:30:15+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "PATCH NOTESNew player guidance- Your first work order now guides you step by step, with an arrow showing what to do next.- After your first order is paid, an arrow points you to the store.Work orders- Work orders now arrive in a random order from anywhere in the room.- To get them rack by rack as before, untick RANDOM ORDERS in Settings > Game.Thank you for playing and please continue to provide feedback via review or discussions.",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
     "id": "67af63dcd28022e79859",
     "title": "Tomb Raider developer makes fifth round of layoffs in less than 2 years",
     "url": "https://www.pcgamer.com/gaming-industry/tomb-raider-developer-makes-fifth-round-of-layoffs-in-less-than-2-years",
@@ -7929,6 +8586,46 @@
       "仅使用公开订阅摘要，未存储网页全文"
     ],
     "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "ea7154fe5ada20d1e518",
+    "title": "WE'RE FINALLY LIVE! Australia Did It Is OUT NOW!",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849458702694951",
+    "source": "Steam 官方公告",
+    "published_at": "2026-11-17T18:34:51+00:00",
+    "collected_at": "2026-11-29T15:30:19+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "After an unexpected detour, a few logistical complications, and considerably more waiting than anyone had planned, we're incredibly excited to finally say:THE TRAIN HAS LEFT THE STATION! A Slightly Delayed Departure...As many of you already know, our original November 10 launch was unexpectedly delayed while we waited for Steam to review and approve our release build.It certainly wasn't how we imagined launch week would go, and we know many of you were just as eager to jump into the game as we w",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "3dc81d107c8336e8734f",
+    "title": "AlterMage is Officially Released",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849458702694769",
+    "source": "Steam 官方公告",
+    "published_at": "2026-11-17T18:00:55+00:00",
+    "collected_at": "2026-11-29T15:30:21+08:00",
+    "game_ids": [
+      "steam-4085920"
+    ],
+    "category": "release",
+    "summary": "AlterMage has officially been released! Come get in on the spell-slinging, sword-swinging action! The game will have a launch discount of 30% through November 30th! Thank you to everyone who has shared AlterMage, engaged on socials and of course, purchased the game! Really, I couldn’t do it without you.I'm looking forward to seeing what spell combos everyone comes up with, and how they fare against the challenges in AlterMage! Don't forget to leave a review! Reviews help solo developers so much ",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
     "summary_status": "source_excerpt",
     "summary_language": null
   },
@@ -8893,6 +9590,27 @@
     "summary_language": null
   },
   {
+    "id": "0e00a327b96f10616afe",
+    "title": "AlterMage launches TOMORROW + 10k Wishlists",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849458702690847",
+    "source": "Steam 官方公告",
+    "published_at": "2026-11-16T18:30:44+00:00",
+    "collected_at": "2026-11-29T15:30:21+08:00",
+    "game_ids": [
+      "steam-4085920"
+    ],
+    "category": "release",
+    "summary": "We've hit 10k wishlists! This is such an achievement for a solo developer. I can't thank you enough for the support! There's only one day left until AlterMage launches! I’ll be streaming here on Steam at launch time, so come hang out and celebrate release day! It’s been quite the journey to get here and I'm excited to get the game into the hands of players!I'll be monitoring community discussions and social media post launch for any feedback - ready to tackle any launch day issues with a hotfix ",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
     "id": "9cac97a9b33c316a9631",
     "title": "Crazy Taxi: World Tour ‘Welcome to India’ trailer, screenshots",
     "url": "https://www.gematsu.com/2026/11/crazy-taxi-world-tour-welcome-to-india-trailer-screenshots",
@@ -9642,6 +10360,25 @@
       "仅使用公开订阅摘要，未存储网页全文"
     ],
     "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "07e67918a9c0d28abdbe",
+    "title": "2 Days Until Launch + Dev Interview",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849458702687351",
+    "source": "Steam 官方公告",
+    "published_at": "2026-11-15T21:00:16+00:00",
+    "collected_at": "2026-11-29T15:30:21+08:00",
+    "game_ids": [],
+    "category": "release",
+    "summary": "Greetings, mages!I really can’t believe that we’re just a couple days away from the AlterMage release! So what can you expect of the game’s length? A full playthrough of AlterMage is expected to take 15-30 hours depending on how much players choose to explore. Additionally, which one of the six elements you choose to start with and which paths you choose to take will greatly affect the player’s experience. If you’d like to learn a bit more about the game - I sat down with Heavy Weapon Games this",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
     "summary_status": "source_excerpt",
     "summary_language": null
   },
@@ -10524,6 +11261,25 @@
       "仅使用公开订阅摘要，未存储网页全文"
     ],
     "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "c8717ec8e31af420de58",
+    "title": "We're So Back!!!!",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849458702681867",
+    "source": "Steam 官方公告",
+    "published_at": "2026-11-14T00:02:44+00:00",
+    "collected_at": "2026-11-29T15:30:19+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "After some Steam Review Time Shenanigans, we're finally ready to launch Australia Did It! Build approved, and train track cleared. Now we just need a bit more time to get our engines warm again for y'all! So Australia Did It: End-of-the-World Railway Defense Business is releasing on the 17th of November!Thanks a lot for sticking with us throughout all of the launch delay drama. We super appreciate all of your continued support and we can't wait for you to finally get to check out the game. There",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
     "summary_status": "source_excerpt",
     "summary_language": null
   },
@@ -13233,6 +13989,25 @@
     "summary_language": null
   },
   {
+    "id": "3800e4f0521d626d9a2d",
+    "title": "Patiently gaming w/ developer Rami Ismail",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849192144180863",
+    "source": "Steam 官方公告",
+    "published_at": "2026-11-11T23:54:05+00:00",
+    "collected_at": "2026-11-29T15:30:19+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Australia Did It: End-of-the-World Railway Defense Business is… not released yet? Due to some delays on Steam’s backend, the game has not been made available yet on the store page. As soon as the build is verified, it will immediately launch! We’ll keep you posted once that happens. Thank you to all the people who have joined the Discord, and have expressed their excitement for ADI’s release, we’re just as eager to see that green “play” button on Steam. For now, check out developer Rami Ismail’s",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
     "id": "3c5a596d8a360d0687eb",
     "title": "After cracking down on 'cheat' mods in Helldivers 2 and taking another Steam review beating, Arrowhead plans hotfix that should allow harmless cosmetics",
     "url": "https://www.pcgamer.com/games/third-person-shooter/after-cracking-down-on-cheat-mods-in-helldivers-2-and-taking-another-steam-review-beating-arrowhead-plans-hotfix-that-should-allow-harmless-cosmetics",
@@ -14959,6 +15734,27 @@
       "仅使用公开订阅摘要，未存储网页全文"
     ],
     "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "4a353d87a0193d03db44",
+    "title": "AlterMage Arrives on November 17th!",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848664643360320",
+    "source": "Steam 官方公告",
+    "published_at": "2026-11-10T16:40:20+00:00",
+    "collected_at": "2026-11-29T15:30:21+08:00",
+    "game_ids": [
+      "steam-4085920"
+    ],
+    "category": "industry",
+    "summary": "Greetings mages! AlterMage is officially arriving on Tuesday, November 17th, 2026! It's been a wild journey over the last few years building the world of AlterMage, and it feels amazing to finally be nearing launch after such an arduous journey. Thanks so much to everyone who has helped to support the game so far by playing it, sharing it, and providing feedback! Seeing so much support for a tiny solo developed game like this has truly been fuel for my soul during the long nights and endless cof",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
     "summary_status": "source_excerpt",
     "summary_language": null
   },
@@ -22267,776 +23063,6 @@
     "game_ids": [],
     "category": "industry",
     "summary": "Last month was filled with an extensive release of games ranging from high octane racing to covert missions! Some big new releases included Castlevania: Belmont&#8217;s Curse, Phantom Blade Zero, Silver Pines, Call of Duty: Modern Warfare 4, and Ace Combat 8: Wings of Theve. Which game was your favorite? How does it work? At the end [&#8230;]",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "cf25de51e75a3bd81d03",
-    "title": "Castaway Diary: Portal to the Unknown Isles Early Access delayed to 2027",
-    "url": "https://www.gematsu.com/2026/11/castaway-diary-portal-to-the-unknown-isles-early-access-delayed-to-2027",
-    "source": "Gematsu",
-    "published_at": "2026-11-02T15:36:57+00:00",
-    "collected_at": "2026-11-03T14:50:55+08:00",
-    "game_ids": [],
-    "category": "delay",
-    "summary": "REMIMORY has delayed the Early Access version of &#8220;anime-style survival adventure&#8221; Castaway Diary: Portal to &hellip;",
-    "verification_status": "reported",
-    "credibility_score": 80,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "87d058e2ca2fea06d615",
-    "title": "Thief: The Dark Project Remastered launches December 3",
-    "url": "https://www.gematsu.com/2026/11/thief-the-dark-project-remastered-launches-december-3",
-    "source": "Gematsu",
-    "published_at": "2026-11-02T15:21:54+00:00",
-    "collected_at": "2026-11-03T14:50:55+08:00",
-    "game_ids": [],
-    "category": "release",
-    "summary": "Thief: The Dark Project Remastered, a modern revival of the 1998 classic from Looking Glass &hellip;",
-    "verification_status": "reported",
-    "credibility_score": 80,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "ba26b0ca839898283304",
-    "title": "PowerWash Simulator 2 DLC ‘Barbie Pack’ launches December 3",
-    "url": "https://www.gematsu.com/2026/11/powerwash-simulator-2-dlc-barbie-pack-launches-december-3",
-    "source": "Gematsu",
-    "published_at": "2026-11-02T15:05:14+00:00",
-    "collected_at": "2026-11-03T14:50:55+08:00",
-    "game_ids": [],
-    "category": "release",
-    "summary": "PowerWash Simulator 2 downloadable content &#8220;Barbie Pack&#8221; will launch on December 3 for $7.99 / &hellip;",
-    "verification_status": "reported",
-    "credibility_score": 80,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "927dca315661a0876c6c",
-    "title": "‘90s style sci-fi horror Derelikt launches Nov 13 on PS5",
-    "url": "https://blog.playstation.com/2026/11/02/90s-style-sci-fi-horror-derelikt-launches-nov-13-on-ps5",
-    "source": "PlayStation Blog",
-    "published_at": "2026-11-02T15:00:26+00:00",
-    "collected_at": "2026-11-03T14:50:54+08:00",
-    "game_ids": [],
-    "category": "release",
-    "summary": "Back in 1999, gaming was good. Games that were released late in the original PlayStation generation squeezed the last drop of performance out of the hardware, resulting in impressive visuals and all-time classics whose sequels we still play today. Fast forward 26 years and we’re excited to announce that our sci-fi horror game Derelikt will [&#8230;]",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "1de1b800a1c6c8a919ec",
-    "title": "🍦 2 weeks until Seaside Scoops! 🌊",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302248450",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-02T15:00:17+00:00",
-    "collected_at": "2026-11-21T01:54:51+08:00",
-    "game_ids": [
-      "steam-5408250"
-    ],
-    "category": "industry",
-    "summary": "Two weeks to go until Seaside Scoops opens its doors on Steam! 🎉The sea is right there, the sun is out, and your first customer already knows what they want. 😋Pick the cone or the cup, scoop the flavors, add a drizzle of sauce and a sprinkle of toppings, then hand it over. Everything is drag and drop, and every finished cone is small and satisfying. 🍨📅 Launch: November 16, 2026🏷️ 20% off during launch week!Add Seaside Scoops to your wishlist so you don't miss launch day! 🌟",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "e9c3d00a868ac019baf8",
-    "title": "Duck Side of the Moon coming to PS5 on November 17 alongside ‘Homegrown’ update",
-    "url": "https://www.gematsu.com/2026/11/duck-side-of-the-moon-coming-to-ps5-on-november-17-alongside-homegrown-update",
-    "source": "Gematsu",
-    "published_at": "2026-11-02T14:59:00+00:00",
-    "collected_at": "2026-11-03T14:50:55+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Starbrew Games will release a PlayStation 5 version of cozy adventure game Duck Side of &hellip;",
-    "verification_status": "reported",
-    "credibility_score": 80,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "bbbb583f0c8e223570ec",
-    "title": "Godzilla: Destroy All Monsters Melee Remastered fighter guide",
-    "url": "https://blog.playstation.com/2026/11/02/godzilla-destroy-all-monsters-melee-remastered-fighter-guide",
-    "source": "PlayStation Blog",
-    "published_at": "2026-11-02T14:01:16+00:00",
-    "collected_at": "2026-11-03T14:50:54+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "With its giant-sized fanbase, Godzilla: Destroy All Monsters Melee Remastered has plenty of players ready to get tooth, nail, and claw stuck into its PlayStation 5 release on November 3. Although it would be understandable that newcomers might feel a little intimidated choosing between 12 world crushing kaiju, each with their own stats, moveset, and [&#8230;]",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "47e19059d492cabc06c3",
-    "title": "After 500 hours in Monster Train 2, its final faction of bondage angels is teaching me new ways to win",
-    "url": "https://www.pcgamer.com/games/card-games/monster-train-2-the-punished-review",
-    "source": "PC Gamer",
-    "published_at": "2026-11-02T14:00:00+00:00",
-    "collected_at": "2026-11-03T14:50:55+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "The Punished, coming soon to the outstanding deckbuilder, draw their power from self-flagellation.",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "d451019f138b94edc1de",
-    "title": "🎉 Thank You for 6,000 Wishlists!",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302248233",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-02T13:56:38+00:00",
-    "collected_at": "2026-11-11T14:25:42+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "What an incredible milestone! I'm truly grateful to everyone who added my game to their wishlist, followed my development journey, shared it with others, and supported me along the way. Reaching 6,000 wishlists means so much to me. Seeing so many people excited about my game makes these final days before launch even more special. Just 7 days to go! I'm working hard to put the finishing touches on everything, and I can't wait for you to finally get your hands on the game. If you haven't wishliste",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "cc8cac43bb9c221ddfb7",
-    "title": "Farm & Feast is Coming to Early Access on November 11! 🎉",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302248228",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-02T13:55:13+00:00",
-    "collected_at": "2026-11-17T03:43:37+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Hi everyone! 👋We are incredibly excited to share that Farm & Feast will be launching in Early Access on November 11!We are really happy with where the game is today, but we realize there is still so much more we want to add to it. We ultimately decided on Early Access because it gives us the chance to make Farm & Feast a much deeper and richer experience. Ever since our playtests, staying in touch with the community and shaping the game based on your feedback has been an absolutely amazing and e",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "882cf0354f352b13de44",
-    "title": "Ray tracing memory usage could be reduced by up to 90% thanks to 'most significant' DirectX update",
-    "url": "https://www.pcgamer.com/hardware/memory/ray-tracing-memory-usage-could-be-reduced-by-up-to-90-percent-thanks-to-most-significant-directx-update",
-    "source": "PC Gamer",
-    "published_at": "2026-11-02T13:38:24+00:00",
-    "collected_at": "2026-11-03T14:50:55+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Potentially getting much more out of existing hardware is nothing to sniff at.",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "794dc7ec5c4aa0fbbb4d",
-    "title": "Arc Raiders devs used a music sample 'from a piano in Chernobyl' that someone had discovered in the Forbidden Zone",
-    "url": "https://www.pcgamer.com/games/third-person-shooter/arc-raiders-devs-have-used-a-music-sample-from-a-piano-in-chernobyl-that-someone-had-discovered-in-the-forbidden-zone",
-    "source": "PC Gamer",
-    "published_at": "2026-11-02T13:35:31+00:00",
-    "collected_at": "2026-11-03T14:50:55+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "\"A lot of the sounds in the game are quite unique.\"",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "a8319ba03cf039820fb0",
-    "title": "Valve's Steam Frame has taken a spot in the top ten most popular VR headsets on Steam",
-    "url": "https://www.pcgamer.com/hardware/vr-hardware/valves-steam-frame-has-taken-a-spot-in-the-top-ten-most-popular-vr-headsets-on-steam",
-    "source": "PC Gamer",
-    "published_at": "2026-11-02T13:26:24+00:00",
-    "collected_at": "2026-11-03T14:50:55+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "The Quest 3 still holds a significant lead, though.",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "7d8032a69e4782ee8f25",
-    "title": "Final Fantasy 14: Evercold's story will have a faster tempo, with worldbuilding in side quests, says Yoshi-P—but I'm not sure that was the problem with Dawntrail",
-    "url": "https://www.pcgamer.com/games/mmo/final-fantasy-14-evercolds-story-will-have-a-faster-tempo-with-worldbuilding-in-side-quests-says-yoshi-p-but-im-not-sure-that-was-the-problem-with-dawntrail",
-    "source": "PC Gamer",
-    "published_at": "2026-11-02T11:53:51+00:00",
-    "collected_at": "2026-11-03T14:50:55+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "\"We are putting in serious consideration on the sense of tempo.\"",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "824d7ba8875e0ee36996",
-    "title": "20 years of PlayStation Store – devs share the great games that surprised them most",
-    "url": "https://blog.playstation.com/2026/11/02/20-years-of-playstation-store-devs-share-the-great-games-that-surprised-them-most",
-    "source": "PlayStation Blog",
-    "published_at": "2026-11-02T11:01:50+00:00",
-    "collected_at": "2026-11-02T19:35:58+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "For 20 years, PlayStation Store has connected players with games of all shapes and sizes, from blockbuster adventures to indie delights and everything in between. To mark the occasion, we asked developers from PlayStation Studios and third-party studios to reflect on a great game from the past 20 years that caught them by surprise. Not [&#8230;]",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "c255a8b9242d160e6194",
-    "title": "Goats and Shrubs is Out Now!",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302247729",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-02T10:57:54+00:00",
-    "collected_at": "2026-11-03T14:50:52+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Welcome to your own Topiary! We are proud to announce Goats and Shrubs: Desktop Topiary is officially available on Steam.Let’s build your own topiary and invite goats to manage them!What’s new?* More topiary blocks available (creativity needs more blocks! ⚒️)* New goat varieties* New seasonal themes * Lofi radio to help you relax * Topiary decorations * More fashion items for the goats* Various language options This game was made for you to have some relaxing time while you work hard on your com",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "cd8dc49efb5ebd3b8279",
-    "title": "Replay Value: Second Hand Games is OUT NOW! 💿🦆",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302247694",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-02T10:44:47+00:00",
-    "collected_at": "2026-11-02T19:35:55+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Hey everyone! It’s time to flip the sign to OPEN. Replay Value: Second Hand Games is here! Start with a small second-hand game store and make it your own. Buy used games, negotiate with colorful customers, restore forgotten finds, and turn a good deal into your next shop upgrade. https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3683940/37cc6085cedf170a81b1d51f4023890aaa3786a8/ss_37cc6085cedf170a81b1d51f4023890aaa3786a8.1920x1080.jpg?t=1793612445 Your cozy 2000s second hand game",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "e7712ebc9c8bbb7cc857",
-    "title": "Kart League Manager Is Out Now",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302247638",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-02T10:25:36+00:00",
-    "collected_at": "2026-11-04T01:11:30+08:00",
-    "game_ids": [
-      "steam-5345280"
-    ],
-    "category": "industry",
-    "summary": "Hello, this is FlowDot. Kart League Manager is now fully released. Thank you to everyone who played the demo and shared feedback. The Legend of the Kart Manager Managers don't drive. Scout and develop your drivers, pick the tracks through bans and picks, set the formation and the karts, and the drivers take it from there. In 4v4 team races full of bumping and shoving, one call from the manager decides the result. New in the Full Version New karts: Missile and Magnet, replacing Shadow and Armor E",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "4b3b8212c3b609b35052",
-    "title": "Lead Your Defenders Against the Hordes!",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302247473",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-02T09:10:59+00:00",
-    "collected_at": "2026-11-02T18:29:06+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Lords, thanks for your patience! Legend of Defenders is now officially released! Enjoy a pure single-player experience with no microtransactions. Turn on Auto Battle anytime, let the game run in the background, or use the Boss Key to hide the window and play on the sly while you work. You can also freely combine Heroes, Turrets, and the Cannons, take on Rift Raid Bosses, and push for higher waves. We've also prepared a free Halloween Castle Skin DLC to give your Castle a festive makeover! If you",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "2aaa3a0c51ac4f502308",
-    "title": "[NYANGDOM] Officially Released Today! 🎉 (10% Launch Discount)",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302247466",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-02T09:09:14+00:00",
-    "collected_at": "2026-11-02T18:29:16+08:00",
-    "game_ids": [],
-    "category": "release",
-    "summary": "Hello everyone.We are thrilled to announce that \\ is officially released on Steam! 🎉 Thank you all for your incredible patience and support. To celebrate our launch, a special **10% launch discount** is live from today through November 10. Key Features Random Summons & Synergy:Summon random cat heroes, manage your resources wisely, and stack matching units to maximize your defensive power. Strategic Placement:Adapt on the fly as endless waves of monsters try to break through your lines.We'd love",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "9ea532ecb79951235c05",
-    "title": "Clicker Astro Planet 2 is Out Now on Steam!",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302247460",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-02T09:05:52+00:00",
-    "collected_at": "2026-11-02T18:29:08+08:00",
-    "game_ids": [
-      "steam-4620670"
-    ],
-    "category": "industry",
-    "summary": "Click, collect energy, and prestige your way through space. Unlock new mechanics, experiment with different strategies, and progress faster.The full version features a deeper progression system compared to the demo, offline progress, and plenty of ways to play — actively or passively.Play now:Discord - https://discord.gg/UKUY9zsVaThanks for the support!",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "19f585cf129a5fff00be",
-    "title": "Improved Visibility for Quest and Help Buttons",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302247441",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-02T08:55:43+00:00",
-    "collected_at": "2026-11-02T18:29:16+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Enhanced the \"breathing\" animation effect for better visual feedback. Updated font colors to improve overall readability and visibility.",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "58326c78ef400ff75026",
-    "title": "70,000 Wishlists & Only 4 Days Until Launch! 🎉",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302247434",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-02T08:52:04+00:00",
-    "collected_at": "2026-11-11T01:10:42+08:00",
-    "game_ids": [],
-    "category": "release",
-    "summary": "We just hit 70,000 wishlists! 🥳Honestly, we are completely blown away. When we started building Clean Start, we could only dream of seeing this kind of excitement and support. Hitting 70,000 right before launch is huge, and every single wishlist, follow, and comment means the absolute world to our small team.🚨 4 DAYS UNTIL LAUNCH! 🚨We are counting down those days now and we are so excited but we also want to hear from you! 👇 What was your favorite moment or feature in the demo?Was it getting a r",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "181ed5c4434ff0b38b29",
-    "title": "[School-Wide Announcement] Worst Class Ever Demo Is Coming to an End",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302247428",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-02T08:49:30+00:00",
-    "collected_at": "2026-11-10T15:21:59+08:00",
-    "game_ids": [],
-    "category": "demo",
-    "summary": "Dear Teachers and Students,Ding-ding-ding! Class is over!The Demo for Worst Class Ever will soon conclude its run and be officially taken down on November 3.Since the Demo launched, we've received an incredible amount of support from players! During Steam Next Fest, the game ranked #1 in player count, with over 600,000 players having played the Demo! A huge thank-you to everyone who joined the class and got up to all kinds of mischief, as well as all the teachers who tried their best to keep thi",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "346feccb04f6c11340d4",
-    "title": "Goats and Shrubs on Steam Deck and Steam Machine",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302247420",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-02T08:46:03+00:00",
-    "collected_at": "2026-11-03T14:50:52+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Hey there topiarists with Steam Deck and Steam Machine!Did you know that our Goats and Shrubs works great on the Steam hardware?As we wait for the official compatibility review, we just wanted to let you know ahead of time.So invite your goats to your Steam Deck to follow you everywhere, or even to your Steam Machine to make your living room shrub cozy 🌳😎🌳You're the GOAT,Luka Works🐐",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "5f41c539e068c8db91e2",
-    "title": "1.0 Is Out Now - Early Access Comes To An End!!",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302247410",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-02T08:41:45+00:00",
-    "collected_at": "2026-11-02T18:29:10+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Hello Collectors!Card Collection Simulator is officially out of Early Access! Thank you to everyone who has opened packs, reported bugs and shared feedback with us over the last year. Patch 1.0 is our biggest update ever. It finishes the full 1 to 50 journey and adds the core features our players have been asking for. Here is everything that's new. Card Collection Simulator 1.0Major ChangesReworked the entire Convention layout. The convention is now four big sections that are larger and more int",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "757bd340ea0b325e91de",
-    "title": "Incremental Traffic now available!",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302247149",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-02T06:52:23+00:00",
-    "collected_at": "2026-11-02T18:29:18+08:00",
-    "game_ids": [
-      "steam-5475960"
-    ],
-    "category": "industry",
-    "summary": "Hi folks,time to press the scary button on my end, Release!I hope you'll like the game! Let me know if trucks are misbehaving, framerate unexpectedly drops or what you wish the game would do or do differently.I haven't planned to make this a \"live service\" game, but I'll make sure it runs fine for most people. If a lot of people want to play it I might also do content patches, who knows :)- Rischer Kriebl",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "1f8a7e1fba4a3821e135",
-    "title": "The HeroQuest board game is coming to Steam with a quest editor and multiplayer",
-    "url": "https://www.pcgamer.com/games/board-games/the-heroquest-board-game-is-coming-to-steam-with-a-quest-editor-and-multiplayer",
-    "source": "PC Gamer",
-    "published_at": "2026-11-02T04:12:30+00:00",
-    "collected_at": "2026-11-02T18:26:01+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "The best thing about HeroQuest...",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "a4d62b122e8dea124de0",
-    "title": "Nagoshi Studio shuts down",
-    "url": "https://www.gematsu.com/2026/11/nagoshi-studio-shuts-down",
-    "source": "Gematsu",
-    "published_at": "2026-11-02T03:16:59+00:00",
-    "collected_at": "2026-11-02T18:25:57+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Nagoshi Studio, the Shinjuku, Tokyo-based developer founded by Yakuza series creator Toshiro Nagoshi under NetEase &hellip;",
-    "verification_status": "reported",
-    "credibility_score": 80,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "2fe9f04fa92e299ca836",
-    "title": "Over 1000 Wishlists!",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302246800",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-02T03:16:04+00:00",
-    "collected_at": "2026-11-21T15:11:54+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Hey there, We're happy to share that over the Steam Next Fest we reached over 1000 wishlists! Thank you all for showing interest in our weird little game all about pure unadulterated progress.Our game releases in just one week and we're quite excited for it, hope you are too!Warm regards,Team Waku Waku",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "5d59a014359670533a37",
-    "title": "Price Announcement & A Sneak Peek at the Full Version",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302246766",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-02T03:00:34+00:00",
-    "collected_at": "2026-11-10T15:21:56+08:00",
-    "game_ids": [],
-    "category": "announcement",
-    "summary": "The price of the full version of Annihilated has been set at $16.99 USD.To celebrate the launch, the game will be 10% off for the first two weeks after release. We’re also planning a bundle sale with an additional discount when you buy the game together with the soundtrack!The full version is scheduled to launch on November 10 at around 12:00 AM PST / 8:00 AM GMT / 9:00 AM CET / 5:00 PM JST. Today, we’d like to give you a small taste of what the full version has in store!Over 100 itemsAcross the",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "3b04a04ac12334094755",
-    "title": "Phantom Blade Zero sales top four million in 72 hours",
-    "url": "https://www.gematsu.com/2026/11/phantom-blade-zero-sales-top-four-million-in-72-hours",
-    "source": "Gematsu",
-    "published_at": "2026-11-02T02:59:03+00:00",
-    "collected_at": "2026-11-02T18:25:57+08:00",
-    "game_ids": [
-      "phantom-blade-zero"
-    ],
-    "category": "sales",
-    "summary": "Total sales for Wuxia action RPG Phantom Blade Zero have surpassed four million units in &hellip;",
-    "verification_status": "reported",
-    "credibility_score": 80,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "a1c079bedc683157737e",
-    "title": "Footage of what sure looks like a Persona 1 remake has leaked",
-    "url": "https://www.pcgamer.com/games/rpg/footage-of-what-sure-looks-like-a-persona-1-remake-has-leaked",
-    "source": "PC Gamer",
-    "published_at": "2026-11-02T02:06:50+00:00",
-    "collected_at": "2026-11-02T18:26:01+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Is that you, Boy With Earring?",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "df56504c6383afd99662",
-    "title": "Obsidian's Josh Sawyer on RPG cities: 'Compared to a dungeon, generally speaking, a town is 4x the expense per square foot'",
-    "url": "https://www.pcgamer.com/games/rpg/obsidians-josh-sawyer-on-rpg-cities-compared-to-a-dungeon-generally-speaking-a-town-is-4x-the-expense-per-square-foot",
-    "source": "PC Gamer",
-    "published_at": "2026-11-02T01:39:58+00:00",
-    "collected_at": "2026-11-02T18:26:01+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "It's these freaking zoning laws, man.",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "de305819ed4aed0e0406",
-    "title": "Here's one bit of good news for Mass Effect: modders are bringing the multiplayer mode to Mass Effect Legendary Edition",
-    "url": "https://www.pcgamer.com/games/mass-effect/heres-one-bit-of-good-news-for-mass-effect-modders-are-bringing-the-multiplayer-mode-to-mass-effect-legendary-edition",
-    "source": "PC Gamer",
-    "published_at": "2026-11-02T01:19:58+00:00",
-    "collected_at": "2026-11-02T18:26:01+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "\"Enemies still active, stay alert.\"",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "4b5ff6aad9019f978262",
-    "title": "The Leviathan Is Coming! Just 5 Days Until Release!",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302246498",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-02T00:35:00+00:00",
-    "collected_at": "2026-11-14T14:26:56+08:00",
-    "game_ids": [],
-    "category": "release",
-    "summary": "Steam Next Fest and Scream Fest are almost over, and today evening we'll be taking down the Leviathan: Rhino demo. With just a few days left until launch, we wanted to share some news and take a quick look back at how things went! {STEAM_CLAN_IMAGE}/46258469/fbf0e49b6d14d4ddf8b298ac9ee380eee318cf1d.png Around 1,800 players tried the demo during the festivals, and 80 of them took the time to fill out our feedback form. The median playtime was 21 minutes. These are fairly modest numbers, but we we",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "ecd7c6cbf0a0bf1716d8",
-    "title": "Hot Fixes & Patch Notes",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302245906",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-01T19:40:23+00:00",
-    "collected_at": "2026-11-02T18:29:00+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Don't see the update yet? Restart Steam and it will download right away. Nomad Drive – Early Access Update 1.0.1 Thank you for all the reports since launch! This update is mostly about multiplayer for players on slow or long-distance connections, plus a batch of fixes. Multiplayer & Connection Much less lag after joining a game. When you joined, the host used to send the paint, rust and dirt of every vehicle and part all at once. On slower connections this could push ping to extreme values. Thes",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "35838be1e789ca99aea1",
-    "title": "Jagex partnered with a RuneScape-inspired idle game to turn the sequel into an official spinoff",
-    "url": "https://www.pcgamer.com/games/rpg/jagex-partnered-with-a-runescape-inspired-idle-game-to-turn-the-sequel-into-an-official-spinoff",
-    "source": "PC Gamer",
-    "published_at": "2026-11-01T18:41:29+00:00",
-    "collected_at": "2026-11-02T18:26:01+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Melvor Idle 2 has gained a subtitle: A RuneScape Adventure.",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "9186403033e326f885ec",
-    "title": "Demo v1.70: clearer hints, redrawn cutscenes and polish",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302245663",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-01T18:17:33+00:00",
-    "collected_at": "2026-11-26T16:22:09+08:00",
-    "game_ids": [],
-    "category": "demo",
-    "summary": "Demo v1.70 focuses on polish and small details. Thanks to everyone who reported issues, especially in our QQ group and Steam Discussions! What's new More to discover in the Codex and Roster: The Codex's \"Where the Bones Come From\" page now has its illustrations in place. Each group of soul generals in the Roster has new lines of verse, revealed when the relevant page is unlocked. Clearer warnings and dialogue: Poison near the lamps now has a faint green haze and a clear warning when it poisons y",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "bf5fff34276cabbc11c0",
-    "title": "October 2026 Update",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302245651",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-01T18:11:27+00:00",
-    "collected_at": "2026-11-24T05:34:06+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Hi everyone! I have some exciting news to share with you... Expedition RAVN-3 will be releasing on November 16, 2026! With that in mind, this will be the last monthly update. Well, at least pre-release. Let's dive into what's changed.Methane BiomeThe methane biome has received some attention in the form of 13 new rooms. On top of this, a couple of secrets have been added.StrengthWhile there are multiple ways to manage your strength, mainly through light sources and coffee, it felt like something",
     "verification_status": "verified",
     "credibility_score": 95,
     "limitations": [
