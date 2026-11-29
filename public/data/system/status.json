@@ -1,15 +1,15 @@
 {
   "status": "partial_failure",
-  "generated_at": "2026-11-29T15:30:52+08:00",
+  "generated_at": "2026-11-30T04:47:54+08:00",
   "last_success_at": null,
-  "last_partial_success_at": "2026-11-29T15:30:52+08:00",
+  "last_partial_success_at": "2026-11-30T04:47:54+08:00",
   "source_status": [
     {
       "id": "steam_discovery",
       "name": "Steam 动态游戏发现",
       "status": "ok",
       "records": 23,
-      "checked_at": "2026-11-29T15:30:13+08:00",
+      "checked_at": "2026-11-30T04:47:10+08:00",
       "url": "https://store.steampowered.com/api/featuredcategories",
       "error": null
     },
@@ -17,8 +17,8 @@
       "id": "steam_news",
       "name": "Steam 官方公告",
       "status": "ok",
-      "checked_at": "2026-11-29T15:30:27+08:00",
-      "records": 56,
+      "checked_at": "2026-11-30T04:47:24+08:00",
+      "records": 24,
       "url": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/",
       "error": null
     },
@@ -26,7 +26,7 @@
       "id": "playstation",
       "name": "PlayStation Blog",
       "status": "ok",
-      "checked_at": "2026-11-29T15:30:27+08:00",
+      "checked_at": "2026-11-30T04:47:24+08:00",
       "records": 10,
       "url": "https://blog.playstation.com/feed/",
       "error": null
@@ -35,7 +35,7 @@
       "id": "gematsu",
       "name": "Gematsu",
       "status": "ok",
-      "checked_at": "2026-11-29T15:30:27+08:00",
+      "checked_at": "2026-11-30T04:47:24+08:00",
       "records": 20,
       "url": "https://www.gematsu.com/feed",
       "error": null
@@ -44,7 +44,7 @@
       "id": "pcgamer",
       "name": "PC Gamer",
       "status": "ok",
-      "checked_at": "2026-11-29T15:30:28+08:00",
+      "checked_at": "2026-11-30T04:47:25+08:00",
       "records": 40,
       "url": "https://www.pcgamer.com/rss/",
       "error": null
@@ -53,7 +53,7 @@
       "id": "steam_details_2358720",
       "name": "黑神话：悟空 官方日期",
       "status": "ok",
-      "checked_at": "2026-11-29T15:30:13+08:00",
+      "checked_at": "2026-11-30T04:47:09+08:00",
       "records": 1,
       "url": "https://store.steampowered.com/app/2358720/",
       "error": null
@@ -62,106 +62,16 @@
       "id": "steam_reviews_2358720",
       "name": "黑神话：悟空 评价数据",
       "status": "error",
-      "checked_at": "2026-11-29T15:30:13+08:00",
+      "checked_at": "2026-11-30T04:47:09+08:00",
       "records": 0,
       "url": "https://store.steampowered.com/appreviews/2358720",
-      "error": "JSONDecodeError"
-    },
-    {
-      "id": "steam_details_5318160",
-      "name": "Cable Management Simulator 官方日期",
-      "status": "ok",
-      "checked_at": "2026-11-29T15:30:13+08:00",
-      "records": 1,
-      "url": "https://store.steampowered.com/app/5318160/",
-      "error": null
-    },
-    {
-      "id": "steam_reviews_5318160",
-      "name": "Cable Management Simulator 评价数据",
-      "status": "error",
-      "checked_at": "2026-11-29T15:30:13+08:00",
-      "records": 0,
-      "url": "https://store.steampowered.com/appreviews/5318160",
-      "error": "JSONDecodeError"
-    },
-    {
-      "id": "steam_details_4994180",
-      "name": "Packs To Riches 官方日期",
-      "status": "ok",
-      "checked_at": "2026-11-29T15:30:13+08:00",
-      "records": 1,
-      "url": "https://store.steampowered.com/app/4994180/",
-      "error": null
-    },
-    {
-      "id": "steam_reviews_4994180",
-      "name": "Packs To Riches 评价数据",
-      "status": "error",
-      "checked_at": "2026-11-29T15:30:13+08:00",
-      "records": 0,
-      "url": "https://store.steampowered.com/appreviews/4994180",
-      "error": "JSONDecodeError"
-    },
-    {
-      "id": "steam_details_2396130",
-      "name": "Australia Did It: End-of-the-World Railway Defense Business 官方日期",
-      "status": "ok",
-      "checked_at": "2026-11-29T15:30:13+08:00",
-      "records": 1,
-      "url": "https://store.steampowered.com/app/2396130/",
-      "error": null
-    },
-    {
-      "id": "steam_reviews_2396130",
-      "name": "Australia Did It: End-of-the-World Railway Defense Business 评价数据",
-      "status": "error",
-      "checked_at": "2026-11-29T15:30:13+08:00",
-      "records": 0,
-      "url": "https://store.steampowered.com/appreviews/2396130",
-      "error": "JSONDecodeError"
-    },
-    {
-      "id": "steam_details_4085920",
-      "name": "AlterMage 官方日期",
-      "status": "ok",
-      "checked_at": "2026-11-29T15:30:13+08:00",
-      "records": 1,
-      "url": "https://store.steampowered.com/app/4085920/",
-      "error": null
-    },
-    {
-      "id": "steam_reviews_4085920",
-      "name": "AlterMage 评价数据",
-      "status": "error",
-      "checked_at": "2026-11-29T15:30:13+08:00",
-      "records": 0,
-      "url": "https://store.steampowered.com/appreviews/4085920",
-      "error": "JSONDecodeError"
-    },
-    {
-      "id": "steam_details_5507480",
-      "name": "Maglev Driver 官方日期",
-      "status": "ok",
-      "checked_at": "2026-11-29T15:30:13+08:00",
-      "records": 1,
-      "url": "https://store.steampowered.com/app/5507480/",
-      "error": null
-    },
-    {
-      "id": "steam_reviews_5507480",
-      "name": "Maglev Driver 评价数据",
-      "status": "error",
-      "checked_at": "2026-11-29T15:30:13+08:00",
-      "records": 0,
-      "url": "https://store.steampowered.com/appreviews/5507480",
       "error": "JSONDecodeError"
     },
     {
       "id": "steam_details_5122130",
       "name": "Card Builder 官方日期",
       "status": "ok",
-      "checked_at": "2026-11-29T15:30:13+08:00",
+      "checked_at": "2026-11-30T04:47:09+08:00",
       "records": 1,
       "url": "https://store.steampowered.com/app/5122130/",
       "error": null
@@ -170,7 +80,7 @@
       "id": "steam_reviews_5122130",
       "name": "Card Builder 评价数据",
       "status": "error",
-      "checked_at": "2026-11-29T15:30:13+08:00",
+      "checked_at": "2026-11-30T04:47:09+08:00",
       "records": 0,
       "url": "https://store.steampowered.com/appreviews/5122130",
       "error": "JSONDecodeError"
@@ -179,7 +89,7 @@
       "id": "steam_details_4879790",
       "name": "Grit & Greed 官方日期",
       "status": "ok",
-      "checked_at": "2026-11-29T15:30:13+08:00",
+      "checked_at": "2026-11-30T04:47:09+08:00",
       "records": 1,
       "url": "https://store.steampowered.com/app/4879790/",
       "error": null
@@ -188,16 +98,106 @@
       "id": "steam_reviews_4879790",
       "name": "Grit & Greed 评价数据",
       "status": "error",
-      "checked_at": "2026-11-29T15:30:13+08:00",
+      "checked_at": "2026-11-30T04:47:09+08:00",
       "records": 0,
       "url": "https://store.steampowered.com/appreviews/4879790",
+      "error": "JSONDecodeError"
+    },
+    {
+      "id": "steam_details_5649970",
+      "name": "The Old Circle: Ecos da Masmorra Demo 官方日期",
+      "status": "error",
+      "checked_at": "2026-11-30T04:47:09+08:00",
+      "records": 0,
+      "url": "https://store.steampowered.com/app/5649970/",
+      "error": "ValueError"
+    },
+    {
+      "id": "steam_reviews_5649970",
+      "name": "The Old Circle: Ecos da Masmorra Demo 评价数据",
+      "status": "error",
+      "checked_at": "2026-11-30T04:47:09+08:00",
+      "records": 0,
+      "url": "https://store.steampowered.com/appreviews/5649970",
+      "error": "JSONDecodeError"
+    },
+    {
+      "id": "steam_details_5518050",
+      "name": "Find The ZTA VI CD 官方日期",
+      "status": "ok",
+      "checked_at": "2026-11-30T04:47:09+08:00",
+      "records": 1,
+      "url": "https://store.steampowered.com/app/5518050/",
+      "error": null
+    },
+    {
+      "id": "steam_reviews_5518050",
+      "name": "Find The ZTA VI CD 评价数据",
+      "status": "error",
+      "checked_at": "2026-11-30T04:47:09+08:00",
+      "records": 0,
+      "url": "https://store.steampowered.com/appreviews/5518050",
+      "error": "JSONDecodeError"
+    },
+    {
+      "id": "steam_details_5531610",
+      "name": "GBald 官方日期",
+      "status": "ok",
+      "checked_at": "2026-11-30T04:47:09+08:00",
+      "records": 1,
+      "url": "https://store.steampowered.com/app/5531610/",
+      "error": null
+    },
+    {
+      "id": "steam_reviews_5531610",
+      "name": "GBald 评价数据",
+      "status": "error",
+      "checked_at": "2026-11-30T04:47:09+08:00",
+      "records": 0,
+      "url": "https://store.steampowered.com/appreviews/5531610",
+      "error": "JSONDecodeError"
+    },
+    {
+      "id": "steam_details_5374070",
+      "name": "The Last Gas Station: Winter Resort 官方日期",
+      "status": "error",
+      "checked_at": "2026-11-30T04:47:09+08:00",
+      "records": 0,
+      "url": "https://store.steampowered.com/app/5374070/",
+      "error": "ValueError"
+    },
+    {
+      "id": "steam_reviews_5374070",
+      "name": "The Last Gas Station: Winter Resort 评价数据",
+      "status": "error",
+      "checked_at": "2026-11-30T04:47:09+08:00",
+      "records": 0,
+      "url": "https://store.steampowered.com/appreviews/5374070",
+      "error": "JSONDecodeError"
+    },
+    {
+      "id": "steam_details_5224030",
+      "name": "FROG IS CRIME 官方日期",
+      "status": "ok",
+      "checked_at": "2026-11-30T04:47:09+08:00",
+      "records": 1,
+      "url": "https://store.steampowered.com/app/5224030/",
+      "error": null
+    },
+    {
+      "id": "steam_reviews_5224030",
+      "name": "FROG IS CRIME 评价数据",
+      "status": "error",
+      "checked_at": "2026-11-30T04:47:09+08:00",
+      "records": 0,
+      "url": "https://store.steampowered.com/appreviews/5224030",
       "error": "JSONDecodeError"
     },
     {
       "id": "benchmark",
       "name": "沪深300市场对照",
       "status": "ok",
-      "checked_at": "2026-11-29T15:30:45+08:00",
+      "checked_at": "2026-11-30T04:47:48+08:00",
       "records": 945,
       "url": "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_data=/CN_MarketDataService.getKLineData",
       "error": null
@@ -206,7 +206,7 @@
       "id": "holdings_516770",
       "name": "游戏ETF华泰柏瑞持仓",
       "status": "ok",
-      "checked_at": "2026-11-29T15:30:49+08:00",
+      "checked_at": "2026-11-30T04:47:51+08:00",
       "records": 15,
       "url": "https://fundf10.eastmoney.com/ccmx_516770.html",
       "error": null
@@ -215,16 +215,16 @@
       "id": "prices_516770",
       "name": "游戏ETF华泰柏瑞行情",
       "status": "ok",
-      "checked_at": "2026-11-29T15:30:13+08:00",
+      "checked_at": "2026-11-30T04:47:09+08:00",
       "records": 945,
-      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.516770&klt=101&fqt=0&beg=20230101&end=20500101",
-      "error": null
+      "url": "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_data=/CN_MarketDataService.getKLineData?symbol=sh516770&scale=240&ma=no&datalen=1023",
+      "error": "Eastmoney: RemoteProtocolError"
     },
     {
       "id": "holdings_159869",
       "name": "游戏ETF华夏持仓",
       "status": "ok",
-      "checked_at": "2026-11-29T15:30:51+08:00",
+      "checked_at": "2026-11-30T04:47:52+08:00",
       "records": 10,
       "url": "https://fundf10.eastmoney.com/ccmx_159869.html",
       "error": null
@@ -233,16 +233,16 @@
       "id": "prices_159869",
       "name": "游戏ETF华夏行情",
       "status": "ok",
-      "checked_at": "2026-11-29T15:30:13+08:00",
+      "checked_at": "2026-11-30T04:47:09+08:00",
       "records": 945,
-      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.159869&klt=101&fqt=0&beg=20230101&end=20500101",
-      "error": null
+      "url": "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_data=/CN_MarketDataService.getKLineData?symbol=sz159869&scale=240&ma=no&datalen=1023",
+      "error": "Eastmoney: RemoteProtocolError"
     },
     {
       "id": "holdings_516010",
       "name": "游戏ETF国泰持仓",
       "status": "ok",
-      "checked_at": "2026-11-29T15:30:52+08:00",
+      "checked_at": "2026-11-30T04:47:54+08:00",
       "records": 28,
       "url": "https://fundf10.eastmoney.com/ccmx_516010.html",
       "error": null
@@ -251,10 +251,10 @@
       "id": "prices_516010",
       "name": "游戏ETF国泰行情",
       "status": "ok",
-      "checked_at": "2026-11-29T15:30:13+08:00",
+      "checked_at": "2026-11-30T04:47:09+08:00",
       "records": 945,
-      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.516010&klt=101&fqt=0&beg=20230101&end=20500101",
-      "error": null
+      "url": "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_data=/CN_MarketDataService.getKLineData?symbol=sh516010&scale=240&ma=no&datalen=1023",
+      "error": "Eastmoney: RemoteProtocolError"
     }
   ],
   "strategy_version": "1.0.0-heuristic",
@@ -274,6 +274,6 @@
   "latest_market_date": "2026-11-27",
   "market_calendar_status": "已核验 2026 年上交所休市表；跨年及缺失应完成交易日时暂停判断",
   "build_status": "production_build_passed",
-  "build_commit": "d87e95144ad17e88a408f69c9cba5bfb5af67128",
-  "build_run_url": "https://github.com/zjjxwpstcnsm-gif/game516770/actions/runs/46238244935"
+  "build_commit": "ab532d3ec8d682eb0ebbc0bd2a4631ac7316c175",
+  "build_run_url": "https://github.com/zjjxwpstcnsm-gif/game516770/actions/runs/46308394641"
 }

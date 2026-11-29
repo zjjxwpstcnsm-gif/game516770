@@ -20,7 +20,7 @@
     "steam_display_release_date": "2024-08-19",
     "release_date_precision": "day",
     "release_source": "https://store.steampowered.com/app/2358720/",
-    "release_checked_at": "2026-11-29T15:30:13+08:00",
+    "release_checked_at": "2026-11-30T04:47:09+08:00",
     "release_coming_soon": false,
     "heat_evidence": {
       "review_count": null,
@@ -423,7 +423,7 @@
     "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
     "investment_relation": "无明确关联",
     "discovery_source": "https://store.steampowered.com/api/featuredcategories",
-    "discovered_at": "2026-11-29T15:30:13+08:00",
+    "discovered_at": "2026-11-30T04:47:10+08:00",
     "heat_evidence": {
       "review_count": null,
       "positive_ratio": null,
@@ -591,7 +591,7 @@
     "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
     "investment_relation": "无明确关联",
     "discovery_source": "https://store.steampowered.com/api/featuredcategories",
-    "discovered_at": "2026-11-29T15:30:13+08:00",
+    "discovered_at": "2026-11-30T04:47:10+08:00",
     "release_date_raw": "2025 年 3 月 4 日",
     "steam_display_release_date": "2025-03-04",
     "release_date_precision": "day",
@@ -18765,7 +18765,7 @@
     "steam_display_release_date": "2026-11-17",
     "release_date_precision": "day",
     "release_source": "https://store.steampowered.com/app/5122130/",
-    "release_checked_at": "2026-11-29T15:30:13+08:00",
+    "release_checked_at": "2026-11-30T04:47:09+08:00",
     "release_coming_soon": false
   },
   {
@@ -18807,7 +18807,7 @@
     "steam_display_release_date": null,
     "release_date_precision": "unknown",
     "release_source": "https://store.steampowered.com/app/4879790/",
-    "release_checked_at": "2026-11-29T15:30:13+08:00",
+    "release_checked_at": "2026-11-30T04:47:09+08:00",
     "release_coming_soon": true
   },
   {
@@ -18852,8 +18852,8 @@
     "aliases": [
       "Find The ZTA VI CD"
     ],
-    "developer": null,
-    "publisher": null,
+    "developer": "Mumenta ",
+    "publisher": "Mumenta",
     "official_url": "https://store.steampowered.com/app/5518050/",
     "steam_app_id": 5518050,
     "heat_grade": "B",
@@ -18880,7 +18880,13 @@
         "review_count",
         "media_coverage"
       ]
-    }
+    },
+    "release_date_raw": "2026 年 11 月 18 日",
+    "steam_display_release_date": "2026-11-18",
+    "release_date_precision": "day",
+    "release_source": "https://store.steampowered.com/app/5518050/",
+    "release_checked_at": "2026-11-30T04:47:09+08:00",
+    "release_coming_soon": false
   },
   {
     "id": "steam-5531610",
@@ -18888,8 +18894,8 @@
     "aliases": [
       "GBald"
     ],
-    "developer": null,
-    "publisher": null,
+    "developer": "Podliva Entertaiment",
+    "publisher": "Terrabyte Games",
     "official_url": "https://store.steampowered.com/app/5531610/",
     "steam_app_id": 5531610,
     "heat_grade": "B",
@@ -18916,7 +18922,13 @@
         "review_count",
         "media_coverage"
       ]
-    }
+    },
+    "release_date_raw": "2026 年 11 月 25 日",
+    "steam_display_release_date": "2026-11-25",
+    "release_date_precision": "day",
+    "release_source": "https://store.steampowered.com/app/5531610/",
+    "release_checked_at": "2026-11-30T04:47:09+08:00",
+    "release_coming_soon": false
   },
   {
     "id": "steam-5374070",
@@ -18960,8 +18972,8 @@
     "aliases": [
       "FROG IS CRIME"
     ],
-    "developer": null,
-    "publisher": null,
+    "developer": "ANTENNA GAMES",
+    "publisher": "ANTENNA GAMES",
     "official_url": "https://store.steampowered.com/app/5224030/",
     "steam_app_id": 5224030,
     "heat_grade": "B",
@@ -18988,7 +19000,13 @@
         "review_count",
         "media_coverage"
       ]
-    }
+    },
+    "release_date_raw": "2026 年 11 月 18 日",
+    "steam_display_release_date": "2026-11-18",
+    "release_date_precision": "day",
+    "release_source": "https://store.steampowered.com/app/5224030/",
+    "release_checked_at": "2026-11-30T04:47:09+08:00",
+    "release_coming_soon": false
   },
   {
     "id": "steam-3755770",
@@ -21411,7 +21429,7 @@
     "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
     "investment_relation": "无明确关联",
     "discovery_source": "https://store.steampowered.com/api/featuredcategories",
-    "discovered_at": "2026-11-29T15:30:13+08:00",
+    "discovered_at": "2026-11-30T04:47:10+08:00",
     "heat_evidence": {
       "review_count": null,
       "positive_ratio": null,
@@ -24773,7 +24791,7 @@
     "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
     "investment_relation": "无明确关联",
     "discovery_source": "https://store.steampowered.com/api/featuredcategories",
-    "discovered_at": "2026-11-29T15:30:13+08:00",
+    "discovered_at": "2026-11-30T04:47:10+08:00",
     "heat_evidence": {
       "review_count": null,
       "positive_ratio": null,
@@ -25386,7 +25404,7 @@
     "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
     "investment_relation": "无明确关联",
     "discovery_source": "https://store.steampowered.com/api/featuredcategories",
-    "discovered_at": "2026-11-29T15:30:13+08:00",
+    "discovered_at": "2026-11-30T04:47:10+08:00",
     "heat_evidence": {
       "review_count": null,
       "positive_ratio": null,
@@ -25422,7 +25440,7 @@
     "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
     "investment_relation": "无明确关联",
     "discovery_source": "https://store.steampowered.com/api/featuredcategories",
-    "discovered_at": "2026-11-29T15:30:13+08:00",
+    "discovered_at": "2026-11-30T04:47:10+08:00",
     "heat_evidence": {
       "review_count": null,
       "positive_ratio": null,
@@ -29106,7 +29124,7 @@
     "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
     "investment_relation": "无明确关联",
     "discovery_source": "https://store.steampowered.com/api/featuredcategories",
-    "discovered_at": "2026-11-29T15:30:13+08:00",
+    "discovered_at": "2026-11-30T04:47:10+08:00",
     "heat_evidence": {
       "review_count": null,
       "positive_ratio": null,
@@ -30222,7 +30240,7 @@
     "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
     "investment_relation": "无明确关联",
     "discovery_source": "https://store.steampowered.com/api/featuredcategories",
-    "discovered_at": "2026-11-29T15:30:13+08:00",
+    "discovered_at": "2026-11-30T04:47:10+08:00",
     "heat_evidence": {
       "review_count": null,
       "positive_ratio": null,
@@ -30258,7 +30276,7 @@
     "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
     "investment_relation": "无明确关联",
     "discovery_source": "https://store.steampowered.com/api/featuredcategories",
-    "discovered_at": "2026-11-29T15:30:13+08:00",
+    "discovered_at": "2026-11-30T04:47:10+08:00",
     "heat_evidence": {
       "review_count": null,
       "positive_ratio": null,
@@ -30654,7 +30672,7 @@
     "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
     "investment_relation": "无明确关联",
     "discovery_source": "https://store.steampowered.com/api/featuredcategories",
-    "discovered_at": "2026-11-29T15:30:13+08:00",
+    "discovered_at": "2026-11-30T04:47:10+08:00",
     "heat_evidence": {
       "review_count": null,
       "positive_ratio": null,
@@ -30690,7 +30708,7 @@
     "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
     "investment_relation": "无明确关联",
     "discovery_source": "https://store.steampowered.com/api/featuredcategories",
-    "discovered_at": "2026-11-29T15:30:13+08:00",
+    "discovered_at": "2026-11-30T04:47:10+08:00",
     "heat_evidence": {
       "review_count": null,
       "positive_ratio": null,
@@ -30726,7 +30744,7 @@
     "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
     "investment_relation": "无明确关联",
     "discovery_source": "https://store.steampowered.com/api/featuredcategories",
-    "discovered_at": "2026-11-29T15:30:13+08:00",
+    "discovered_at": "2026-11-30T04:47:10+08:00",
     "heat_evidence": {
       "review_count": null,
       "positive_ratio": null,
@@ -31015,6 +31033,402 @@
     "investment_relation": "无明确关联",
     "discovery_source": "https://store.steampowered.com/api/featuredcategories",
     "discovered_at": "2026-11-29T15:30:13+08:00",
+    "heat_evidence": {
+      "review_count": null,
+      "positive_ratio": null,
+      "media_publishers": [],
+      "verified_sales": null,
+      "review_source": null,
+      "review_as_of": null,
+      "sales_source": null,
+      "components": {
+        "review_scale": 0,
+        "media_breadth": 0,
+        "verified_sales": 0
+      },
+      "missing": [
+        "verified_sales",
+        "review_count",
+        "media_coverage"
+      ]
+    }
+  },
+  {
+    "id": "steam-5534070",
+    "name": "Winx Club - Moonlight Quest: Bloom Cardix Transformation Skin",
+    "aliases": [
+      "Winx Club - Moonlight Quest: Bloom Cardix Transformation Skin"
+    ],
+    "developer": null,
+    "publisher": null,
+    "official_url": "https://store.steampowered.com/app/5534070/",
+    "steam_app_id": 5534070,
+    "heat_grade": "B",
+    "heat_score": null,
+    "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+    "investment_relation": "无明确关联",
+    "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+    "discovered_at": "2026-11-30T04:47:10+08:00",
+    "heat_evidence": {
+      "review_count": null,
+      "positive_ratio": null,
+      "media_publishers": [],
+      "verified_sales": null,
+      "review_source": null,
+      "review_as_of": null,
+      "sales_source": null,
+      "components": {
+        "review_scale": 0,
+        "media_breadth": 0,
+        "verified_sales": 0
+      },
+      "missing": [
+        "verified_sales",
+        "review_count",
+        "media_coverage"
+      ]
+    }
+  },
+  {
+    "id": "steam-5189950",
+    "name": "Winx Club - Moonlight Quest",
+    "aliases": [
+      "Winx Club - Moonlight Quest"
+    ],
+    "developer": null,
+    "publisher": null,
+    "official_url": "https://store.steampowered.com/app/5189950/",
+    "steam_app_id": 5189950,
+    "heat_grade": "B",
+    "heat_score": null,
+    "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+    "investment_relation": "无明确关联",
+    "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+    "discovered_at": "2026-11-30T04:47:10+08:00",
+    "heat_evidence": {
+      "review_count": null,
+      "positive_ratio": null,
+      "media_publishers": [],
+      "verified_sales": null,
+      "review_source": null,
+      "review_as_of": null,
+      "sales_source": null,
+      "components": {
+        "review_scale": 0,
+        "media_breadth": 0,
+        "verified_sales": 0
+      },
+      "missing": [
+        "verified_sales",
+        "review_count",
+        "media_coverage"
+      ]
+    }
+  },
+  {
+    "id": "steam-5513330",
+    "name": "Jester`s Anger",
+    "aliases": [
+      "Jester`s Anger"
+    ],
+    "developer": null,
+    "publisher": null,
+    "official_url": "https://store.steampowered.com/app/5513330/",
+    "steam_app_id": 5513330,
+    "heat_grade": "B",
+    "heat_score": null,
+    "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+    "investment_relation": "无明确关联",
+    "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+    "discovered_at": "2026-11-30T04:47:10+08:00",
+    "heat_evidence": {
+      "review_count": null,
+      "positive_ratio": null,
+      "media_publishers": [],
+      "verified_sales": null,
+      "review_source": null,
+      "review_as_of": null,
+      "sales_source": null,
+      "components": {
+        "review_scale": 0,
+        "media_breadth": 0,
+        "verified_sales": 0
+      },
+      "missing": [
+        "verified_sales",
+        "review_count",
+        "media_coverage"
+      ]
+    }
+  },
+  {
+    "id": "steam-4136150",
+    "name": "Caster Crew",
+    "aliases": [
+      "Caster Crew"
+    ],
+    "developer": null,
+    "publisher": null,
+    "official_url": "https://store.steampowered.com/app/4136150/",
+    "steam_app_id": 4136150,
+    "heat_grade": "B",
+    "heat_score": null,
+    "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+    "investment_relation": "无明确关联",
+    "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+    "discovered_at": "2026-11-30T04:47:10+08:00",
+    "heat_evidence": {
+      "review_count": null,
+      "positive_ratio": null,
+      "media_publishers": [],
+      "verified_sales": null,
+      "review_source": null,
+      "review_as_of": null,
+      "sales_source": null,
+      "components": {
+        "review_scale": 0,
+        "media_breadth": 0,
+        "verified_sales": 0
+      },
+      "missing": [
+        "verified_sales",
+        "review_count",
+        "media_coverage"
+      ]
+    }
+  },
+  {
+    "id": "steam-5116920",
+    "name": "Pixel Sky Waystation",
+    "aliases": [
+      "Pixel Sky Waystation"
+    ],
+    "developer": null,
+    "publisher": null,
+    "official_url": "https://store.steampowered.com/app/5116920/",
+    "steam_app_id": 5116920,
+    "heat_grade": "B",
+    "heat_score": null,
+    "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+    "investment_relation": "无明确关联",
+    "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+    "discovered_at": "2026-11-30T04:47:10+08:00",
+    "heat_evidence": {
+      "review_count": null,
+      "positive_ratio": null,
+      "media_publishers": [],
+      "verified_sales": null,
+      "review_source": null,
+      "review_as_of": null,
+      "sales_source": null,
+      "components": {
+        "review_scale": 0,
+        "media_breadth": 0,
+        "verified_sales": 0
+      },
+      "missing": [
+        "verified_sales",
+        "review_count",
+        "media_coverage"
+      ]
+    }
+  },
+  {
+    "id": "steam-5439690",
+    "name": "Sternenreich",
+    "aliases": [
+      "Sternenreich"
+    ],
+    "developer": null,
+    "publisher": null,
+    "official_url": "https://store.steampowered.com/app/5439690/",
+    "steam_app_id": 5439690,
+    "heat_grade": "B",
+    "heat_score": null,
+    "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+    "investment_relation": "无明确关联",
+    "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+    "discovered_at": "2026-11-30T04:47:10+08:00",
+    "heat_evidence": {
+      "review_count": null,
+      "positive_ratio": null,
+      "media_publishers": [],
+      "verified_sales": null,
+      "review_source": null,
+      "review_as_of": null,
+      "sales_source": null,
+      "components": {
+        "review_scale": 0,
+        "media_breadth": 0,
+        "verified_sales": 0
+      },
+      "missing": [
+        "verified_sales",
+        "review_count",
+        "media_coverage"
+      ]
+    }
+  },
+  {
+    "id": "steam-5311780",
+    "name": "ABLATION",
+    "aliases": [
+      "ABLATION"
+    ],
+    "developer": null,
+    "publisher": null,
+    "official_url": "https://store.steampowered.com/app/5311780/",
+    "steam_app_id": 5311780,
+    "heat_grade": "B",
+    "heat_score": null,
+    "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+    "investment_relation": "无明确关联",
+    "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+    "discovered_at": "2026-11-30T04:47:10+08:00",
+    "heat_evidence": {
+      "review_count": null,
+      "positive_ratio": null,
+      "media_publishers": [],
+      "verified_sales": null,
+      "review_source": null,
+      "review_as_of": null,
+      "sales_source": null,
+      "components": {
+        "review_scale": 0,
+        "media_breadth": 0,
+        "verified_sales": 0
+      },
+      "missing": [
+        "verified_sales",
+        "review_count",
+        "media_coverage"
+      ]
+    }
+  },
+  {
+    "id": "steam-5298480",
+    "name": "Ignite: The Ritual",
+    "aliases": [
+      "Ignite: The Ritual"
+    ],
+    "developer": null,
+    "publisher": null,
+    "official_url": "https://store.steampowered.com/app/5298480/",
+    "steam_app_id": 5298480,
+    "heat_grade": "B",
+    "heat_score": null,
+    "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+    "investment_relation": "无明确关联",
+    "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+    "discovered_at": "2026-11-30T04:47:10+08:00",
+    "heat_evidence": {
+      "review_count": null,
+      "positive_ratio": null,
+      "media_publishers": [],
+      "verified_sales": null,
+      "review_source": null,
+      "review_as_of": null,
+      "sales_source": null,
+      "components": {
+        "review_scale": 0,
+        "media_breadth": 0,
+        "verified_sales": 0
+      },
+      "missing": [
+        "verified_sales",
+        "review_count",
+        "media_coverage"
+      ]
+    }
+  },
+  {
+    "id": "steam-590660",
+    "name": "Shop Tycoon The Boss",
+    "aliases": [
+      "Shop Tycoon The Boss"
+    ],
+    "developer": null,
+    "publisher": null,
+    "official_url": "https://store.steampowered.com/app/590660/",
+    "steam_app_id": 590660,
+    "heat_grade": "B",
+    "heat_score": null,
+    "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+    "investment_relation": "无明确关联",
+    "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+    "discovered_at": "2026-11-30T04:47:10+08:00",
+    "heat_evidence": {
+      "review_count": null,
+      "positive_ratio": null,
+      "media_publishers": [],
+      "verified_sales": null,
+      "review_source": null,
+      "review_as_of": null,
+      "sales_source": null,
+      "components": {
+        "review_scale": 0,
+        "media_breadth": 0,
+        "verified_sales": 0
+      },
+      "missing": [
+        "verified_sales",
+        "review_count",
+        "media_coverage"
+      ]
+    }
+  },
+  {
+    "id": "steam-4881420",
+    "name": "En Garde Gambit",
+    "aliases": [
+      "En Garde Gambit"
+    ],
+    "developer": null,
+    "publisher": null,
+    "official_url": "https://store.steampowered.com/app/4881420/",
+    "steam_app_id": 4881420,
+    "heat_grade": "B",
+    "heat_score": null,
+    "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+    "investment_relation": "无明确关联",
+    "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+    "discovered_at": "2026-11-30T04:47:10+08:00",
+    "heat_evidence": {
+      "review_count": null,
+      "positive_ratio": null,
+      "media_publishers": [],
+      "verified_sales": null,
+      "review_source": null,
+      "review_as_of": null,
+      "sales_source": null,
+      "components": {
+        "review_scale": 0,
+        "media_breadth": 0,
+        "verified_sales": 0
+      },
+      "missing": [
+        "verified_sales",
+        "review_count",
+        "media_coverage"
+      ]
+    }
+  },
+  {
+    "id": "steam-5535350",
+    "name": "FORGE",
+    "aliases": [
+      "FORGE"
+    ],
+    "developer": null,
+    "publisher": null,
+    "official_url": "https://store.steampowered.com/app/5535350/",
+    "steam_app_id": 5535350,
+    "heat_grade": "B",
+    "heat_score": null,
+    "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+    "investment_relation": "无明确关联",
+    "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+    "discovered_at": "2026-11-30T04:47:10+08:00",
     "heat_evidence": {
       "review_count": null,
       "positive_ratio": null,
