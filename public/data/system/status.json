@@ -1,15 +1,15 @@
 {
   "status": "partial_failure",
-  "generated_at": "2026-11-30T16:28:00+08:00",
+  "generated_at": "2026-12-01T06:45:09+08:00",
   "last_success_at": null,
-  "last_partial_success_at": "2026-11-30T16:28:00+08:00",
+  "last_partial_success_at": "2026-12-01T06:45:09+08:00",
   "source_status": [
     {
       "id": "steam_discovery",
       "name": "Steam 动态游戏发现",
       "status": "ok",
       "records": 23,
-      "checked_at": "2026-11-30T16:27:05+08:00",
+      "checked_at": "2026-12-01T06:44:31+08:00",
       "url": "https://store.steampowered.com/api/featuredcategories",
       "error": null
     },
@@ -17,8 +17,8 @@
       "id": "steam_news",
       "name": "Steam 官方公告",
       "status": "ok",
-      "checked_at": "2026-11-30T16:27:19+08:00",
-      "records": 39,
+      "checked_at": "2026-12-01T06:44:45+08:00",
+      "records": 50,
       "url": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/",
       "error": null
     },
@@ -26,7 +26,7 @@
       "id": "playstation",
       "name": "PlayStation Blog",
       "status": "ok",
-      "checked_at": "2026-11-30T16:27:19+08:00",
+      "checked_at": "2026-12-01T06:44:45+08:00",
       "records": 10,
       "url": "https://blog.playstation.com/feed/",
       "error": null
@@ -35,7 +35,7 @@
       "id": "gematsu",
       "name": "Gematsu",
       "status": "ok",
-      "checked_at": "2026-11-30T16:27:20+08:00",
+      "checked_at": "2026-12-01T06:44:46+08:00",
       "records": 20,
       "url": "https://www.gematsu.com/feed",
       "error": null
@@ -44,7 +44,7 @@
       "id": "pcgamer",
       "name": "PC Gamer",
       "status": "ok",
-      "checked_at": "2026-11-30T16:27:21+08:00",
+      "checked_at": "2026-12-01T06:44:46+08:00",
       "records": 40,
       "url": "https://www.pcgamer.com/rss/",
       "error": null
@@ -53,7 +53,7 @@
       "id": "steam_details_2358720",
       "name": "黑神话：悟空 官方日期",
       "status": "ok",
-      "checked_at": "2026-11-30T16:27:04+08:00",
+      "checked_at": "2026-12-01T06:44:30+08:00",
       "records": 1,
       "url": "https://store.steampowered.com/app/2358720/",
       "error": null
@@ -62,151 +62,151 @@
       "id": "steam_reviews_2358720",
       "name": "黑神话：悟空 评价数据",
       "status": "error",
-      "checked_at": "2026-11-30T16:27:04+08:00",
+      "checked_at": "2026-12-01T06:44:30+08:00",
       "records": 0,
       "url": "https://store.steampowered.com/appreviews/2358720",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_2521670",
-      "name": "Escape The Charon 官方日期",
+      "id": "steam_details_4992440",
+      "name": "One Gun Army 官方日期",
       "status": "ok",
-      "checked_at": "2026-11-30T16:27:04+08:00",
+      "checked_at": "2026-12-01T06:44:30+08:00",
       "records": 1,
-      "url": "https://store.steampowered.com/app/2521670/",
+      "url": "https://store.steampowered.com/app/4992440/",
       "error": null
     },
     {
-      "id": "steam_reviews_2521670",
-      "name": "Escape The Charon 评价数据",
+      "id": "steam_reviews_4992440",
+      "name": "One Gun Army 评价数据",
       "status": "error",
-      "checked_at": "2026-11-30T16:27:04+08:00",
+      "checked_at": "2026-12-01T06:44:30+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/2521670",
+      "url": "https://store.steampowered.com/appreviews/4992440",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_4714230",
-      "name": "My Galaxy Buddy 官方日期",
+      "id": "steam_details_5457250",
+      "name": "南氏公司 官方日期",
       "status": "ok",
-      "checked_at": "2026-11-30T16:27:04+08:00",
+      "checked_at": "2026-12-01T06:44:30+08:00",
       "records": 1,
-      "url": "https://store.steampowered.com/app/4714230/",
+      "url": "https://store.steampowered.com/app/5457250/",
       "error": null
     },
     {
-      "id": "steam_reviews_4714230",
-      "name": "My Galaxy Buddy 评价数据",
+      "id": "steam_reviews_5457250",
+      "name": "南氏公司 评价数据",
       "status": "error",
-      "checked_at": "2026-11-30T16:27:04+08:00",
+      "checked_at": "2026-12-01T06:44:30+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/4714230",
+      "url": "https://store.steampowered.com/appreviews/5457250",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_5398560",
-      "name": "Iron Reactor 官方日期",
+      "id": "steam_details_4809140",
+      "name": "迷家 mygohome 官方日期",
       "status": "ok",
-      "checked_at": "2026-11-30T16:27:04+08:00",
+      "checked_at": "2026-12-01T06:44:30+08:00",
       "records": 1,
-      "url": "https://store.steampowered.com/app/5398560/",
+      "url": "https://store.steampowered.com/app/4809140/",
       "error": null
     },
     {
-      "id": "steam_reviews_5398560",
-      "name": "Iron Reactor 评价数据",
+      "id": "steam_reviews_4809140",
+      "name": "迷家 mygohome 评价数据",
       "status": "error",
-      "checked_at": "2026-11-30T16:27:04+08:00",
+      "checked_at": "2026-12-01T06:44:30+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/5398560",
+      "url": "https://store.steampowered.com/appreviews/4809140",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_5198430",
-      "name": "物归原处 官方日期",
+      "id": "steam_details_5381000",
+      "name": "白雪公主与矮人奴隶 官方日期",
       "status": "ok",
-      "checked_at": "2026-11-30T16:27:04+08:00",
+      "checked_at": "2026-12-01T06:44:30+08:00",
       "records": 1,
-      "url": "https://store.steampowered.com/app/5198430/",
+      "url": "https://store.steampowered.com/app/5381000/",
       "error": null
     },
     {
-      "id": "steam_reviews_5198430",
-      "name": "物归原处 评价数据",
+      "id": "steam_reviews_5381000",
+      "name": "白雪公主与矮人奴隶 评价数据",
       "status": "error",
-      "checked_at": "2026-11-30T16:27:04+08:00",
+      "checked_at": "2026-12-01T06:44:30+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/5198430",
+      "url": "https://store.steampowered.com/appreviews/5381000",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_4535880",
-      "name": "Dice Have No Eyes 官方日期",
+      "id": "steam_details_4076370",
+      "name": "ICU Anomaly 官方日期",
       "status": "ok",
-      "checked_at": "2026-11-30T16:27:04+08:00",
+      "checked_at": "2026-12-01T06:44:30+08:00",
       "records": 1,
-      "url": "https://store.steampowered.com/app/4535880/",
+      "url": "https://store.steampowered.com/app/4076370/",
       "error": null
     },
     {
-      "id": "steam_reviews_4535880",
-      "name": "Dice Have No Eyes 评价数据",
+      "id": "steam_reviews_4076370",
+      "name": "ICU Anomaly 评价数据",
       "status": "error",
-      "checked_at": "2026-11-30T16:27:04+08:00",
+      "checked_at": "2026-12-01T06:44:30+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/4535880",
+      "url": "https://store.steampowered.com/appreviews/4076370",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_5392220",
-      "name": "ゾンビポリス ～ゾンビ刑事と凍てつく真夏のお正月～ Soundtrack 官方日期",
+      "id": "steam_details_2818110",
+      "name": "喵在江湖 官方日期",
+      "status": "ok",
+      "checked_at": "2026-12-01T06:44:30+08:00",
+      "records": 1,
+      "url": "https://store.steampowered.com/app/2818110/",
+      "error": null
+    },
+    {
+      "id": "steam_reviews_2818110",
+      "name": "喵在江湖 评价数据",
       "status": "error",
-      "checked_at": "2026-11-30T16:27:04+08:00",
+      "checked_at": "2026-12-01T06:44:30+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/app/5392220/",
+      "url": "https://store.steampowered.com/appreviews/2818110",
+      "error": "JSONDecodeError"
+    },
+    {
+      "id": "steam_details_5459600",
+      "name": "Sort The Plushie Store Demo 官方日期",
+      "status": "error",
+      "checked_at": "2026-12-01T06:44:30+08:00",
+      "records": 0,
+      "url": "https://store.steampowered.com/app/5459600/",
       "error": "ValueError"
     },
     {
-      "id": "steam_reviews_5392220",
-      "name": "ゾンビポリス ～ゾンビ刑事と凍てつく真夏のお正月～ Soundtrack 评价数据",
+      "id": "steam_reviews_5459600",
+      "name": "Sort The Plushie Store Demo 评价数据",
       "status": "error",
-      "checked_at": "2026-11-30T16:27:04+08:00",
+      "checked_at": "2026-12-01T06:44:30+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/5392220",
-      "error": "JSONDecodeError"
-    },
-    {
-      "id": "steam_details_3649840",
-      "name": "Zombie Police ～凛冽盛夏的新年～ 官方日期",
-      "status": "ok",
-      "checked_at": "2026-11-30T16:27:04+08:00",
-      "records": 1,
-      "url": "https://store.steampowered.com/app/3649840/",
-      "error": null
-    },
-    {
-      "id": "steam_reviews_3649840",
-      "name": "Zombie Police ～凛冽盛夏的新年～ 评价数据",
-      "status": "error",
-      "checked_at": "2026-11-30T16:27:04+08:00",
-      "records": 0,
-      "url": "https://store.steampowered.com/appreviews/3649840",
+      "url": "https://store.steampowered.com/appreviews/5459600",
       "error": "JSONDecodeError"
     },
     {
       "id": "benchmark",
       "name": "沪深300市场对照",
-      "status": "error",
-      "checked_at": "2026-11-30T16:27:56+08:00",
-      "records": 945,
+      "status": "ok",
+      "checked_at": "2026-12-01T06:45:04+08:00",
+      "records": 946,
       "url": "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_data=/CN_MarketDataService.getKLineData",
-      "error": "ConnectTimeout"
+      "error": null
     },
     {
       "id": "holdings_516770",
       "name": "游戏ETF华泰柏瑞持仓",
       "status": "ok",
-      "checked_at": "2026-11-30T16:27:58+08:00",
+      "checked_at": "2026-12-01T06:45:07+08:00",
       "records": 15,
       "url": "https://fundf10.eastmoney.com/ccmx_516770.html",
       "error": null
@@ -215,7 +215,7 @@
       "id": "prices_516770",
       "name": "游戏ETF华泰柏瑞行情",
       "status": "ok",
-      "checked_at": "2026-11-30T16:27:04+08:00",
+      "checked_at": "2026-12-01T06:44:30+08:00",
       "records": 946,
       "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.516770&klt=101&fqt=0&beg=20230101&end=20500101",
       "error": null
@@ -224,7 +224,7 @@
       "id": "holdings_159869",
       "name": "游戏ETF华夏持仓",
       "status": "ok",
-      "checked_at": "2026-11-30T16:27:59+08:00",
+      "checked_at": "2026-12-01T06:45:08+08:00",
       "records": 10,
       "url": "https://fundf10.eastmoney.com/ccmx_159869.html",
       "error": null
@@ -233,7 +233,7 @@
       "id": "prices_159869",
       "name": "游戏ETF华夏行情",
       "status": "ok",
-      "checked_at": "2026-11-30T16:27:04+08:00",
+      "checked_at": "2026-12-01T06:44:30+08:00",
       "records": 946,
       "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.159869&klt=101&fqt=0&beg=20230101&end=20500101",
       "error": null
@@ -242,7 +242,7 @@
       "id": "holdings_516010",
       "name": "游戏ETF国泰持仓",
       "status": "ok",
-      "checked_at": "2026-11-30T16:28:00+08:00",
+      "checked_at": "2026-12-01T06:45:09+08:00",
       "records": 28,
       "url": "https://fundf10.eastmoney.com/ccmx_516010.html",
       "error": null
@@ -251,7 +251,7 @@
       "id": "prices_516010",
       "name": "游戏ETF国泰行情",
       "status": "ok",
-      "checked_at": "2026-11-30T16:27:04+08:00",
+      "checked_at": "2026-12-01T06:44:30+08:00",
       "records": 946,
       "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.516010&klt=101&fqt=0&beg=20230101&end=20500101",
       "error": null
@@ -274,6 +274,6 @@
   "latest_market_date": "2026-11-30",
   "market_calendar_status": "已核验 2026 年上交所休市表；跨年及缺失应完成交易日时暂停判断",
   "build_status": "production_build_passed",
-  "build_commit": "bdbc00f00a8d5c41f9bf2ced9157a472391bc793",
-  "build_run_url": "https://github.com/zjjxwpstcnsm-gif/game516770/actions/runs/46381723237"
+  "build_commit": "3a5775840945e018c9de5da9d1f012a9691308da",
+  "build_run_url": "https://github.com/zjjxwpstcnsm-gif/game516770/actions/runs/46529974761"
 }
