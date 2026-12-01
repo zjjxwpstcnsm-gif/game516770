@@ -4,28 +4,28 @@
   "index_name": "中证动漫游戏指数",
   "index_code": "930901",
   "price_type": "exchange_close",
-  "as_of": "2026-11-30",
-  "data_cutoff_time": "2026-11-30T15:00:00+08:00",
+  "as_of": "2026-12-01",
+  "data_cutoff_time": "2026-12-01T15:00:00+08:00",
   "source": "Eastmoney",
   "source_url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.516770&klt=101&fqt=0&beg=20230101&end=20500101",
   "adjustment": "unadjusted",
   "volume_unit": "shares",
   "latest": {
-    "close": 1.0,
-    "change_pct": 0.024590163934426146,
-    "volume": 25348800.0,
-    "amount": 24870390.0
+    "close": 0.973,
+    "change_pct": -0.027000000000000024,
+    "volume": 17066200.0,
+    "amount": 16741294.0
   },
   "indicators": {
-    "ma5": 0.9550000000000001,
-    "ma10": 0.9649999999999999,
-    "ma20": 1.0384499999999999,
-    "ma60": 1.0886166666666666,
-    "return5": 0.03734439834024905,
-    "return20": -0.08759124087591252,
-    "return60": -0.11738746690203006,
-    "rsi14": 33.41584158415843,
-    "volatility20": 0.4758803887605755
+    "ma5": 0.9588000000000001,
+    "ma10": 0.9606000000000001,
+    "ma20": 1.0318499999999997,
+    "ma60": 1.0855666666666666,
+    "return5": 0.01991614255765195,
+    "return20": -0.11945701357466065,
+    "return60": -0.15830449826989612,
+    "rsi14": 28.84615384615384,
+    "volatility20": 0.4799494301525123
   },
   "prices": [
     {
@@ -8541,6 +8541,15 @@
       "close": 1.0,
       "volume": 25348800.0,
       "amount": 24870390.0
+    },
+    {
+      "date": "2026-12-01",
+      "open": 0.992,
+      "high": 0.994,
+      "low": 0.97,
+      "close": 0.973,
+      "volume": 17066200.0,
+      "amount": 16741294.0
     }
   ],
   "holdings": [
@@ -8681,14 +8690,14 @@
     }
   ],
   "holdings_as_of": "2026-09-30",
-  "holdings_status": "ok",
+  "holdings_status": "historical_snapshot",
   "collection_status": "ok",
   "limitations": [
     "价格为场内未复权收盘价，非净值、非实时行情",
     "历史持仓未核验，不计算直接收益权重"
   ],
   "holdings_evidence": {
-    "status": "ok",
+    "status": "historical_snapshot",
     "as_of": "2026-09-30",
     "holdings": [
       {
@@ -8829,13 +8838,14 @@
     ],
     "source_url": "https://fundf10.eastmoney.com/ccmx_516770.html",
     "published_at": null,
-    "limitation": "披露期持仓快照，非实时权重；公告时间缺失，不用于历史时点策略；披露可能仅前十大"
+    "limitation": "披露期持仓快照，非实时权重；公告时间缺失，不用于历史时点策略；披露可能仅前十大",
+    "error": "ConnectTimeout"
   },
   "calendar_verified": true,
   "calendar": {
     "status": "verified",
     "verified": true,
-    "expected_last_session": "2026-11-30",
+    "expected_last_session": "2026-12-01",
     "source_url": "https://www.sse.com.cn/disclosure/announcement/general/c/c_20251222_10802507.shtml",
     "coverage_year": 2026,
     "published_date": "2025-12-22",
@@ -8853,7 +8863,7 @@
     "source": "Sina",
     "source_url": "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_data=/CN_MarketDataService.getKLineData",
     "adjustment": "price_index_not_total_return",
-    "as_of": "2026-11-30",
+    "as_of": "2026-12-01",
     "prices": [
       {
         "date": "2023-01-03",
@@ -12638,6 +12648,10 @@
       {
         "date": "2026-11-30",
         "close": 4114.317
+      },
+      {
+        "date": "2026-12-01",
+        "close": 4082.268
       }
     ],
     "limitation": "宽基市场对照，并非 ETF 跟踪的动漫游戏指数；指数价格收益不含股息"
