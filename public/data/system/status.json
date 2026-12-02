@@ -1,15 +1,15 @@
 {
   "status": "partial_failure",
-  "generated_at": "2026-12-02T00:09:27+08:00",
+  "generated_at": "2026-12-02T15:05:12+08:00",
   "last_success_at": null,
-  "last_partial_success_at": "2026-12-02T00:09:27+08:00",
+  "last_partial_success_at": "2026-12-02T15:05:12+08:00",
   "source_status": [
     {
       "id": "steam_discovery",
       "name": "Steam 动态游戏发现",
       "status": "ok",
-      "records": 23,
-      "checked_at": "2026-12-02T00:08:28+08:00",
+      "records": 22,
+      "checked_at": "2026-12-02T15:04:34+08:00",
       "url": "https://store.steampowered.com/api/featuredcategories",
       "error": null
     },
@@ -17,8 +17,8 @@
       "id": "steam_news",
       "name": "Steam 官方公告",
       "status": "ok",
-      "checked_at": "2026-12-02T00:08:42+08:00",
-      "records": 50,
+      "checked_at": "2026-12-02T15:04:49+08:00",
+      "records": 32,
       "url": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/",
       "error": null
     },
@@ -26,7 +26,7 @@
       "id": "playstation",
       "name": "PlayStation Blog",
       "status": "ok",
-      "checked_at": "2026-12-02T00:08:42+08:00",
+      "checked_at": "2026-12-02T15:04:49+08:00",
       "records": 10,
       "url": "https://blog.playstation.com/feed/",
       "error": null
@@ -35,7 +35,7 @@
       "id": "gematsu",
       "name": "Gematsu",
       "status": "ok",
-      "checked_at": "2026-12-02T00:08:42+08:00",
+      "checked_at": "2026-12-02T15:04:49+08:00",
       "records": 20,
       "url": "https://www.gematsu.com/feed",
       "error": null
@@ -44,7 +44,7 @@
       "id": "pcgamer",
       "name": "PC Gamer",
       "status": "ok",
-      "checked_at": "2026-12-02T00:08:43+08:00",
+      "checked_at": "2026-12-02T15:04:50+08:00",
       "records": 40,
       "url": "https://www.pcgamer.com/rss/",
       "error": null
@@ -53,7 +53,7 @@
       "id": "steam_details_2358720",
       "name": "黑神话：悟空 官方日期",
       "status": "ok",
-      "checked_at": "2026-12-02T00:08:27+08:00",
+      "checked_at": "2026-12-02T15:04:34+08:00",
       "records": 1,
       "url": "https://store.steampowered.com/app/2358720/",
       "error": null
@@ -62,142 +62,142 @@
       "id": "steam_reviews_2358720",
       "name": "黑神话：悟空 评价数据",
       "status": "error",
-      "checked_at": "2026-12-02T00:08:27+08:00",
+      "checked_at": "2026-12-02T15:04:34+08:00",
       "records": 0,
       "url": "https://store.steampowered.com/appreviews/2358720",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_5434020",
-      "name": "终点站：第零天 - 原声带 官方日期",
-      "status": "error",
-      "checked_at": "2026-12-02T00:08:27+08:00",
-      "records": 0,
-      "url": "https://store.steampowered.com/app/5434020/",
-      "error": "ValueError"
-    },
-    {
-      "id": "steam_reviews_5434020",
-      "name": "终点站：第零天 - 原声带 评价数据",
-      "status": "error",
-      "checked_at": "2026-12-02T00:08:27+08:00",
-      "records": 0,
-      "url": "https://store.steampowered.com/appreviews/5434020",
-      "error": "JSONDecodeError"
-    },
-    {
-      "id": "steam_details_4416390",
-      "name": "终点站：第零天 官方日期",
+      "id": "steam_details_5587250",
+      "name": "Deepest Maze 官方日期",
       "status": "ok",
-      "checked_at": "2026-12-02T00:08:27+08:00",
+      "checked_at": "2026-12-02T15:04:34+08:00",
       "records": 1,
-      "url": "https://store.steampowered.com/app/4416390/",
+      "url": "https://store.steampowered.com/app/5587250/",
       "error": null
     },
     {
-      "id": "steam_reviews_4416390",
-      "name": "终点站：第零天 评价数据",
+      "id": "steam_reviews_5587250",
+      "name": "Deepest Maze 评价数据",
       "status": "error",
-      "checked_at": "2026-12-02T00:08:27+08:00",
+      "checked_at": "2026-12-02T15:04:34+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/4416390",
+      "url": "https://store.steampowered.com/appreviews/5587250",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_5033740",
-      "name": "PRINCESS VANGUARD 官方日期",
+      "id": "steam_details_5557520",
+      "name": "Midnight Shift 2: Last Rental 官方日期",
       "status": "ok",
-      "checked_at": "2026-12-02T00:08:27+08:00",
+      "checked_at": "2026-12-02T15:04:34+08:00",
       "records": 1,
-      "url": "https://store.steampowered.com/app/5033740/",
+      "url": "https://store.steampowered.com/app/5557520/",
       "error": null
     },
     {
-      "id": "steam_reviews_5033740",
-      "name": "PRINCESS VANGUARD 评价数据",
+      "id": "steam_reviews_5557520",
+      "name": "Midnight Shift 2: Last Rental 评价数据",
       "status": "error",
-      "checked_at": "2026-12-02T00:08:27+08:00",
+      "checked_at": "2026-12-02T15:04:34+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/5033740",
+      "url": "https://store.steampowered.com/appreviews/5557520",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_4906740",
-      "name": "KARAKARA3 官方日期",
+      "id": "steam_details_4761730",
+      "name": "桌面小海缸 官方日期",
       "status": "ok",
-      "checked_at": "2026-12-02T00:08:27+08:00",
+      "checked_at": "2026-12-02T15:04:34+08:00",
       "records": 1,
-      "url": "https://store.steampowered.com/app/4906740/",
+      "url": "https://store.steampowered.com/app/4761730/",
       "error": null
     },
     {
-      "id": "steam_reviews_4906740",
-      "name": "KARAKARA3 评价数据",
+      "id": "steam_reviews_4761730",
+      "name": "桌面小海缸 评价数据",
       "status": "error",
-      "checked_at": "2026-12-02T00:08:27+08:00",
+      "checked_at": "2026-12-02T15:04:34+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/4906740",
+      "url": "https://store.steampowered.com/appreviews/4761730",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_4346860",
-      "name": "爱丽丝与花坊：Lo-Fi 官方日期",
+      "id": "steam_details_5220580",
+      "name": "Pixireels 官方日期",
       "status": "ok",
-      "checked_at": "2026-12-02T00:08:27+08:00",
+      "checked_at": "2026-12-02T15:04:34+08:00",
       "records": 1,
-      "url": "https://store.steampowered.com/app/4346860/",
+      "url": "https://store.steampowered.com/app/5220580/",
       "error": null
     },
     {
-      "id": "steam_reviews_4346860",
-      "name": "爱丽丝与花坊：Lo-Fi 评价数据",
+      "id": "steam_reviews_5220580",
+      "name": "Pixireels 评价数据",
       "status": "error",
-      "checked_at": "2026-12-02T00:08:27+08:00",
+      "checked_at": "2026-12-02T15:04:34+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/4346860",
+      "url": "https://store.steampowered.com/appreviews/5220580",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_1174180",
-      "name": "Red Dead Redemption 2 官方日期",
+      "id": "steam_details_5001650",
+      "name": "blörbit 官方日期",
       "status": "ok",
-      "checked_at": "2026-12-02T00:08:27+08:00",
+      "checked_at": "2026-12-02T15:04:34+08:00",
       "records": 1,
-      "url": "https://store.steampowered.com/app/1174180/",
+      "url": "https://store.steampowered.com/app/5001650/",
       "error": null
     },
     {
-      "id": "steam_reviews_1174180",
-      "name": "Red Dead Redemption 2 评价数据",
+      "id": "steam_reviews_5001650",
+      "name": "blörbit 评价数据",
       "status": "error",
-      "checked_at": "2026-12-02T00:08:27+08:00",
+      "checked_at": "2026-12-02T15:04:34+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/1174180",
+      "url": "https://store.steampowered.com/appreviews/5001650",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_5496040",
-      "name": "Catch the Button 官方日期",
+      "id": "steam_details_5179700",
+      "name": "Auto Squad RPG 官方日期",
       "status": "ok",
-      "checked_at": "2026-12-02T00:08:27+08:00",
+      "checked_at": "2026-12-02T15:04:34+08:00",
       "records": 1,
-      "url": "https://store.steampowered.com/app/5496040/",
+      "url": "https://store.steampowered.com/app/5179700/",
       "error": null
     },
     {
-      "id": "steam_reviews_5496040",
-      "name": "Catch the Button 评价数据",
+      "id": "steam_reviews_5179700",
+      "name": "Auto Squad RPG 评价数据",
       "status": "error",
-      "checked_at": "2026-12-02T00:08:27+08:00",
+      "checked_at": "2026-12-02T15:04:34+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/5496040",
+      "url": "https://store.steampowered.com/appreviews/5179700",
+      "error": "JSONDecodeError"
+    },
+    {
+      "id": "steam_details_5469940",
+      "name": "Pawn Shop Together 官方日期",
+      "status": "ok",
+      "checked_at": "2026-12-02T15:04:34+08:00",
+      "records": 1,
+      "url": "https://store.steampowered.com/app/5469940/",
+      "error": null
+    },
+    {
+      "id": "steam_reviews_5469940",
+      "name": "Pawn Shop Together 评价数据",
+      "status": "error",
+      "checked_at": "2026-12-02T15:04:34+08:00",
+      "records": 0,
+      "url": "https://store.steampowered.com/appreviews/5469940",
       "error": "JSONDecodeError"
     },
     {
       "id": "benchmark",
       "name": "沪深300市场对照",
       "status": "ok",
-      "checked_at": "2026-12-02T00:09:00+08:00",
+      "checked_at": "2026-12-02T15:05:07+08:00",
       "records": 947,
       "url": "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_data=/CN_MarketDataService.getKLineData",
       "error": null
@@ -205,18 +205,18 @@
     {
       "id": "holdings_516770",
       "name": "游戏ETF华泰柏瑞持仓",
-      "status": "error",
-      "checked_at": "2026-12-02T00:09:23+08:00",
+      "status": "ok",
+      "checked_at": "2026-12-02T15:05:10+08:00",
       "records": 15,
       "url": "https://fundf10.eastmoney.com/ccmx_516770.html",
-      "error": "ConnectTimeout"
+      "error": null
     },
     {
       "id": "prices_516770",
       "name": "游戏ETF华泰柏瑞行情",
       "status": "ok",
-      "checked_at": "2026-12-02T00:08:27+08:00",
-      "records": 947,
+      "checked_at": "2026-12-02T15:04:34+08:00",
+      "records": 948,
       "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.516770&klt=101&fqt=0&beg=20230101&end=20500101",
       "error": null
     },
@@ -224,7 +224,7 @@
       "id": "holdings_159869",
       "name": "游戏ETF华夏持仓",
       "status": "ok",
-      "checked_at": "2026-12-02T00:09:26+08:00",
+      "checked_at": "2026-12-02T15:05:11+08:00",
       "records": 10,
       "url": "https://fundf10.eastmoney.com/ccmx_159869.html",
       "error": null
@@ -233,16 +233,16 @@
       "id": "prices_159869",
       "name": "游戏ETF华夏行情",
       "status": "ok",
-      "checked_at": "2026-12-02T00:08:27+08:00",
-      "records": 947,
-      "url": "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_data=/CN_MarketDataService.getKLineData?symbol=sz159869&scale=240&ma=no&datalen=1023",
-      "error": "Eastmoney: RemoteProtocolError"
+      "checked_at": "2026-12-02T15:04:34+08:00",
+      "records": 948,
+      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.159869&klt=101&fqt=0&beg=20230101&end=20500101",
+      "error": null
     },
     {
       "id": "holdings_516010",
       "name": "游戏ETF国泰持仓",
       "status": "ok",
-      "checked_at": "2026-12-02T00:09:27+08:00",
+      "checked_at": "2026-12-02T15:05:12+08:00",
       "records": 28,
       "url": "https://fundf10.eastmoney.com/ccmx_516010.html",
       "error": null
@@ -251,10 +251,10 @@
       "id": "prices_516010",
       "name": "游戏ETF国泰行情",
       "status": "ok",
-      "checked_at": "2026-12-02T00:08:27+08:00",
-      "records": 947,
-      "url": "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_data=/CN_MarketDataService.getKLineData?symbol=sh516010&scale=240&ma=no&datalen=1023",
-      "error": "Eastmoney: RemoteProtocolError"
+      "checked_at": "2026-12-02T15:04:34+08:00",
+      "records": 948,
+      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.516010&klt=101&fqt=0&beg=20230101&end=20500101",
+      "error": null
     }
   ],
   "strategy_version": "1.0.0-heuristic",
@@ -271,9 +271,9 @@
     "attempts": 0
   },
   "last_ai_success_at": null,
-  "latest_market_date": "2026-12-01",
+  "latest_market_date": "2026-12-02",
   "market_calendar_status": "已核验 2026 年上交所休市表；跨年及缺失应完成交易日时暂停判断",
   "build_status": "production_build_passed",
-  "build_commit": "32206e7ffa94ce4b94fca4d82f9996db1b63a3fb",
-  "build_run_url": "https://github.com/zjjxwpstcnsm-gif/game516770/actions/runs/46687469124"
+  "build_commit": "eb4938920146ffe49679bf347b88a8c7daf87d7a",
+  "build_run_url": "https://github.com/zjjxwpstcnsm-gif/game516770/actions/runs/46829635697"
 }
