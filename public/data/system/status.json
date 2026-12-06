@@ -1,15 +1,15 @@
 {
   "status": "partial_failure",
-  "generated_at": "2026-12-05T15:50:46+08:00",
+  "generated_at": "2026-12-06T15:38:09+08:00",
   "last_success_at": null,
-  "last_partial_success_at": "2026-12-05T15:50:46+08:00",
+  "last_partial_success_at": "2026-12-06T15:38:09+08:00",
   "source_status": [
     {
       "id": "steam_discovery",
       "name": "Steam 动态游戏发现",
       "status": "ok",
       "records": 23,
-      "checked_at": "2026-12-05T15:50:05+08:00",
+      "checked_at": "2026-12-06T15:37:32+08:00",
       "url": "https://store.steampowered.com/api/featuredcategories",
       "error": null
     },
@@ -17,8 +17,8 @@
       "id": "steam_news",
       "name": "Steam 官方公告",
       "status": "ok",
-      "checked_at": "2026-12-05T15:50:20+08:00",
-      "records": 31,
+      "checked_at": "2026-12-06T15:37:47+08:00",
+      "records": 62,
       "url": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/",
       "error": null
     },
@@ -26,7 +26,7 @@
       "id": "playstation",
       "name": "PlayStation Blog",
       "status": "ok",
-      "checked_at": "2026-12-05T15:50:22+08:00",
+      "checked_at": "2026-12-06T15:37:47+08:00",
       "records": 10,
       "url": "https://blog.playstation.com/feed/",
       "error": null
@@ -35,7 +35,7 @@
       "id": "gematsu",
       "name": "Gematsu",
       "status": "ok",
-      "checked_at": "2026-12-05T15:50:22+08:00",
+      "checked_at": "2026-12-06T15:37:47+08:00",
       "records": 20,
       "url": "https://www.gematsu.com/feed",
       "error": null
@@ -44,7 +44,7 @@
       "id": "pcgamer",
       "name": "PC Gamer",
       "status": "ok",
-      "checked_at": "2026-12-05T15:50:23+08:00",
+      "checked_at": "2026-12-06T15:37:47+08:00",
       "records": 40,
       "url": "https://www.pcgamer.com/rss/",
       "error": null
@@ -53,7 +53,7 @@
       "id": "steam_details_2358720",
       "name": "黑神话：悟空 官方日期",
       "status": "ok",
-      "checked_at": "2026-12-05T15:50:05+08:00",
+      "checked_at": "2026-12-06T15:37:32+08:00",
       "records": 1,
       "url": "https://store.steampowered.com/app/2358720/",
       "error": null
@@ -62,142 +62,142 @@
       "id": "steam_reviews_2358720",
       "name": "黑神话：悟空 评价数据",
       "status": "error",
-      "checked_at": "2026-12-05T15:50:05+08:00",
+      "checked_at": "2026-12-06T15:37:32+08:00",
       "records": 0,
       "url": "https://store.steampowered.com/appreviews/2358720",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_5374650",
-      "name": "Last Call: Bar Simulator 官方日期",
+      "id": "steam_details_4427280",
+      "name": "余影 官方日期",
       "status": "ok",
-      "checked_at": "2026-12-05T15:50:05+08:00",
+      "checked_at": "2026-12-06T15:37:32+08:00",
       "records": 1,
-      "url": "https://store.steampowered.com/app/5374650/",
+      "url": "https://store.steampowered.com/app/4427280/",
       "error": null
     },
     {
-      "id": "steam_reviews_5374650",
-      "name": "Last Call: Bar Simulator 评价数据",
+      "id": "steam_reviews_4427280",
+      "name": "余影 评价数据",
       "status": "error",
-      "checked_at": "2026-12-05T15:50:05+08:00",
+      "checked_at": "2026-12-06T15:37:32+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/5374650",
+      "url": "https://store.steampowered.com/appreviews/4427280",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_5008910",
-      "name": "《使命召唤®：现代战争® 4》黑色组织（第1赛季） 官方日期",
-      "status": "error",
-      "checked_at": "2026-12-05T15:50:05+08:00",
-      "records": 0,
-      "url": "https://store.steampowered.com/app/5008910/",
-      "error": "ValueError"
-    },
-    {
-      "id": "steam_reviews_5008910",
-      "name": "《使命召唤®：现代战争® 4》黑色组织（第1赛季） 评价数据",
-      "status": "error",
-      "checked_at": "2026-12-05T15:50:05+08:00",
-      "records": 0,
-      "url": "https://store.steampowered.com/appreviews/5008910",
-      "error": "JSONDecodeError"
-    },
-    {
-      "id": "steam_details_5282080",
-      "name": "Dungeon Raiders 官方日期",
+      "id": "steam_details_4922070",
+      "name": "查无此人 官方日期",
       "status": "ok",
-      "checked_at": "2026-12-05T15:50:05+08:00",
+      "checked_at": "2026-12-06T15:37:32+08:00",
       "records": 1,
-      "url": "https://store.steampowered.com/app/5282080/",
+      "url": "https://store.steampowered.com/app/4922070/",
       "error": null
     },
     {
-      "id": "steam_reviews_5282080",
-      "name": "Dungeon Raiders 评价数据",
+      "id": "steam_reviews_4922070",
+      "name": "查无此人 评价数据",
       "status": "error",
-      "checked_at": "2026-12-05T15:50:05+08:00",
+      "checked_at": "2026-12-06T15:37:32+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/5282080",
+      "url": "https://store.steampowered.com/appreviews/4922070",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_5376580",
-      "name": "玉米迷宫杀手 官方日期",
+      "id": "steam_details_3764200",
+      "name": "Resident Evil Requiem 官方日期",
       "status": "ok",
-      "checked_at": "2026-12-05T15:50:05+08:00",
+      "checked_at": "2026-12-06T15:37:32+08:00",
       "records": 1,
-      "url": "https://store.steampowered.com/app/5376580/",
+      "url": "https://store.steampowered.com/app/3764200/",
       "error": null
     },
     {
-      "id": "steam_reviews_5376580",
-      "name": "玉米迷宫杀手 评价数据",
+      "id": "steam_reviews_3764200",
+      "name": "Resident Evil Requiem 评价数据",
       "status": "error",
-      "checked_at": "2026-12-05T15:50:05+08:00",
+      "checked_at": "2026-12-06T15:37:32+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/5376580",
+      "url": "https://store.steampowered.com/appreviews/3764200",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_5486940",
-      "name": "GraviSmack Demo 官方日期",
-      "status": "error",
-      "checked_at": "2026-12-05T15:50:05+08:00",
-      "records": 0,
-      "url": "https://store.steampowered.com/app/5486940/",
-      "error": "ValueError"
-    },
-    {
-      "id": "steam_reviews_5486940",
-      "name": "GraviSmack Demo 评价数据",
-      "status": "error",
-      "checked_at": "2026-12-05T15:50:05+08:00",
-      "records": 0,
-      "url": "https://store.steampowered.com/appreviews/5486940",
-      "error": "JSONDecodeError"
-    },
-    {
-      "id": "steam_details_4612650",
-      "name": "Metro Anomaly 官方日期",
+      "id": "steam_details_4610210",
+      "name": "Sea_Dominator 官方日期",
       "status": "ok",
-      "checked_at": "2026-12-05T15:50:05+08:00",
+      "checked_at": "2026-12-06T15:37:32+08:00",
       "records": 1,
-      "url": "https://store.steampowered.com/app/4612650/",
+      "url": "https://store.steampowered.com/app/4610210/",
       "error": null
     },
     {
-      "id": "steam_reviews_4612650",
-      "name": "Metro Anomaly 评价数据",
+      "id": "steam_reviews_4610210",
+      "name": "Sea_Dominator 评价数据",
       "status": "error",
-      "checked_at": "2026-12-05T15:50:05+08:00",
+      "checked_at": "2026-12-06T15:37:32+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/4612650",
+      "url": "https://store.steampowered.com/appreviews/4610210",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_5268180",
-      "name": "Bannerborn 官方日期",
+      "id": "steam_details_5069820",
+      "name": "京门之下 官方日期",
       "status": "ok",
-      "checked_at": "2026-12-05T15:50:05+08:00",
+      "checked_at": "2026-12-06T15:37:32+08:00",
       "records": 1,
-      "url": "https://store.steampowered.com/app/5268180/",
+      "url": "https://store.steampowered.com/app/5069820/",
       "error": null
     },
     {
-      "id": "steam_reviews_5268180",
-      "name": "Bannerborn 评价数据",
+      "id": "steam_reviews_5069820",
+      "name": "京门之下 评价数据",
       "status": "error",
-      "checked_at": "2026-12-05T15:50:05+08:00",
+      "checked_at": "2026-12-06T15:37:32+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/5268180",
+      "url": "https://store.steampowered.com/appreviews/5069820",
+      "error": "JSONDecodeError"
+    },
+    {
+      "id": "steam_details_4582650",
+      "name": "欧皇幸存者 官方日期",
+      "status": "ok",
+      "checked_at": "2026-12-06T15:37:32+08:00",
+      "records": 1,
+      "url": "https://store.steampowered.com/app/4582650/",
+      "error": null
+    },
+    {
+      "id": "steam_reviews_4582650",
+      "name": "欧皇幸存者 评价数据",
+      "status": "error",
+      "checked_at": "2026-12-06T15:37:32+08:00",
+      "records": 0,
+      "url": "https://store.steampowered.com/appreviews/4582650",
+      "error": "JSONDecodeError"
+    },
+    {
+      "id": "steam_details_5550960",
+      "name": "Byeway 官方日期",
+      "status": "ok",
+      "checked_at": "2026-12-06T15:37:32+08:00",
+      "records": 1,
+      "url": "https://store.steampowered.com/app/5550960/",
+      "error": null
+    },
+    {
+      "id": "steam_reviews_5550960",
+      "name": "Byeway 评价数据",
+      "status": "error",
+      "checked_at": "2026-12-06T15:37:32+08:00",
+      "records": 0,
+      "url": "https://store.steampowered.com/appreviews/5550960",
       "error": "JSONDecodeError"
     },
     {
       "id": "benchmark",
       "name": "沪深300市场对照",
       "status": "ok",
-      "checked_at": "2026-12-05T15:50:40+08:00",
+      "checked_at": "2026-12-06T15:38:04+08:00",
       "records": 950,
       "url": "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_data=/CN_MarketDataService.getKLineData",
       "error": null
@@ -206,7 +206,7 @@
       "id": "holdings_516770",
       "name": "游戏ETF华泰柏瑞持仓",
       "status": "ok",
-      "checked_at": "2026-12-05T15:50:44+08:00",
+      "checked_at": "2026-12-06T15:38:08+08:00",
       "records": 15,
       "url": "https://fundf10.eastmoney.com/ccmx_516770.html",
       "error": null
@@ -215,7 +215,7 @@
       "id": "prices_516770",
       "name": "游戏ETF华泰柏瑞行情",
       "status": "ok",
-      "checked_at": "2026-12-05T15:50:05+08:00",
+      "checked_at": "2026-12-06T15:37:32+08:00",
       "records": 950,
       "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.516770&klt=101&fqt=0&beg=20230101&end=20500101",
       "error": null
@@ -224,7 +224,7 @@
       "id": "holdings_159869",
       "name": "游戏ETF华夏持仓",
       "status": "ok",
-      "checked_at": "2026-12-05T15:50:44+08:00",
+      "checked_at": "2026-12-06T15:38:08+08:00",
       "records": 10,
       "url": "https://fundf10.eastmoney.com/ccmx_159869.html",
       "error": null
@@ -233,7 +233,7 @@
       "id": "prices_159869",
       "name": "游戏ETF华夏行情",
       "status": "ok",
-      "checked_at": "2026-12-05T15:50:05+08:00",
+      "checked_at": "2026-12-06T15:37:32+08:00",
       "records": 950,
       "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.159869&klt=101&fqt=0&beg=20230101&end=20500101",
       "error": null
@@ -242,7 +242,7 @@
       "id": "holdings_516010",
       "name": "游戏ETF国泰持仓",
       "status": "ok",
-      "checked_at": "2026-12-05T15:50:46+08:00",
+      "checked_at": "2026-12-06T15:38:09+08:00",
       "records": 28,
       "url": "https://fundf10.eastmoney.com/ccmx_516010.html",
       "error": null
@@ -251,7 +251,7 @@
       "id": "prices_516010",
       "name": "游戏ETF国泰行情",
       "status": "ok",
-      "checked_at": "2026-12-05T15:50:05+08:00",
+      "checked_at": "2026-12-06T15:37:32+08:00",
       "records": 950,
       "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.516010&klt=101&fqt=0&beg=20230101&end=20500101",
       "error": null
@@ -274,6 +274,6 @@
   "latest_market_date": "2026-12-04",
   "market_calendar_status": "已核验 2026 年上交所休市表；跨年及缺失应完成交易日时暂停判断",
   "build_status": "production_build_passed",
-  "build_commit": "1e46879d79cb8a06facce502e84256b87a1b4992",
-  "build_run_url": "https://github.com/zjjxwpstcnsm-gif/game516770/actions/runs/47495988755"
+  "build_commit": "a278546bb272314560d14384e9baecff1c4cb0aa",
+  "build_run_url": "https://github.com/zjjxwpstcnsm-gif/game516770/actions/runs/47623753044"
 }
