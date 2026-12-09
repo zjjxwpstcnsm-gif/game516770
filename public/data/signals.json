@@ -3075,7 +3075,7 @@
   {
     "signal_date": "2026-12-09",
     "etf_code": "516770",
-    "data_cutoff_time": "2026-12-08T15:00:00+08:00",
+    "data_cutoff_time": "2026-12-09T15:00:00+08:00",
     "signal": "观察等待",
     "signal_score": 0.0,
     "confidence_basis": "启发式规则，尚未经足够样本的独立验证；评分不是上涨概率",
@@ -3094,16 +3094,16 @@
     ],
     "strategy_version": "1.0.0-heuristic",
     "source_ids": [
-      "prices:516770:2026-12-08"
+      "prices:516770:2026-12-09"
     ],
     "score_breakdown": [],
-    "price_age_days": 1,
-    "recorded_at": "2026-12-09T05:28:16+08:00"
+    "price_age_days": 0,
+    "recorded_at": "2026-12-09T19:27:21+08:00"
   },
   {
     "signal_date": "2026-12-09",
     "etf_code": "159869",
-    "data_cutoff_time": "2026-12-08T15:00:00+08:00",
+    "data_cutoff_time": "2026-12-09T15:00:00+08:00",
     "signal": "观察等待",
     "signal_score": 0.0,
     "confidence_basis": "启发式规则，尚未经足够样本的独立验证；评分不是上涨概率",
@@ -3122,16 +3122,16 @@
     ],
     "strategy_version": "1.0.0-heuristic",
     "source_ids": [
-      "prices:159869:2026-12-08"
+      "prices:159869:2026-12-09"
     ],
     "score_breakdown": [],
-    "price_age_days": 1,
-    "recorded_at": "2026-12-09T05:28:16+08:00"
+    "price_age_days": 0,
+    "recorded_at": "2026-12-09T19:27:21+08:00"
   },
   {
     "signal_date": "2026-12-09",
     "etf_code": "516010",
-    "data_cutoff_time": "2026-12-08T15:00:00+08:00",
+    "data_cutoff_time": "2026-12-09T15:00:00+08:00",
     "signal": "观察等待",
     "signal_score": 0.0,
     "confidence_basis": "启发式规则，尚未经足够样本的独立验证；评分不是上涨概率",
@@ -3150,10 +3150,10 @@
     ],
     "strategy_version": "1.0.0-heuristic",
     "source_ids": [
-      "prices:516010:2026-12-08"
+      "prices:516010:2026-12-09"
     ],
     "score_breakdown": [],
-    "price_age_days": 1,
-    "recorded_at": "2026-12-09T05:28:16+08:00"
+    "price_age_days": 0,
+    "recorded_at": "2026-12-09T19:27:21+08:00"
   }
 ]
