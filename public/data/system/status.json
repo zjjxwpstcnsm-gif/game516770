@@ -1,15 +1,15 @@
 {
   "status": "partial_failure",
-  "generated_at": "2026-12-09T19:27:59+08:00",
+  "generated_at": "2026-12-10T08:14:35+08:00",
   "last_success_at": null,
-  "last_partial_success_at": "2026-12-09T19:27:59+08:00",
+  "last_partial_success_at": "2026-12-10T08:14:35+08:00",
   "source_status": [
     {
       "id": "steam_discovery",
       "name": "Steam 动态游戏发现",
       "status": "ok",
       "records": 24,
-      "checked_at": "2026-12-09T19:27:22+08:00",
+      "checked_at": "2026-12-10T08:13:58+08:00",
       "url": "https://store.steampowered.com/api/featuredcategories",
       "error": null
     },
@@ -17,8 +17,8 @@
       "id": "steam_news",
       "name": "Steam 官方公告",
       "status": "ok",
-      "checked_at": "2026-12-09T19:27:36+08:00",
-      "records": 21,
+      "checked_at": "2026-12-10T08:14:12+08:00",
+      "records": 41,
       "url": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/",
       "error": null
     },
@@ -26,7 +26,7 @@
       "id": "playstation",
       "name": "PlayStation Blog",
       "status": "ok",
-      "checked_at": "2026-12-09T19:27:36+08:00",
+      "checked_at": "2026-12-10T08:14:13+08:00",
       "records": 10,
       "url": "https://blog.playstation.com/feed/",
       "error": null
@@ -35,7 +35,7 @@
       "id": "gematsu",
       "name": "Gematsu",
       "status": "ok",
-      "checked_at": "2026-12-09T19:27:37+08:00",
+      "checked_at": "2026-12-10T08:14:14+08:00",
       "records": 20,
       "url": "https://www.gematsu.com/feed",
       "error": null
@@ -44,7 +44,7 @@
       "id": "pcgamer",
       "name": "PC Gamer",
       "status": "ok",
-      "checked_at": "2026-12-09T19:27:37+08:00",
+      "checked_at": "2026-12-10T08:14:14+08:00",
       "records": 40,
       "url": "https://www.pcgamer.com/rss/",
       "error": null
@@ -53,7 +53,7 @@
       "id": "steam_details_2358720",
       "name": "黑神话：悟空 官方日期",
       "status": "ok",
-      "checked_at": "2026-12-09T19:27:21+08:00",
+      "checked_at": "2026-12-10T08:13:58+08:00",
       "records": 1,
       "url": "https://store.steampowered.com/app/2358720/",
       "error": null
@@ -62,142 +62,142 @@
       "id": "steam_reviews_2358720",
       "name": "黑神话：悟空 评价数据",
       "status": "error",
-      "checked_at": "2026-12-09T19:27:21+08:00",
+      "checked_at": "2026-12-10T08:13:58+08:00",
       "records": 0,
       "url": "https://store.steampowered.com/appreviews/2358720",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_4213770",
-      "name": "孤狼之春 官方日期",
-      "status": "ok",
-      "checked_at": "2026-12-09T19:27:21+08:00",
-      "records": 1,
-      "url": "https://store.steampowered.com/app/4213770/",
-      "error": null
-    },
-    {
-      "id": "steam_reviews_4213770",
-      "name": "孤狼之春 评价数据",
+      "id": "steam_details_5433550",
+      "name": "Late Night Chats - Deep Cuts 官方日期",
       "status": "error",
-      "checked_at": "2026-12-09T19:27:21+08:00",
+      "checked_at": "2026-12-10T08:13:58+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/4213770",
-      "error": "JSONDecodeError"
-    },
-    {
-      "id": "steam_details_5559520",
-      "name": "Fished Out 官方日期",
-      "status": "ok",
-      "checked_at": "2026-12-09T19:27:21+08:00",
-      "records": 1,
-      "url": "https://store.steampowered.com/app/5559520/",
-      "error": null
-    },
-    {
-      "id": "steam_reviews_5559520",
-      "name": "Fished Out 评价数据",
-      "status": "error",
-      "checked_at": "2026-12-09T19:27:21+08:00",
-      "records": 0,
-      "url": "https://store.steampowered.com/appreviews/5559520",
-      "error": "JSONDecodeError"
-    },
-    {
-      "id": "steam_details_5489160",
-      "name": "魔塔-织梦 官方日期",
-      "status": "ok",
-      "checked_at": "2026-12-09T19:27:21+08:00",
-      "records": 1,
-      "url": "https://store.steampowered.com/app/5489160/",
-      "error": null
-    },
-    {
-      "id": "steam_reviews_5489160",
-      "name": "魔塔-织梦 评价数据",
-      "status": "error",
-      "checked_at": "2026-12-09T19:27:21+08:00",
-      "records": 0,
-      "url": "https://store.steampowered.com/appreviews/5489160",
-      "error": "JSONDecodeError"
-    },
-    {
-      "id": "steam_details_5344130",
-      "name": "和1000王子学中文 官方日期",
-      "status": "ok",
-      "checked_at": "2026-12-09T19:27:21+08:00",
-      "records": 1,
-      "url": "https://store.steampowered.com/app/5344130/",
-      "error": null
-    },
-    {
-      "id": "steam_reviews_5344130",
-      "name": "和1000王子学中文 评价数据",
-      "status": "error",
-      "checked_at": "2026-12-09T19:27:21+08:00",
-      "records": 0,
-      "url": "https://store.steampowered.com/appreviews/5344130",
-      "error": "JSONDecodeError"
-    },
-    {
-      "id": "steam_details_5423830",
-      "name": "星空轨迹 - 星旅启程礼包 官方日期",
-      "status": "error",
-      "checked_at": "2026-12-09T19:27:21+08:00",
-      "records": 0,
-      "url": "https://store.steampowered.com/app/5423830/",
+      "url": "https://store.steampowered.com/app/5433550/",
       "error": "ValueError"
     },
     {
-      "id": "steam_reviews_5423830",
-      "name": "星空轨迹 - 星旅启程礼包 评价数据",
+      "id": "steam_reviews_5433550",
+      "name": "Late Night Chats - Deep Cuts 评价数据",
       "status": "error",
-      "checked_at": "2026-12-09T19:27:21+08:00",
+      "checked_at": "2026-12-10T08:13:58+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/5423830",
+      "url": "https://store.steampowered.com/appreviews/5433550",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_4199600",
-      "name": "勇闯华强北 官方日期",
+      "id": "steam_details_2870790",
+      "name": "浣熊模拟器 / Dumpster Gang 官方日期",
       "status": "ok",
-      "checked_at": "2026-12-09T19:27:21+08:00",
+      "checked_at": "2026-12-10T08:13:58+08:00",
       "records": 1,
-      "url": "https://store.steampowered.com/app/4199600/",
+      "url": "https://store.steampowered.com/app/2870790/",
       "error": null
     },
     {
-      "id": "steam_reviews_4199600",
-      "name": "勇闯华强北 评价数据",
+      "id": "steam_reviews_2870790",
+      "name": "浣熊模拟器 / Dumpster Gang 评价数据",
       "status": "error",
-      "checked_at": "2026-12-09T19:27:21+08:00",
+      "checked_at": "2026-12-10T08:13:58+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/4199600",
+      "url": "https://store.steampowered.com/appreviews/2870790",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_5463910",
-      "name": "Gсhat 官方日期",
+      "id": "steam_details_5123310",
+      "name": "Trash to Trees: Tidy up the forest! 官方日期",
       "status": "ok",
-      "checked_at": "2026-12-09T19:27:21+08:00",
+      "checked_at": "2026-12-10T08:13:58+08:00",
       "records": 1,
-      "url": "https://store.steampowered.com/app/5463910/",
+      "url": "https://store.steampowered.com/app/5123310/",
       "error": null
     },
     {
-      "id": "steam_reviews_5463910",
-      "name": "Gсhat 评价数据",
+      "id": "steam_reviews_5123310",
+      "name": "Trash to Trees: Tidy up the forest! 评价数据",
       "status": "error",
-      "checked_at": "2026-12-09T19:27:21+08:00",
+      "checked_at": "2026-12-10T08:13:58+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/5463910",
+      "url": "https://store.steampowered.com/appreviews/5123310",
+      "error": "JSONDecodeError"
+    },
+    {
+      "id": "steam_details_4280590",
+      "name": "BBVR 官方日期",
+      "status": "ok",
+      "checked_at": "2026-12-10T08:13:58+08:00",
+      "records": 1,
+      "url": "https://store.steampowered.com/app/4280590/",
+      "error": null
+    },
+    {
+      "id": "steam_reviews_4280590",
+      "name": "BBVR 评价数据",
+      "status": "error",
+      "checked_at": "2026-12-10T08:13:58+08:00",
+      "records": 0,
+      "url": "https://store.steampowered.com/appreviews/4280590",
+      "error": "JSONDecodeError"
+    },
+    {
+      "id": "steam_details_4882810",
+      "name": "BoxParty! 官方日期",
+      "status": "ok",
+      "checked_at": "2026-12-10T08:13:58+08:00",
+      "records": 1,
+      "url": "https://store.steampowered.com/app/4882810/",
+      "error": null
+    },
+    {
+      "id": "steam_reviews_4882810",
+      "name": "BoxParty! 评价数据",
+      "status": "error",
+      "checked_at": "2026-12-10T08:13:58+08:00",
+      "records": 0,
+      "url": "https://store.steampowered.com/appreviews/4882810",
+      "error": "JSONDecodeError"
+    },
+    {
+      "id": "steam_details_5045910",
+      "name": "Statue Gallery: Back in One Piece 官方日期",
+      "status": "ok",
+      "checked_at": "2026-12-10T08:13:58+08:00",
+      "records": 1,
+      "url": "https://store.steampowered.com/app/5045910/",
+      "error": null
+    },
+    {
+      "id": "steam_reviews_5045910",
+      "name": "Statue Gallery: Back in One Piece 评价数据",
+      "status": "error",
+      "checked_at": "2026-12-10T08:13:58+08:00",
+      "records": 0,
+      "url": "https://store.steampowered.com/appreviews/5045910",
+      "error": "JSONDecodeError"
+    },
+    {
+      "id": "steam_details_5226410",
+      "name": "Golden Trivia Show 官方日期",
+      "status": "ok",
+      "checked_at": "2026-12-10T08:13:58+08:00",
+      "records": 1,
+      "url": "https://store.steampowered.com/app/5226410/",
+      "error": null
+    },
+    {
+      "id": "steam_reviews_5226410",
+      "name": "Golden Trivia Show 评价数据",
+      "status": "error",
+      "checked_at": "2026-12-10T08:13:58+08:00",
+      "records": 0,
+      "url": "https://store.steampowered.com/appreviews/5226410",
       "error": "JSONDecodeError"
     },
     {
       "id": "benchmark",
       "name": "沪深300市场对照",
       "status": "ok",
-      "checked_at": "2026-12-09T19:27:54+08:00",
+      "checked_at": "2026-12-10T08:14:31+08:00",
       "records": 953,
       "url": "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_data=/CN_MarketDataService.getKLineData",
       "error": null
@@ -206,7 +206,7 @@
       "id": "holdings_516770",
       "name": "游戏ETF华泰柏瑞持仓",
       "status": "ok",
-      "checked_at": "2026-12-09T19:27:58+08:00",
+      "checked_at": "2026-12-10T08:14:33+08:00",
       "records": 15,
       "url": "https://fundf10.eastmoney.com/ccmx_516770.html",
       "error": null
@@ -215,7 +215,7 @@
       "id": "prices_516770",
       "name": "游戏ETF华泰柏瑞行情",
       "status": "ok",
-      "checked_at": "2026-12-09T19:27:21+08:00",
+      "checked_at": "2026-12-10T08:13:58+08:00",
       "records": 953,
       "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.516770&klt=101&fqt=0&beg=20230101&end=20500101",
       "error": null
@@ -224,7 +224,7 @@
       "id": "holdings_159869",
       "name": "游戏ETF华夏持仓",
       "status": "ok",
-      "checked_at": "2026-12-09T19:27:58+08:00",
+      "checked_at": "2026-12-10T08:14:34+08:00",
       "records": 10,
       "url": "https://fundf10.eastmoney.com/ccmx_159869.html",
       "error": null
@@ -233,7 +233,7 @@
       "id": "prices_159869",
       "name": "游戏ETF华夏行情",
       "status": "ok",
-      "checked_at": "2026-12-09T19:27:21+08:00",
+      "checked_at": "2026-12-10T08:13:58+08:00",
       "records": 953,
       "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.159869&klt=101&fqt=0&beg=20230101&end=20500101",
       "error": null
@@ -242,7 +242,7 @@
       "id": "holdings_516010",
       "name": "游戏ETF国泰持仓",
       "status": "ok",
-      "checked_at": "2026-12-09T19:27:59+08:00",
+      "checked_at": "2026-12-10T08:14:35+08:00",
       "records": 28,
       "url": "https://fundf10.eastmoney.com/ccmx_516010.html",
       "error": null
@@ -251,7 +251,7 @@
       "id": "prices_516010",
       "name": "游戏ETF国泰行情",
       "status": "ok",
-      "checked_at": "2026-12-09T19:27:21+08:00",
+      "checked_at": "2026-12-10T08:13:58+08:00",
       "records": 953,
       "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.516010&klt=101&fqt=0&beg=20230101&end=20500101",
       "error": null
@@ -274,6 +274,6 @@
   "latest_market_date": "2026-12-09",
   "market_calendar_status": "已核验 2026 年上交所休市表；跨年及缺失应完成交易日时暂停判断",
   "build_status": "production_build_passed",
-  "build_commit": "af8f60d3840f6fcbb1e4bbc35315fbf428ea3b18",
-  "build_run_url": "https://github.com/zjjxwpstcnsm-gif/game516770/actions/runs/48291449860"
+  "build_commit": "583a71118667154611d353ca684ef07fd033e88b",
+  "build_run_url": "https://github.com/zjjxwpstcnsm-gif/game516770/actions/runs/48437762314"
 }
