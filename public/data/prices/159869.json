@@ -4,28 +4,28 @@
   "index_name": "中证动漫游戏指数",
   "index_code": "930901",
   "price_type": "exchange_close",
-  "as_of": "2026-12-10",
-  "data_cutoff_time": "2026-12-10T15:00:00+08:00",
+  "as_of": "2026-12-11",
+  "data_cutoff_time": "2026-12-11T15:00:00+08:00",
   "source": "Eastmoney",
   "source_url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.159869&klt=101&fqt=0&beg=20230101&end=20500101",
   "adjustment": "unadjusted",
   "volume_unit": "shares",
   "latest": {
-    "close": 0.924,
-    "change_pct": 0.023255813953488413,
-    "volume": 428126900.0,
-    "amount": 395719625.31
+    "close": 0.933,
+    "change_pct": 0.009740259740259827,
+    "volume": 416104900.0,
+    "amount": 383035030.1
   },
   "indicators": {
-    "ma5": 0.9044000000000001,
-    "ma10": 0.9168,
-    "ma20": 0.9225999999999999,
-    "ma60": 1.00545,
-    "return5": -0.00108108108108107,
-    "return20": -0.10810810810810811,
-    "return60": -0.17278424350940014,
-    "rsi14": 58.53658536585366,
-    "volatility20": 0.45790312088469826
+    "ma5": 0.913,
+    "ma10": 0.9178,
+    "ma20": 0.9180499999999998,
+    "ma60": 1.00245,
+    "return5": 0.048314606741573174,
+    "return20": -0.0888671875,
+    "return60": -0.16172506738544468,
+    "rsi14": 53.87596899224807,
+    "volatility20": 0.4604973586846615
   },
   "prices": [
     {
@@ -8613,6 +8613,15 @@
       "close": 0.924,
       "volume": 428126900.0,
       "amount": 395719625.31
+    },
+    {
+      "date": "2026-12-11",
+      "open": 0.912,
+      "high": 0.933,
+      "low": 0.903,
+      "close": 0.933,
+      "volume": 416104900.0,
+      "amount": 383035030.1
     }
   ],
   "holdings": [
@@ -8817,7 +8826,7 @@
   "calendar": {
     "status": "verified",
     "verified": true,
-    "expected_last_session": "2026-12-10",
+    "expected_last_session": "2026-12-11",
     "source_url": "https://www.sse.com.cn/disclosure/announcement/general/c/c_20251222_10802507.shtml",
     "coverage_year": 2026,
     "published_date": "2025-12-22",
@@ -8835,7 +8844,7 @@
     "source": "Sina",
     "source_url": "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_data=/CN_MarketDataService.getKLineData",
     "adjustment": "price_index_not_total_return",
-    "as_of": "2026-12-10",
+    "as_of": "2026-12-11",
     "prices": [
       {
         "date": "2023-01-03",
@@ -12652,6 +12661,10 @@
       {
         "date": "2026-12-10",
         "close": 4016.948
+      },
+      {
+        "date": "2026-12-11",
+        "close": 3989.751
       }
     ],
     "limitation": "宽基市场对照，并非 ETF 跟踪的动漫游戏指数；指数价格收益不含股息"
