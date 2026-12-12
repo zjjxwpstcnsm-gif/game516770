@@ -1,32 +1,32 @@
 {
   "status": "partial_failure",
-  "generated_at": "2026-12-11T23:11:05+08:00",
+  "generated_at": "2026-12-12T10:39:40+08:00",
   "last_success_at": null,
-  "last_partial_success_at": "2026-12-11T23:11:05+08:00",
+  "last_partial_success_at": "2026-12-12T10:39:40+08:00",
   "source_status": [
     {
       "id": "steam_discovery",
       "name": "Steam 动态游戏发现",
       "status": "ok",
       "records": 24,
-      "checked_at": "2026-12-11T23:10:26+08:00",
+      "checked_at": "2026-12-12T10:39:05+08:00",
       "url": "https://store.steampowered.com/api/featuredcategories",
       "error": null
     },
     {
       "id": "steam_news",
       "name": "Steam 官方公告",
-      "status": "ok",
-      "checked_at": "2026-12-11T23:10:40+08:00",
-      "records": 66,
+      "status": "error",
+      "checked_at": "2026-12-12T10:39:13+08:00",
+      "records": 55,
       "url": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/",
-      "error": null
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=58558&count=15&maxlength=600&feeds=steam_community_announcements'\nFor more inf"
     },
     {
       "id": "playstation",
       "name": "PlayStation Blog",
       "status": "ok",
-      "checked_at": "2026-12-11T23:10:41+08:00",
+      "checked_at": "2026-12-12T10:39:14+08:00",
       "records": 10,
       "url": "https://blog.playstation.com/feed/",
       "error": null
@@ -35,7 +35,7 @@
       "id": "gematsu",
       "name": "Gematsu",
       "status": "ok",
-      "checked_at": "2026-12-11T23:10:41+08:00",
+      "checked_at": "2026-12-12T10:39:14+08:00",
       "records": 20,
       "url": "https://www.gematsu.com/feed",
       "error": null
@@ -44,7 +44,7 @@
       "id": "pcgamer",
       "name": "PC Gamer",
       "status": "ok",
-      "checked_at": "2026-12-11T23:10:42+08:00",
+      "checked_at": "2026-12-12T10:39:14+08:00",
       "records": 40,
       "url": "https://www.pcgamer.com/rss/",
       "error": null
@@ -53,7 +53,7 @@
       "id": "steam_details_2358720",
       "name": "黑神话：悟空 官方日期",
       "status": "ok",
-      "checked_at": "2026-12-11T23:10:26+08:00",
+      "checked_at": "2026-12-12T10:39:05+08:00",
       "records": 1,
       "url": "https://store.steampowered.com/app/2358720/",
       "error": null
@@ -62,142 +62,142 @@
       "id": "steam_reviews_2358720",
       "name": "黑神话：悟空 评价数据",
       "status": "error",
-      "checked_at": "2026-12-11T23:10:26+08:00",
+      "checked_at": "2026-12-12T10:39:05+08:00",
       "records": 0,
       "url": "https://store.steampowered.com/appreviews/2358720",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_3916430",
-      "name": "771: Smile and work 官方日期",
+      "id": "steam_details_1030300",
+      "name": "Hollow Knight: Silksong 官方日期",
       "status": "ok",
-      "checked_at": "2026-12-11T23:10:26+08:00",
+      "checked_at": "2026-12-12T10:39:05+08:00",
       "records": 1,
-      "url": "https://store.steampowered.com/app/3916430/",
+      "url": "https://store.steampowered.com/app/1030300/",
       "error": null
     },
     {
-      "id": "steam_reviews_3916430",
-      "name": "771: Smile and work 评价数据",
+      "id": "steam_reviews_1030300",
+      "name": "Hollow Knight: Silksong 评价数据",
       "status": "error",
-      "checked_at": "2026-12-11T23:10:26+08:00",
+      "checked_at": "2026-12-12T10:39:05+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/3916430",
+      "url": "https://store.steampowered.com/appreviews/1030300",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_3321460",
-      "name": "红色沙漠：增强版 官方日期",
+      "id": "steam_details_108600",
+      "name": "Project Zomboid 官方日期",
       "status": "ok",
-      "checked_at": "2026-12-11T23:10:26+08:00",
+      "checked_at": "2026-12-12T10:39:05+08:00",
       "records": 1,
-      "url": "https://store.steampowered.com/app/3321460/",
+      "url": "https://store.steampowered.com/app/108600/",
       "error": null
     },
     {
-      "id": "steam_reviews_3321460",
-      "name": "红色沙漠：增强版 评价数据",
+      "id": "steam_reviews_108600",
+      "name": "Project Zomboid 评价数据",
       "status": "error",
-      "checked_at": "2026-12-11T23:10:26+08:00",
+      "checked_at": "2026-12-12T10:39:05+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/3321460",
+      "url": "https://store.steampowered.com/appreviews/108600",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_949230",
-      "name": "《都市：天际线2》 官方日期",
+      "id": "steam_details_367520",
+      "name": "Hollow Knight 官方日期",
       "status": "ok",
-      "checked_at": "2026-12-11T23:10:26+08:00",
+      "checked_at": "2026-12-12T10:39:05+08:00",
       "records": 1,
-      "url": "https://store.steampowered.com/app/949230/",
+      "url": "https://store.steampowered.com/app/367520/",
       "error": null
     },
     {
-      "id": "steam_reviews_949230",
-      "name": "《都市：天际线2》 评价数据",
+      "id": "steam_reviews_367520",
+      "name": "Hollow Knight 评价数据",
       "status": "error",
-      "checked_at": "2026-12-11T23:10:26+08:00",
+      "checked_at": "2026-12-12T10:39:05+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/949230",
+      "url": "https://store.steampowered.com/appreviews/367520",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_4622190",
-      "name": "Hack 42: Typing Incremental 官方日期",
-      "status": "ok",
-      "checked_at": "2026-12-11T23:10:26+08:00",
-      "records": 1,
-      "url": "https://store.steampowered.com/app/4622190/",
-      "error": null
-    },
-    {
-      "id": "steam_reviews_4622190",
-      "name": "Hack 42: Typing Incremental 评价数据",
+      "id": "steam_details_58558",
+      "name": "Hollow Knight: Silksong & Soundtrack 官方日期",
       "status": "error",
-      "checked_at": "2026-12-11T23:10:26+08:00",
+      "checked_at": "2026-12-12T10:39:05+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/4622190",
-      "error": "JSONDecodeError"
-    },
-    {
-      "id": "steam_details_5408250",
-      "name": "Seaside Scoops 官方日期",
-      "status": "ok",
-      "checked_at": "2026-12-11T23:10:26+08:00",
-      "records": 1,
-      "url": "https://store.steampowered.com/app/5408250/",
-      "error": null
-    },
-    {
-      "id": "steam_reviews_5408250",
-      "name": "Seaside Scoops 评价数据",
-      "status": "error",
-      "checked_at": "2026-12-11T23:10:26+08:00",
-      "records": 0,
-      "url": "https://store.steampowered.com/appreviews/5408250",
-      "error": "JSONDecodeError"
-    },
-    {
-      "id": "steam_details_5070970",
-      "name": "Space Engineers - Warfare 3 Pack 官方日期",
-      "status": "error",
-      "checked_at": "2026-12-11T23:10:26+08:00",
-      "records": 0,
-      "url": "https://store.steampowered.com/app/5070970/",
+      "url": "https://store.steampowered.com/app/58558/",
       "error": "ValueError"
     },
     {
-      "id": "steam_reviews_5070970",
-      "name": "Space Engineers - Warfare 3 Pack 评价数据",
+      "id": "steam_reviews_58558",
+      "name": "Hollow Knight: Silksong & Soundtrack 评价数据",
       "status": "error",
-      "checked_at": "2026-12-11T23:10:26+08:00",
+      "checked_at": "2026-12-12T10:39:05+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/5070970",
+      "url": "https://store.steampowered.com/appreviews/58558",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_4564070",
-      "name": "Way Too Many Fish! 官方日期",
+      "id": "steam_details_5158560",
+      "name": "Propanol 官方日期",
       "status": "ok",
-      "checked_at": "2026-12-11T23:10:26+08:00",
+      "checked_at": "2026-12-12T10:39:05+08:00",
       "records": 1,
-      "url": "https://store.steampowered.com/app/4564070/",
+      "url": "https://store.steampowered.com/app/5158560/",
       "error": null
     },
     {
-      "id": "steam_reviews_4564070",
-      "name": "Way Too Many Fish! 评价数据",
+      "id": "steam_reviews_5158560",
+      "name": "Propanol 评价数据",
       "status": "error",
-      "checked_at": "2026-12-11T23:10:26+08:00",
+      "checked_at": "2026-12-12T10:39:05+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/4564070",
+      "url": "https://store.steampowered.com/appreviews/5158560",
+      "error": "JSONDecodeError"
+    },
+    {
+      "id": "steam_details_4934180",
+      "name": "DraFG 官方日期",
+      "status": "ok",
+      "checked_at": "2026-12-12T10:39:05+08:00",
+      "records": 1,
+      "url": "https://store.steampowered.com/app/4934180/",
+      "error": null
+    },
+    {
+      "id": "steam_reviews_4934180",
+      "name": "DraFG 评价数据",
+      "status": "error",
+      "checked_at": "2026-12-12T10:39:05+08:00",
+      "records": 0,
+      "url": "https://store.steampowered.com/appreviews/4934180",
+      "error": "JSONDecodeError"
+    },
+    {
+      "id": "steam_details_2659460",
+      "name": "Blood of Rome 官方日期",
+      "status": "ok",
+      "checked_at": "2026-12-12T10:39:05+08:00",
+      "records": 1,
+      "url": "https://store.steampowered.com/app/2659460/",
+      "error": null
+    },
+    {
+      "id": "steam_reviews_2659460",
+      "name": "Blood of Rome 评价数据",
+      "status": "error",
+      "checked_at": "2026-12-12T10:39:05+08:00",
+      "records": 0,
+      "url": "https://store.steampowered.com/appreviews/2659460",
       "error": "JSONDecodeError"
     },
     {
       "id": "benchmark",
       "name": "沪深300市场对照",
       "status": "ok",
-      "checked_at": "2026-12-11T23:11:00+08:00",
+      "checked_at": "2026-12-12T10:39:31+08:00",
       "records": 955,
       "url": "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_data=/CN_MarketDataService.getKLineData",
       "error": null
@@ -206,7 +206,7 @@
       "id": "holdings_516770",
       "name": "游戏ETF华泰柏瑞持仓",
       "status": "ok",
-      "checked_at": "2026-12-11T23:11:02+08:00",
+      "checked_at": "2026-12-12T10:39:35+08:00",
       "records": 15,
       "url": "https://fundf10.eastmoney.com/ccmx_516770.html",
       "error": null
@@ -215,16 +215,16 @@
       "id": "prices_516770",
       "name": "游戏ETF华泰柏瑞行情",
       "status": "ok",
-      "checked_at": "2026-12-11T23:10:26+08:00",
+      "checked_at": "2026-12-12T10:39:05+08:00",
       "records": 955,
-      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.516770&klt=101&fqt=0&beg=20230101&end=20500101",
-      "error": null
+      "url": "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_data=/CN_MarketDataService.getKLineData?symbol=sh516770&scale=240&ma=no&datalen=1023",
+      "error": "Eastmoney: RemoteProtocolError"
     },
     {
       "id": "holdings_159869",
       "name": "游戏ETF华夏持仓",
       "status": "ok",
-      "checked_at": "2026-12-11T23:11:03+08:00",
+      "checked_at": "2026-12-12T10:39:38+08:00",
       "records": 10,
       "url": "https://fundf10.eastmoney.com/ccmx_159869.html",
       "error": null
@@ -233,16 +233,16 @@
       "id": "prices_159869",
       "name": "游戏ETF华夏行情",
       "status": "ok",
-      "checked_at": "2026-12-11T23:10:26+08:00",
+      "checked_at": "2026-12-12T10:39:05+08:00",
       "records": 955,
-      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.159869&klt=101&fqt=0&beg=20230101&end=20500101",
-      "error": null
+      "url": "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_data=/CN_MarketDataService.getKLineData?symbol=sz159869&scale=240&ma=no&datalen=1023",
+      "error": "Eastmoney: RemoteProtocolError"
     },
     {
       "id": "holdings_516010",
       "name": "游戏ETF国泰持仓",
       "status": "ok",
-      "checked_at": "2026-12-11T23:11:05+08:00",
+      "checked_at": "2026-12-12T10:39:40+08:00",
       "records": 28,
       "url": "https://fundf10.eastmoney.com/ccmx_516010.html",
       "error": null
@@ -251,10 +251,10 @@
       "id": "prices_516010",
       "name": "游戏ETF国泰行情",
       "status": "ok",
-      "checked_at": "2026-12-11T23:10:26+08:00",
+      "checked_at": "2026-12-12T10:39:05+08:00",
       "records": 955,
-      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.516010&klt=101&fqt=0&beg=20230101&end=20500101",
-      "error": null
+      "url": "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_data=/CN_MarketDataService.getKLineData?symbol=sh516010&scale=240&ma=no&datalen=1023",
+      "error": "Eastmoney: RemoteProtocolError"
     }
   ],
   "strategy_version": "1.0.0-heuristic",
@@ -274,6 +274,6 @@
   "latest_market_date": "2026-12-11",
   "market_calendar_status": "已核验 2026 年上交所休市表；跨年及缺失应完成交易日时暂停判断",
   "build_status": "production_build_passed",
-  "build_commit": "ec95ec572cdcf4c329451bb57505d5d6a4f1529a",
-  "build_run_url": "https://github.com/zjjxwpstcnsm-gif/game516770/actions/runs/48810363397"
+  "build_commit": "d6a75cbda1b58177258685655c27164da132a9a4",
+  "build_run_url": "https://github.com/zjjxwpstcnsm-gif/game516770/actions/runs/48920413100"
 }
