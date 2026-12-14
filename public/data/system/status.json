@@ -1,15 +1,15 @@
 {
   "status": "partial_failure",
-  "generated_at": "2026-12-13T21:30:44+08:00",
+  "generated_at": "2026-12-14T11:56:24+08:00",
   "last_success_at": null,
-  "last_partial_success_at": "2026-12-13T21:30:44+08:00",
+  "last_partial_success_at": "2026-12-14T11:56:24+08:00",
   "source_status": [
     {
       "id": "steam_discovery",
       "name": "Steam 动态游戏发现",
       "status": "ok",
       "records": 24,
-      "checked_at": "2026-12-13T21:30:01+08:00",
+      "checked_at": "2026-12-14T11:55:45+08:00",
       "url": "https://store.steampowered.com/api/featuredcategories",
       "error": null
     },
@@ -17,7 +17,7 @@
       "id": "steam_news",
       "name": "Steam 官方公告",
       "status": "ok",
-      "checked_at": "2026-12-13T21:30:15+08:00",
+      "checked_at": "2026-12-14T11:55:59+08:00",
       "records": 46,
       "url": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/",
       "error": null
@@ -26,7 +26,7 @@
       "id": "playstation",
       "name": "PlayStation Blog",
       "status": "ok",
-      "checked_at": "2026-12-13T21:30:19+08:00",
+      "checked_at": "2026-12-14T11:56:00+08:00",
       "records": 10,
       "url": "https://blog.playstation.com/feed/",
       "error": null
@@ -35,7 +35,7 @@
       "id": "gematsu",
       "name": "Gematsu",
       "status": "ok",
-      "checked_at": "2026-12-13T21:30:20+08:00",
+      "checked_at": "2026-12-14T11:56:00+08:00",
       "records": 20,
       "url": "https://www.gematsu.com/feed",
       "error": null
@@ -44,7 +44,7 @@
       "id": "pcgamer",
       "name": "PC Gamer",
       "status": "ok",
-      "checked_at": "2026-12-13T21:30:20+08:00",
+      "checked_at": "2026-12-14T11:56:00+08:00",
       "records": 40,
       "url": "https://www.pcgamer.com/rss/",
       "error": null
@@ -53,7 +53,7 @@
       "id": "steam_details_2358720",
       "name": "黑神话：悟空 官方日期",
       "status": "ok",
-      "checked_at": "2026-12-13T21:30:01+08:00",
+      "checked_at": "2026-12-14T11:55:45+08:00",
       "records": 1,
       "url": "https://store.steampowered.com/app/2358720/",
       "error": null
@@ -62,142 +62,142 @@
       "id": "steam_reviews_2358720",
       "name": "黑神话：悟空 评价数据",
       "status": "error",
-      "checked_at": "2026-12-13T21:30:01+08:00",
+      "checked_at": "2026-12-14T11:55:45+08:00",
       "records": 0,
       "url": "https://store.steampowered.com/appreviews/2358720",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_5476120",
-      "name": "Cruisopolis: Cruise Line Tycoon 官方日期",
+      "id": "steam_details_5516980",
+      "name": "Tidy Up: Bricks n Blocks 官方日期",
       "status": "ok",
-      "checked_at": "2026-12-13T21:30:01+08:00",
+      "checked_at": "2026-12-14T11:55:45+08:00",
       "records": 1,
-      "url": "https://store.steampowered.com/app/5476120/",
+      "url": "https://store.steampowered.com/app/5516980/",
       "error": null
     },
     {
-      "id": "steam_reviews_5476120",
-      "name": "Cruisopolis: Cruise Line Tycoon 评价数据",
+      "id": "steam_reviews_5516980",
+      "name": "Tidy Up: Bricks n Blocks 评价数据",
       "status": "error",
-      "checked_at": "2026-12-13T21:30:01+08:00",
+      "checked_at": "2026-12-14T11:55:45+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/5476120",
+      "url": "https://store.steampowered.com/appreviews/5516980",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_4653390",
-      "name": "Deep Space Miner 官方日期",
+      "id": "steam_details_5210430",
+      "name": "Break the Piñatas 官方日期",
       "status": "ok",
-      "checked_at": "2026-12-13T21:30:01+08:00",
+      "checked_at": "2026-12-14T11:55:45+08:00",
       "records": 1,
-      "url": "https://store.steampowered.com/app/4653390/",
+      "url": "https://store.steampowered.com/app/5210430/",
       "error": null
     },
     {
-      "id": "steam_reviews_4653390",
-      "name": "Deep Space Miner 评价数据",
+      "id": "steam_reviews_5210430",
+      "name": "Break the Piñatas 评价数据",
       "status": "error",
-      "checked_at": "2026-12-13T21:30:01+08:00",
+      "checked_at": "2026-12-14T11:55:45+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/4653390",
+      "url": "https://store.steampowered.com/appreviews/5210430",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_5493880",
-      "name": "Home Sweet Bunker: Bunker Tycoon 官方日期",
+      "id": "steam_details_5534310",
+      "name": "Find The Needle: Haystack Hunt 官方日期",
       "status": "ok",
-      "checked_at": "2026-12-13T21:30:01+08:00",
+      "checked_at": "2026-12-14T11:55:45+08:00",
       "records": 1,
-      "url": "https://store.steampowered.com/app/5493880/",
+      "url": "https://store.steampowered.com/app/5534310/",
       "error": null
     },
     {
-      "id": "steam_reviews_5493880",
-      "name": "Home Sweet Bunker: Bunker Tycoon 评价数据",
+      "id": "steam_reviews_5534310",
+      "name": "Find The Needle: Haystack Hunt 评价数据",
       "status": "error",
-      "checked_at": "2026-12-13T21:30:01+08:00",
+      "checked_at": "2026-12-14T11:55:45+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/5493880",
+      "url": "https://store.steampowered.com/appreviews/5534310",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_5119450",
-      "name": "Pending Review 官方日期",
+      "id": "steam_details_4949800",
+      "name": "Click the Faithless 官方日期",
       "status": "ok",
-      "checked_at": "2026-12-13T21:30:01+08:00",
+      "checked_at": "2026-12-14T11:55:45+08:00",
       "records": 1,
-      "url": "https://store.steampowered.com/app/5119450/",
+      "url": "https://store.steampowered.com/app/4949800/",
       "error": null
     },
     {
-      "id": "steam_reviews_5119450",
-      "name": "Pending Review 评价数据",
+      "id": "steam_reviews_4949800",
+      "name": "Click the Faithless 评价数据",
       "status": "error",
-      "checked_at": "2026-12-13T21:30:01+08:00",
+      "checked_at": "2026-12-14T11:55:45+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/5119450",
+      "url": "https://store.steampowered.com/appreviews/4949800",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_4952940",
-      "name": "Background RPG 官方日期",
+      "id": "steam_details_3237870",
+      "name": "Cloudy with a Chance of Kittens 官方日期",
       "status": "ok",
-      "checked_at": "2026-12-13T21:30:01+08:00",
+      "checked_at": "2026-12-14T11:55:45+08:00",
       "records": 1,
-      "url": "https://store.steampowered.com/app/4952940/",
+      "url": "https://store.steampowered.com/app/3237870/",
       "error": null
     },
     {
-      "id": "steam_reviews_4952940",
-      "name": "Background RPG 评价数据",
+      "id": "steam_reviews_3237870",
+      "name": "Cloudy with a Chance of Kittens 评价数据",
       "status": "error",
-      "checked_at": "2026-12-13T21:30:01+08:00",
+      "checked_at": "2026-12-14T11:55:45+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/4952940",
+      "url": "https://store.steampowered.com/appreviews/3237870",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_4890230",
-      "name": "I AM MILK 官方日期",
+      "id": "steam_details_2151730",
+      "name": "这不是罗马 官方日期",
       "status": "ok",
-      "checked_at": "2026-12-13T21:30:01+08:00",
+      "checked_at": "2026-12-14T11:55:45+08:00",
       "records": 1,
-      "url": "https://store.steampowered.com/app/4890230/",
+      "url": "https://store.steampowered.com/app/2151730/",
       "error": null
     },
     {
-      "id": "steam_reviews_4890230",
-      "name": "I AM MILK 评价数据",
+      "id": "steam_reviews_2151730",
+      "name": "这不是罗马 评价数据",
       "status": "error",
-      "checked_at": "2026-12-13T21:30:01+08:00",
+      "checked_at": "2026-12-14T11:55:45+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/4890230",
+      "url": "https://store.steampowered.com/appreviews/2151730",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_5267840",
-      "name": "星河接龙 官方日期",
+      "id": "steam_details_5172860",
+      "name": "亡灵苏生 官方日期",
       "status": "ok",
-      "checked_at": "2026-12-13T21:30:01+08:00",
+      "checked_at": "2026-12-14T11:55:45+08:00",
       "records": 1,
-      "url": "https://store.steampowered.com/app/5267840/",
+      "url": "https://store.steampowered.com/app/5172860/",
       "error": null
     },
     {
-      "id": "steam_reviews_5267840",
-      "name": "星河接龙 评价数据",
+      "id": "steam_reviews_5172860",
+      "name": "亡灵苏生 评价数据",
       "status": "error",
-      "checked_at": "2026-12-13T21:30:01+08:00",
+      "checked_at": "2026-12-14T11:55:45+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/5267840",
+      "url": "https://store.steampowered.com/appreviews/5172860",
       "error": "JSONDecodeError"
     },
     {
       "id": "benchmark",
       "name": "沪深300市场对照",
       "status": "ok",
-      "checked_at": "2026-12-13T21:30:38+08:00",
+      "checked_at": "2026-12-14T11:56:18+08:00",
       "records": 955,
       "url": "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_data=/CN_MarketDataService.getKLineData",
       "error": null
@@ -206,7 +206,7 @@
       "id": "holdings_516770",
       "name": "游戏ETF华泰柏瑞持仓",
       "status": "ok",
-      "checked_at": "2026-12-13T21:30:41+08:00",
+      "checked_at": "2026-12-14T11:56:21+08:00",
       "records": 15,
       "url": "https://fundf10.eastmoney.com/ccmx_516770.html",
       "error": null
@@ -215,16 +215,16 @@
       "id": "prices_516770",
       "name": "游戏ETF华泰柏瑞行情",
       "status": "ok",
-      "checked_at": "2026-12-13T21:30:01+08:00",
+      "checked_at": "2026-12-14T11:55:45+08:00",
       "records": 955,
-      "url": "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_data=/CN_MarketDataService.getKLineData?symbol=sh516770&scale=240&ma=no&datalen=1023",
-      "error": "Eastmoney: RemoteProtocolError"
+      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.516770&klt=101&fqt=0&beg=20230101&end=20500101",
+      "error": null
     },
     {
       "id": "holdings_159869",
       "name": "游戏ETF华夏持仓",
       "status": "ok",
-      "checked_at": "2026-12-13T21:30:43+08:00",
+      "checked_at": "2026-12-14T11:56:23+08:00",
       "records": 10,
       "url": "https://fundf10.eastmoney.com/ccmx_159869.html",
       "error": null
@@ -233,16 +233,16 @@
       "id": "prices_159869",
       "name": "游戏ETF华夏行情",
       "status": "ok",
-      "checked_at": "2026-12-13T21:30:01+08:00",
+      "checked_at": "2026-12-14T11:55:45+08:00",
       "records": 955,
-      "url": "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_data=/CN_MarketDataService.getKLineData?symbol=sz159869&scale=240&ma=no&datalen=1023",
-      "error": "Eastmoney: RemoteProtocolError"
+      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.159869&klt=101&fqt=0&beg=20230101&end=20500101",
+      "error": null
     },
     {
       "id": "holdings_516010",
       "name": "游戏ETF国泰持仓",
       "status": "ok",
-      "checked_at": "2026-12-13T21:30:44+08:00",
+      "checked_at": "2026-12-14T11:56:24+08:00",
       "records": 28,
       "url": "https://fundf10.eastmoney.com/ccmx_516010.html",
       "error": null
@@ -251,10 +251,10 @@
       "id": "prices_516010",
       "name": "游戏ETF国泰行情",
       "status": "ok",
-      "checked_at": "2026-12-13T21:30:01+08:00",
+      "checked_at": "2026-12-14T11:55:45+08:00",
       "records": 955,
-      "url": "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_data=/CN_MarketDataService.getKLineData?symbol=sh516010&scale=240&ma=no&datalen=1023",
-      "error": "Eastmoney: RemoteProtocolError"
+      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.516010&klt=101&fqt=0&beg=20230101&end=20500101",
+      "error": null
     }
   ],
   "strategy_version": "1.0.0-heuristic",
@@ -274,6 +274,6 @@
   "latest_market_date": "2026-12-11",
   "market_calendar_status": "已核验 2026 年上交所休市表；跨年及缺失应完成交易日时暂停判断",
   "build_status": "production_build_passed",
-  "build_commit": "15ed38b4a2eb9b95d6ae432b5b6090e6276d4271",
-  "build_run_url": "https://github.com/zjjxwpstcnsm-gif/game516770/actions/runs/49115580329"
+  "build_commit": "f7261eff72548d5268d96add5b1528591e93b43c",
+  "build_run_url": "https://github.com/zjjxwpstcnsm-gif/game516770/actions/runs/49208637553"
 }
