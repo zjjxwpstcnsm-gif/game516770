@@ -1,9 +1,201 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-14T11:56:24+08:00",
+  "generated_at": "2026-12-14T22:11:14+08:00",
   "timezone": "Asia/Shanghai",
-  "data_cutoff_time": "2026-12-11T15:00:00+08:00",
+  "data_cutoff_time": "2026-12-14T15:00:00+08:00",
   "news": [
+    {
+      "id": "46eb907b47c94858d0cc",
+      "title": "7 independent games from 2026 that delighted the PlayStation Indies team",
+      "url": "https://blog.playstation.com/2026/12/14/7-independent-games-from-2026-that-delighted-the-playstation-indies-team",
+      "source": "PlayStation Blog",
+      "published_at": "2026-12-14T14:01:03+00:00",
+      "collected_at": "2026-12-14T22:10:50+08:00",
+      "game_ids": [],
+      "category": "industry",
+      "summary": "From unforgettable stories and unique worlds to fresh gameplay experiences and unexpected surprises, these standout Indie games released over the past year showcase the incredible creativity of independent developers. Whatever your taste, there&#8217;s something here worth discovering and plenty of reasons to jump in and play. Big Walk Forget counting your steps. In Big Walk, [&#8230;]",
+      "verification_status": "verified",
+      "credibility_score": 95,
+      "limitations": [
+        "仅使用公开订阅摘要，未存储网页全文"
+      ],
+      "source_type": "official",
+      "summary_status": "source_excerpt",
+      "summary_language": null
+    },
+    {
+      "id": "255c6418b0f1cd03dc69",
+      "title": "The KOTOR Remake won't be word-for-word retelling the original: 'It's the same characters, it's the same story, but some things are a little bit different'",
+      "url": "https://www.pcgamer.com/games/rpg/the-kotor-remake-wont-be-word-for-word-retelling-the-original-its-the-same-characters-its-the-same-story-but-some-things-are-a-little-bit-different",
+      "source": "PC Gamer",
+      "published_at": "2026-12-14T14:00:00+00:00",
+      "collected_at": "2026-12-14T22:10:51+08:00",
+      "game_ids": [],
+      "category": "industry",
+      "summary": "\"Muchu shaka paka.\"",
+      "verification_status": "reported",
+      "credibility_score": 75,
+      "limitations": [
+        "仅使用公开订阅摘要，未存储网页全文"
+      ],
+      "source_type": "media",
+      "summary_status": "source_excerpt",
+      "summary_language": null
+    },
+    {
+      "id": "edf737374b6de2dc6f9a",
+      "title": "Knights of the Old Republic Remake no longer based on D&D mechanics, but 'it's still party-based, it's still tactical'",
+      "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-no-longer-based-on-d-and-d-mechanics-but-its-still-party-based-its-still-tactical",
+      "source": "PC Gamer",
+      "published_at": "2026-12-14T14:00:00+00:00",
+      "collected_at": "2026-12-14T22:10:51+08:00",
+      "game_ids": [
+        "steam-5537900"
+      ],
+      "category": "industry",
+      "summary": "Unclear if I'll still be slamming the Power Attack button as much as I used to.",
+      "verification_status": "reported",
+      "credibility_score": 75,
+      "limitations": [
+        "仅使用公开订阅摘要，未存储网页全文"
+      ],
+      "source_type": "media",
+      "summary_status": "source_excerpt",
+      "summary_language": null
+    },
+    {
+      "id": "2b17c05d30369e92b3bd",
+      "title": "Pragmata's early builds were so rough that Capcom's QA team asked for 'that development time back' because it had been wasted",
+      "url": "https://www.pcgamer.com/games/third-person-shooter/pragmatas-early-builds-were-so-rough-that-capcoms-qa-team-asked-for-that-development-time-back-because-it-had-been-wasted",
+      "source": "PC Gamer",
+      "published_at": "2026-12-14T13:48:00+00:00",
+      "collected_at": "2026-12-14T22:10:51+08:00",
+      "game_ids": [],
+      "category": "industry",
+      "summary": "\"One good thing about the QA team at Capcom is they will give you very honest feedback.\"",
+      "verification_status": "reported",
+      "credibility_score": 75,
+      "limitations": [
+        "仅使用公开订阅摘要，未存储网页全文"
+      ],
+      "source_type": "media",
+      "summary_status": "source_excerpt",
+      "summary_language": null
+    },
+    {
+      "id": "e7e992e4ace50a21693a",
+      "title": "I installed wheels on my gaming desk and this tiny upgrade has made a huge difference",
+      "url": "https://www.pcgamer.com/hardware/gaming-desks/i-installed-wheels-on-my-gaming-desk-and-this-tiny-upgrade-has-made-a-huge-difference",
+      "source": "PC Gamer",
+      "published_at": "2026-12-14T13:36:54+00:00",
+      "collected_at": "2026-12-14T22:10:51+08:00",
+      "game_ids": [],
+      "category": "industry",
+      "summary": "I've tested a few of Secretlab's new Magnus accessories and it's the casters I'm impressed with most.",
+      "verification_status": "reported",
+      "credibility_score": 75,
+      "limitations": [
+        "仅使用公开订阅摘要，未存储网页全文"
+      ],
+      "source_type": "media",
+      "summary_status": "source_excerpt",
+      "summary_language": null
+    },
+    {
+      "id": "7951f9474dbec9eec398",
+      "title": "PBA Pro Bowling 2027 rolls onto PS5 December 17",
+      "url": "https://blog.playstation.com/2026/12/14/pba-pro-bowling-2027-rolls-onto-ps5-december-17",
+      "source": "PlayStation Blog",
+      "published_at": "2026-12-14T13:00:11+00:00",
+      "collected_at": "2026-12-14T22:10:50+08:00",
+      "game_ids": [],
+      "category": "industry",
+      "summary": "Hey PlayStation community! PBA Pro Bowling 2027 is coming to PS5 on December 17. This is our first back-to-back release for the series, so we wanted to explain why, show you what&#8217;s new, and give you an exclusive first look at our launch DLC. Why a new game and not just an update? We put [&#8230;]",
+      "verification_status": "verified",
+      "credibility_score": 95,
+      "limitations": [
+        "仅使用公开订阅摘要，未存储网页全文"
+      ],
+      "source_type": "official",
+      "summary_status": "source_excerpt",
+      "summary_language": null
+    },
+    {
+      "id": "216105c291be3249e968",
+      "title": "Sapphire seems to be warning PC gamers of another incoming AMD GPU price hike",
+      "url": "https://www.pcgamer.com/hardware/graphics-cards/sapphire-seems-to-be-warning-pc-gamers-of-another-incoming-amd-gpu-price-hike",
+      "source": "PC Gamer",
+      "published_at": "2026-12-14T12:40:08+00:00",
+      "collected_at": "2026-12-14T22:10:51+08:00",
+      "game_ids": [],
+      "category": "industry",
+      "summary": "The Japanese X account is either warning gamers it's going to get even tougher... or is just, y'know, marketing.",
+      "verification_status": "reported",
+      "credibility_score": 75,
+      "limitations": [
+        "仅使用公开订阅摘要，未存储网页全文"
+      ],
+      "source_type": "media",
+      "summary_status": "source_excerpt",
+      "summary_language": null
+    },
+    {
+      "id": "6d6bce34840b1870d07e",
+      "title": "Ciri's new actor in The Witcher 4 says Geralt's VA Doug Cockle, was 'really down to earth' and is 'so committed to the games and the fan base'",
+      "url": "https://www.pcgamer.com/games/the-witcher/ciris-new-actor-in-the-witcher-4-says-geralts-va-doug-cockle-was-really-down-to-earth-and-is-so-committed-to-the-games-and-the-fan-base",
+      "source": "PC Gamer",
+      "published_at": "2026-12-14T11:55:31+00:00",
+      "collected_at": "2026-12-14T22:10:51+08:00",
+      "game_ids": [],
+      "category": "industry",
+      "summary": "Ciara Berkeley's been getting her mocap legs.",
+      "verification_status": "reported",
+      "credibility_score": 75,
+      "limitations": [
+        "仅使用公开订阅摘要，未存储网页全文"
+      ],
+      "source_type": "media",
+      "summary_status": "source_excerpt",
+      "summary_language": null
+    },
+    {
+      "id": "a845576d01359023672a",
+      "title": "Final Fantasy 7 Revelation demands 250 GB of SSD space as a minimum requirement, causing me to exclaim: 'In this economy?!?'",
+      "url": "https://www.pcgamer.com/hardware/storage/final-fantasy-7-revelation-demands-250-gb-of-ssd-space-as-a-minimum-requirement-causing-me-to-exclaim-in-this-economy",
+      "source": "PC Gamer",
+      "published_at": "2026-12-14T11:48:25+00:00",
+      "collected_at": "2026-12-14T22:10:51+08:00",
+      "game_ids": [],
+      "category": "industry",
+      "summary": "Think of my precious gigabytes.",
+      "verification_status": "reported",
+      "credibility_score": 75,
+      "limitations": [
+        "仅使用公开订阅摘要，未存储网页全文"
+      ],
+      "source_type": "media",
+      "summary_status": "source_excerpt",
+      "summary_language": null
+    },
+    {
+      "id": "3a2289d3b9b667445909",
+      "title": "Escape from Tarkov servers down 'indefinitely' as unscheduled maintenance lasts over 12 hours",
+      "url": "https://www.pcgamer.com/games/fps/escape-from-tarkov-servers-down-indefinitely-as-unscheduled-maintenance-lasts-over-12-hours",
+      "source": "PC Gamer",
+      "published_at": "2026-12-14T11:13:39+00:00",
+      "collected_at": "2026-12-14T22:10:51+08:00",
+      "game_ids": [],
+      "category": "industry",
+      "summary": "The extraction shooter is experiencing \"unexpected technical issues on the backend\".",
+      "verification_status": "reported",
+      "credibility_score": 75,
+      "limitations": [
+        "仅使用公开订阅摘要，未存储网页全文"
+      ],
+      "source_type": "media",
+      "summary_status": "source_excerpt",
+      "summary_language": null
+    },
     {
       "id": "c7ad19d1efffc1f5c112",
       "title": "Thief's light-touch steampunk works because it makes industrialization and technology seem threatening: 'It's an invasion from the future'",
@@ -3040,6 +3232,25 @@
       "summary_language": null
     },
     {
+      "id": "0050c0c5aea7b69e47cd",
+      "title": "🍳 What's cooking? Upcoming December 18th Update!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137113915",
+      "source": "Steam 官方公告",
+      "published_at": "2026-12-10T10:11:44+00:00",
+      "collected_at": "2026-12-14T22:10:38+08:00",
+      "game_ids": [],
+      "category": "industry",
+      "summary": "Hello everyone!This is Alfred, the Game Director.It's been a little over two weeks since FOOD DEVILS launched in Early Access, and we've already been working on quite a few improvements to the game!First of all, I wanted to thank everyone who's been playing Food Devils, sharing their feedback and experimenting with all sorts of crazy builds. I'm glad you're enjoying the game so far!➡️ An update is scheduled to release on December 18th. The main purpose of this update is to stabilize the launch e",
+      "verification_status": "verified",
+      "credibility_score": 95,
+      "limitations": [
+        "仅使用公开订阅摘要，未存储网页全文"
+      ],
+      "source_type": "official",
+      "summary_status": "source_excerpt",
+      "summary_language": null
+    },
+    {
       "id": "3a39f756ccc928cbebed",
       "title": "Nvidia finally launches Reflex 2 in The Finals – claims up to 74% latency reduction and hopefully more games to join soon",
       "url": "https://www.pcgamer.com/hardware/nvidia-finally-launches-reflex-2-in-the-finals-claims-up-to-74-percent-latency-reduction-and-hopefully-more-games-to-join-soon",
@@ -4640,6 +4851,25 @@
         "仅使用公开订阅摘要，未存储网页全文"
       ],
       "source_type": "media",
+      "summary_status": "source_excerpt",
+      "summary_language": null
+    },
+    {
+      "id": "e04731f39c91e5e39d5e",
+      "title": "New Game Review start screen",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567591984",
+      "source": "Steam 官方公告",
+      "published_at": "2026-12-08T16:13:21+00:00",
+      "collected_at": "2026-12-14T22:10:50+08:00",
+      "game_ids": [],
+      "category": "industry",
+      "summary": "Game Review has a new start screen: your coach sums up the game in one line, with the win graph, your accuracy and a count of every move grade. Close Blocade in the middle of a game and it takes you straight back into it when you reopen. The leaderboard now says \"Off the board\" when you're not ranked, instead of showing a rank you don't hold. The result card shows how the game ended and your rating change more reliably. In Bullseye, the board no longer moves when the table fills and the game sta",
+      "verification_status": "verified",
+      "credibility_score": 95,
+      "limitations": [
+        "仅使用公开订阅摘要，未存储网页全文"
+      ],
+      "source_type": "official",
       "summary_status": "source_excerpt",
       "summary_language": null
     },
@@ -12691,6 +12921,25 @@
       "summary_language": null
     },
     {
+      "id": "f47a423dee5063603a46",
+      "title": "Now available in Simplified Chinese",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852996153",
+      "source": "Steam 官方公告",
+      "published_at": "2026-11-29T17:04:08+00:00",
+      "collected_at": "2026-12-14T22:10:46+08:00",
+      "game_ids": [],
+      "category": "industry",
+      "summary": "The Agency now operates in Simplified Chinese (简体中文), with its own set of texts, number formatting and typeface. Change the language under Settings; new installations pick it up from your Steam language. Commendations are now also available in Simplified Chinese. Discord now shows your current rank and output while you play (desktop version). Text in the game can no longer be selected by accident while stamping.",
+      "verification_status": "verified",
+      "credibility_score": 95,
+      "limitations": [
+        "仅使用公开订阅摘要，未存储网页全文"
+      ],
+      "source_type": "official",
+      "summary_status": "source_excerpt",
+      "summary_language": null
+    },
+    {
       "id": "776c1c4a490e3bea469e",
       "title": "Prokop Jirsa, lead designer on Kingdom Come: Deliverance 2, talks us through the games on his PC and reveals the MMO that had a surprising influence on Warhorse's RPG: 'I really hate filler content with a passion'.",
       "url": "https://www.pcgamer.com/gaming-industry/prokop-jirsa-lead-designer-on-kingdom-come-deliverance-2-talks-us-through-the-games-on-his-pc-and-reveals-the-mmo-that-had-a-surprising-influence-on-warhorses-rpg-i-really-hate-filler-content-with-a-passion",
@@ -12805,6 +13054,25 @@
       "summary_language": null
     },
     {
+      "id": "e3fbc96b3cbf2c9a8dc0",
+      "title": "Bullseye online is here",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852995391",
+      "source": "Steam 官方公告",
+      "published_at": "2026-11-29T11:41:22+00:00",
+      "collected_at": "2026-12-14T22:10:50+08:00",
+      "game_ids": [],
+      "category": "industry",
+      "summary": "Bullseye online: four players on one 11×11 board, first to the centre wins. Pick Bullseye on the Play panel's split button and join a table. New ranks: Novice to Grandmaster, shown next to every name in a match. Player bios: add a short line about yourself on your profile.",
+      "verification_status": "verified",
+      "credibility_score": 95,
+      "limitations": [
+        "仅使用公开订阅摘要，未存储网页全文"
+      ],
+      "source_type": "official",
+      "summary_status": "source_excerpt",
+      "summary_language": null
+    },
+    {
       "id": "6af8f5da63383b6b23e1",
       "title": "New Language Support Added (ZH, RU, ES, VI, DE, FR)",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852995337",
@@ -12858,6 +13126,27 @@
         "仅使用公开订阅摘要，未存储网页全文"
       ],
       "source_type": "media",
+      "summary_status": "source_excerpt",
+      "summary_language": null
+    },
+    {
+      "id": "8898fd20a83daf568f08",
+      "title": "Game Translation v0.1.4 — System Tray Support & Google Gemma 3n",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852994928",
+      "source": "Steam 官方公告",
+      "published_at": "2026-11-29T06:48:50+00:00",
+      "collected_at": "2026-12-14T22:10:44+08:00",
+      "game_ids": [
+        "steam-5352510"
+      ],
+      "category": "industry",
+      "summary": "This update adds flexible window controls and a new default model for local translation. - System tray support: Choose what happens when you close or minimize the window. Each action can be configured separately to send the app to the system tray. Use the tray icon to restore the window or exit the app. - Google Gemma 3n as the default: Google Gemma 3n E2B is now the default local translation model. The original M2M100 model remains available, and you can switch between them in Translation & Res",
+      "verification_status": "verified",
+      "credibility_score": 95,
+      "limitations": [
+        "仅使用公开订阅摘要，未存储网页全文"
+      ],
+      "source_type": "official",
       "summary_status": "source_excerpt",
       "summary_language": null
     },
@@ -17033,6 +17322,27 @@
         "仅使用公开订阅摘要，未存储网页全文"
       ],
       "source_type": "media",
+      "summary_status": "source_excerpt",
+      "summary_language": null
+    },
+    {
+      "id": "14e9c4c09e1b6f29b8b8",
+      "title": "FOOD DEVILS is finally OUT! 🎉 +Development Updates Roadmap",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110446599",
+      "source": "Steam 官方公告",
+      "published_at": "2026-11-24T15:29:57+00:00",
+      "collected_at": "2026-12-14T22:10:38+08:00",
+      "game_ids": [
+        "steam-2861730"
+      ],
+      "category": "industry",
+      "summary": "Hello everyone!After 4 years of development (and a few more weeks of waiting than we'd anticipated...), I'm incredibly happy to announce that FOOD DEVILS is finally available on Steam!It's a little surreal to be writing this announcement after working on the game for so long, but here we are! ^^⭐ What's included in Early Access?15-20 hours of story and gameplay content, with plenty of replayability!4 distinct areas across 2 biomes, with their own monsters, bosses, ingredients and events.3 playab",
+      "verification_status": "verified",
+      "credibility_score": 95,
+      "limitations": [
+        "仅使用公开订阅摘要，未存储网页全文"
+      ],
+      "source_type": "official",
       "summary_status": "source_excerpt",
       "summary_language": null
     },
@@ -22694,314 +23004,6 @@
       "source_type": "media",
       "summary_status": "source_excerpt",
       "summary_language": null
-    },
-    {
-      "id": "80da120bccc32170e486",
-      "title": "The First Zombie launches December 16",
-      "url": "https://www.gematsu.com/2026/11/the-first-zombie-launches-december-16",
-      "source": "Gematsu",
-      "published_at": "2026-11-18T22:32:03+00:00",
-      "collected_at": "2026-11-19T15:28:37+08:00",
-      "game_ids": [],
-      "category": "release",
-      "summary": "The First Zombie, the &#8220;reverse&#8221; zombie game produced by Kentaro Fujii of Japanese variety show &hellip;",
-      "verification_status": "reported",
-      "credibility_score": 80,
-      "limitations": [
-        "仅使用公开订阅摘要，未存储网页全文"
-      ],
-      "source_type": "media",
-      "summary_status": "source_excerpt",
-      "summary_language": null
-    },
-    {
-      "id": "bf1158e21b56ce9f8550",
-      "title": "Flak Simulator Devlog | What’s Playable at Early Access Launch",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110426256",
-      "source": "Steam 官方公告",
-      "published_at": "2026-11-18T22:30:08+00:00",
-      "collected_at": "2026-11-28T15:51:56+08:00",
-      "game_ids": [
-        "steam-5268810"
-      ],
-      "category": "release",
-      "summary": "Flak Simulator launches in Steam Early Access on November 26, 2026. When a bomber formation appears, someone has to spot it, someone has to get ammunition to the gun, and the crew has to get a shot off before the formation passes. Sharing that work is what Flak Simulator is built around. What you’ll play at launch The launch lineup covers two locations and three scenarios. In co-op, you share the jobs around the battery. You can also play with AI crew, who fill any open positions at the guns. In",
-      "verification_status": "verified",
-      "credibility_score": 95,
-      "limitations": [
-        "仅使用公开订阅摘要，未存储网页全文"
-      ],
-      "source_type": "official",
-      "summary_status": "source_excerpt",
-      "summary_language": null
-    },
-    {
-      "id": "5aacc243f461c5fa1447",
-      "title": "Clair Obscur: Expedition 33 lead writer left Sandfall Interactive last summer: 'We've parted ways'",
-      "url": "https://www.pcgamer.com/games/rpg/clair-obscur-expedition-33-lead-writer-left-sandfall-interactive-last-summer-weve-parted-ways",
-      "source": "PC Gamer",
-      "published_at": "2026-11-18T22:29:32+00:00",
-      "collected_at": "2026-11-19T15:28:37+08:00",
-      "game_ids": [],
-      "category": "industry",
-      "summary": "Jennifer Svedberg-Yen says she left the studio in July after finishing up work on the studio's hit RPG.",
-      "verification_status": "reported",
-      "credibility_score": 75,
-      "limitations": [
-        "仅使用公开订阅摘要，未存储网页全文"
-      ],
-      "source_type": "media",
-      "summary_status": "source_excerpt",
-      "summary_language": null
-    },
-    {
-      "id": "c2e7e40617cf2d07259b",
-      "title": "Devolver's not just launching a game on the same day as GTA 6, it's using a shot-by-shot remake of the GTA 6 launch trailer too",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/devolvers-not-just-launching-a-game-on-the-same-day-as-gta-6-its-using-a-shot-by-shot-remake-of-the-gta-6-launch-trailer-too",
-      "source": "PC Gamer",
-      "published_at": "2026-11-18T22:12:08+00:00",
-      "collected_at": "2026-11-19T15:28:37+08:00",
-      "game_ids": [],
-      "category": "release",
-      "summary": "Ever see cartoon rodents get it on in the shower? Do you want to?",
-      "verification_status": "reported",
-      "credibility_score": 75,
-      "limitations": [
-        "仅使用公开订阅摘要，未存储网页全文"
-      ],
-      "source_type": "media",
-      "summary_status": "source_excerpt",
-      "summary_language": null
-    },
-    {
-      "id": "d1d0d8ae0fcca0aeb18a",
-      "title": "GTA 6 airport location: Here's where to earn your wings less than legally",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-airport-location",
-      "source": "PC Gamer",
-      "published_at": "2026-11-18T21:52:44+00:00",
-      "collected_at": "2026-11-19T15:28:37+08:00",
-      "game_ids": [],
-      "category": "industry",
-      "summary": "Head to the VCIA runway to hop in the cockpit of your commercial jets and utility vehicles of choice.",
-      "verification_status": "reported",
-      "credibility_score": 75,
-      "limitations": [
-        "仅使用公开订阅摘要，未存储网页全文"
-      ],
-      "source_type": "media",
-      "summary_status": "source_excerpt",
-      "summary_language": null
-    },
-    {
-      "id": "ce51ebaf0f4f4fc86fe0",
-      "title": "Rockstar says a PS5 Pro is simply 'not powerful enough' for 60 fps GTA 6, as I crack a smile at my 5090",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-says-a-ps5-pro-is-simply-not-powerful-enough-for-60-fps-gta-6-as-i-crack-a-smile-at-my-5090",
-      "source": "PC Gamer",
-      "published_at": "2026-11-18T21:51:35+00:00",
-      "collected_at": "2026-11-19T15:28:37+08:00",
-      "game_ids": [],
-      "category": "industry",
-      "summary": "The consoles just aren't up to the task.",
-      "verification_status": "reported",
-      "credibility_score": 75,
-      "limitations": [
-        "仅使用公开订阅摘要，未存储网页全文"
-      ],
-      "source_type": "media",
-      "summary_status": "source_excerpt",
-      "summary_language": null
-    },
-    {
-      "id": "78f0964a942395f1db50",
-      "title": "Befuddled Japanese player fights GTA 6 controls, loses, becomes 'guy chugging two shakes I accidentally bought while walking around in a squat'",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/befuddled-japanese-player-fights-gta-6-controls-loses-becomes-guy-chugging-two-shakes-i-accidentally-bought-while-walking-around-in-a-squat",
-      "source": "PC Gamer",
-      "published_at": "2026-11-18T21:48:24+00:00",
-      "collected_at": "2026-11-19T15:28:37+08:00",
-      "game_ids": [],
-      "category": "industry",
-      "summary": "No matter how much money you spend, players will find a way to make your game look doofy.",
-      "verification_status": "reported",
-      "credibility_score": 75,
-      "limitations": [
-        "仅使用公开订阅摘要，未存储网页全文"
-      ],
-      "source_type": "media",
-      "summary_status": "source_excerpt",
-      "summary_language": null
-    },
-    {
-      "id": "3d223c2895f294aabe98",
-      "title": "WoW: Forever is huge: Players have created over 15 million characters so far",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-is-huge-players-have-created-over-15-million-characters-so-far",
-      "source": "PC Gamer",
-      "published_at": "2026-11-18T21:34:18+00:00",
-      "collected_at": "2026-11-19T15:28:37+08:00",
-      "game_ids": [],
-      "category": "industry",
-      "summary": "Blizzard has called it \"the biggest launch in WoW history by peak concurrent players.\"",
-      "verification_status": "reported",
-      "credibility_score": 75,
-      "limitations": [
-        "仅使用公开订阅摘要，未存储网页全文"
-      ],
-      "source_type": "media",
-      "summary_status": "source_excerpt",
-      "summary_language": null
-    },
-    {
-      "id": "3e672aac74ee23570684",
-      "title": "Hotfix: Faster Loading",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110425896",
-      "source": "Steam 官方公告",
-      "published_at": "2026-11-18T20:25:10+00:00",
-      "collected_at": "2026-12-11T10:46:23+08:00",
-      "game_ids": [],
-      "category": "industry",
-      "summary": "Hey Puzzlers! Small hotfix: ChangesFaster loading when the game starts.Much faster loading when returning to the main menu.Matching \"no modifiers\" icon on the finished screen. Thanks for playing!",
-      "verification_status": "verified",
-      "credibility_score": 95,
-      "limitations": [
-        "仅使用公开订阅摘要，未存储网页全文"
-      ],
-      "source_type": "official",
-      "summary_status": "source_excerpt",
-      "summary_language": null
-    },
-    {
-      "id": "7702d9f2209a7228515f",
-      "title": "I finished GTA 6's main story: Ask me anything! (except for major spoilers)",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/i-finished-gta-6s-main-story-ask-me-anything-except-for-major-spoilers",
-      "source": "PC Gamer",
-      "published_at": "2026-11-18T20:23:24+00:00",
-      "collected_at": "2026-11-19T15:28:37+08:00",
-      "game_ids": [],
-      "category": "industry",
-      "summary": "Got some burning questions for someone who's already spent 100 hours in GTA 6? Drop queries in the comments and I'll answer them.",
-      "verification_status": "reported",
-      "credibility_score": 75,
-      "limitations": [
-        "仅使用公开订阅摘要，未存储网页全文"
-      ],
-      "source_type": "media",
-      "summary_status": "source_excerpt",
-      "summary_language": null
-    },
-    {
-      "id": "fbb4fb284627774ce203",
-      "title": "Homura Hime coming to PS5 in 2027",
-      "url": "https://www.gematsu.com/2026/11/homura-hime-coming-to-ps5-in-2027",
-      "source": "Gematsu",
-      "published_at": "2026-11-18T20:05:22+00:00",
-      "collected_at": "2026-11-19T15:28:37+08:00",
-      "game_ids": [],
-      "category": "industry",
-      "summary": "Publisher PLAYISM and developer Crimson Dusk will release 3D bullet hell action game Homura Hime &hellip;",
-      "verification_status": "reported",
-      "credibility_score": 80,
-      "limitations": [
-        "仅使用公开订阅摘要，未存储网页全文"
-      ],
-      "source_type": "media",
-      "summary_status": "source_excerpt",
-      "summary_language": null
-    },
-    {
-      "id": "347df813e8ed063ca3bc",
-      "title": "GTA 6 changes the way you steal cars: here's everything you need to know about slim jims, key cloners, and tracking devices",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-steal-cars",
-      "source": "PC Gamer",
-      "published_at": "2026-11-18T19:22:44+00:00",
-      "collected_at": "2026-11-19T15:28:37+08:00",
-      "game_ids": [],
-      "category": "industry",
-      "summary": "Cars have gotten smarter, but so have you.",
-      "verification_status": "reported",
-      "credibility_score": 75,
-      "limitations": [
-        "仅使用公开订阅摘要，未存储网页全文"
-      ],
-      "source_type": "media",
-      "summary_status": "source_excerpt",
-      "summary_language": null
-    },
-    {
-      "id": "21477c4911ff35f423ae",
-      "title": "Warchaic Is Out Now!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110425657",
-      "source": "Steam 官方公告",
-      "published_at": "2026-11-18T19:11:49+00:00",
-      "collected_at": "2026-11-23T15:42:11+08:00",
-      "game_ids": [
-        "steam-5094400"
-      ],
-      "category": "industry",
-      "summary": "A huge thank you to everyone who has followed, played, or is about to join us on this journey. Your support means the world to us.We'll always be here to listen to your feedback and make Warchaic even better.See you on the battlefield! ⚔️",
-      "verification_status": "verified",
-      "credibility_score": 95,
-      "limitations": [
-        "仅使用公开订阅摘要，未存储网页全文"
-      ],
-      "source_type": "official",
-      "summary_status": "source_excerpt",
-      "summary_language": null
-    },
-    {
-      "id": "8081b3338dbc2448ec6b",
-      "title": "Embark Studios apologizes for replacing esports casters with AI voices in now-deleted The Finals video",
-      "url": "https://www.pcgamer.com/software/ai/embark-studios-apologizes-for-replacing-esports-casters-with-ai-voices-in-now-deleted-the-finals-video",
-      "source": "PC Gamer",
-      "published_at": "2026-11-18T19:10:43+00:00",
-      "collected_at": "2026-11-19T15:28:37+08:00",
-      "game_ids": [],
-      "category": "industry",
-      "summary": "The studio pulled the video after a wave of complaints and said replacing the casters who actually worked the tournament with AI voices \"wasn’t the right call.\"",
-      "verification_status": "reported",
-      "credibility_score": 75,
-      "limitations": [
-        "仅使用公开订阅摘要，未存储网页全文"
-      ],
-      "source_type": "media",
-      "summary_status": "source_excerpt",
-      "summary_language": null
-    },
-    {
-      "id": "2d5406fe57809f646353",
-      "title": "Way Too Many Fish v1.0.4",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110425607",
-      "source": "Steam 官方公告",
-      "published_at": "2026-11-18T18:56:09+00:00",
-      "collected_at": "2026-11-21T01:54:55+08:00",
-      "game_ids": [],
-      "category": "industry",
-      "summary": "-Seahorses are normal size now -Made location for some starfish in book more apparent -Region lock upgrades by requiring upgrades from previous region to avoid skipping ahead",
-      "verification_status": "verified",
-      "credibility_score": 95,
-      "limitations": [
-        "仅使用公开订阅摘要，未存储网页全文"
-      ],
-      "source_type": "official",
-      "summary_status": "source_excerpt",
-      "summary_language": null
-    },
-    {
-      "id": "5e3a609925995fcdb4d4",
-      "title": "How to get a snap gun in GTA 6",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-snap-gun",
-      "source": "PC Gamer",
-      "published_at": "2026-11-18T18:29:10+00:00",
-      "collected_at": "2026-11-19T15:28:37+08:00",
-      "game_ids": [],
-      "category": "industry",
-      "summary": "Forget lockpicks, it's all about the snap gun now.",
-      "verification_status": "reported",
-      "credibility_score": 75,
-      "limitations": [
-        "仅使用公开订阅摘要，未存储网页全文"
-      ],
-      "source_type": "media",
-      "summary_status": "source_excerpt",
-      "summary_language": null
     }
   ],
   "games": [
@@ -23026,7 +23028,7 @@
       "steam_display_release_date": "2024-08-19",
       "release_date_precision": "day",
       "release_source": "https://store.steampowered.com/app/2358720/",
-      "release_checked_at": "2026-12-14T11:55:45+08:00",
+      "release_checked_at": "2026-12-14T22:10:36+08:00",
       "release_coming_soon": false,
       "heat_evidence": {
         "review_count": null,
@@ -23429,7 +23431,7 @@
       "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
       "investment_relation": "无明确关联",
       "discovery_source": "https://store.steampowered.com/api/featuredcategories",
-      "discovered_at": "2026-12-14T11:55:45+08:00",
+      "discovered_at": "2026-12-14T22:10:36+08:00",
       "heat_evidence": {
         "review_count": null,
         "positive_ratio": null,
@@ -23597,7 +23599,7 @@
       "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
       "investment_relation": "无明确关联",
       "discovery_source": "https://store.steampowered.com/api/featuredcategories",
-      "discovered_at": "2026-12-14T11:55:45+08:00",
+      "discovered_at": "2026-12-14T22:10:36+08:00",
       "release_date_raw": "2025 年 3 月 4 日",
       "steam_display_release_date": "2025-03-04",
       "release_date_precision": "day",
@@ -25099,12 +25101,12 @@
           "media_coverage"
         ]
       },
-      "release_date_raw": "即将推出",
-      "steam_display_release_date": null,
-      "release_date_precision": "unknown",
+      "release_date_raw": "2026 年 11 月 24 日",
+      "steam_display_release_date": "2026-11-24",
+      "release_date_precision": "day",
       "release_source": "https://store.steampowered.com/app/2861730/",
-      "release_checked_at": "2026-11-08T14:04:40+08:00",
-      "release_coming_soon": true
+      "release_checked_at": "2026-12-14T22:10:36+08:00",
+      "release_coming_soon": false
     },
     {
       "id": "steam-5095030",
@@ -25145,7 +25147,7 @@
       "steam_display_release_date": "2026-11-03",
       "release_date_precision": "day",
       "release_source": "https://store.steampowered.com/app/5095030/",
-      "release_checked_at": "2026-11-08T14:04:40+08:00",
+      "release_checked_at": "2026-12-14T22:10:36+08:00",
       "release_coming_soon": false
     },
     {
@@ -25219,12 +25221,12 @@
           "media_coverage"
         ]
       },
-      "release_date_raw": "即将推出",
-      "steam_display_release_date": null,
-      "release_date_precision": "unknown",
+      "release_date_raw": "2026 年 11 月 22 日",
+      "steam_display_release_date": "2026-11-22",
+      "release_date_precision": "day",
       "release_source": "https://store.steampowered.com/app/5352510/",
-      "release_checked_at": "2026-11-08T14:04:40+08:00",
-      "release_coming_soon": true
+      "release_checked_at": "2026-12-14T22:10:36+08:00",
+      "release_coming_soon": false
     },
     {
       "id": "steam-5363250",
@@ -25265,7 +25267,7 @@
       "steam_display_release_date": "2026-11-03",
       "release_date_precision": "day",
       "release_source": "https://store.steampowered.com/app/5363250/",
-      "release_checked_at": "2026-11-06T01:30:04+08:00",
+      "release_checked_at": "2026-12-14T22:10:36+08:00",
       "release_coming_soon": false
     },
     {
@@ -25310,8 +25312,8 @@
       "aliases": [
         "Blocade"
       ],
-      "developer": null,
-      "publisher": null,
+      "developer": "Byk3y Studios",
+      "publisher": "Byk3y Studios",
       "official_url": "https://store.steampowered.com/app/5442520/",
       "steam_app_id": 5442520,
       "heat_grade": "B",
@@ -25338,7 +25340,13 @@
           "review_count",
           "media_coverage"
         ]
-      }
+      },
+      "release_date_raw": "2026 年 11 月 3 日",
+      "steam_display_release_date": "2026-11-03",
+      "release_date_precision": "day",
+      "release_source": "https://store.steampowered.com/app/5442520/",
+      "release_checked_at": "2026-12-14T22:10:36+08:00",
+      "release_coming_soon": false
     },
     {
       "id": "steam-5377890",
@@ -62727,7 +62735,7 @@
       "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
       "investment_relation": "无明确关联",
       "discovery_source": "https://store.steampowered.com/api/featuredcategories",
-      "discovered_at": "2026-12-14T11:55:45+08:00",
+      "discovered_at": "2026-12-14T22:10:36+08:00",
       "heat_evidence": {
         "review_count": null,
         "positive_ratio": null,
@@ -62769,7 +62777,7 @@
       "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
       "investment_relation": "无明确关联",
       "discovery_source": "https://store.steampowered.com/api/featuredcategories",
-      "discovered_at": "2026-12-14T11:55:45+08:00",
+      "discovered_at": "2026-12-14T22:10:36+08:00",
       "heat_evidence": {
         "review_count": null,
         "positive_ratio": null,
@@ -63447,7 +63455,7 @@
       "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
       "investment_relation": "无明确关联",
       "discovery_source": "https://store.steampowered.com/api/featuredcategories",
-      "discovered_at": "2026-12-14T11:55:45+08:00",
+      "discovered_at": "2026-12-14T22:10:36+08:00",
       "heat_evidence": {
         "review_count": null,
         "positive_ratio": null,
@@ -66003,7 +66011,7 @@
       "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
       "investment_relation": "无明确关联",
       "discovery_source": "https://store.steampowered.com/api/featuredcategories",
-      "discovered_at": "2026-12-14T11:55:45+08:00",
+      "discovered_at": "2026-12-14T22:10:36+08:00",
       "heat_evidence": {
         "review_count": null,
         "positive_ratio": null,
@@ -66040,7 +66048,7 @@
       "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
       "investment_relation": "无明确关联",
       "discovery_source": "https://store.steampowered.com/api/featuredcategories",
-      "discovered_at": "2026-12-13T21:30:01+08:00",
+      "discovered_at": "2026-12-14T22:10:36+08:00",
       "heat_evidence": {
         "review_count": null,
         "positive_ratio": null,
@@ -68652,6 +68660,618 @@
           "media_coverage"
         ]
       }
+    },
+    {
+      "id": "steam-5548420",
+      "name": "苹果，金融与信任",
+      "aliases": [
+        "苹果，金融与信任"
+      ],
+      "developer": null,
+      "publisher": null,
+      "official_url": "https://store.steampowered.com/app/5548420/",
+      "steam_app_id": 5548420,
+      "heat_grade": "B",
+      "heat_score": null,
+      "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+      "investment_relation": "无明确关联",
+      "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+      "discovered_at": "2026-12-14T22:10:36+08:00",
+      "heat_evidence": {
+        "review_count": null,
+        "positive_ratio": null,
+        "media_publishers": [],
+        "verified_sales": null,
+        "review_source": null,
+        "review_as_of": null,
+        "sales_source": null,
+        "components": {
+          "review_scale": 0,
+          "media_breadth": 0,
+          "verified_sales": 0
+        },
+        "missing": [
+          "verified_sales",
+          "review_count",
+          "media_coverage"
+        ]
+      }
+    },
+    {
+      "id": "steam-5640860",
+      "name": "Epeiros: A Time For War",
+      "aliases": [
+        "Epeiros: A Time For War"
+      ],
+      "developer": null,
+      "publisher": null,
+      "official_url": "https://store.steampowered.com/app/5640860/",
+      "steam_app_id": 5640860,
+      "heat_grade": "B",
+      "heat_score": null,
+      "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+      "investment_relation": "无明确关联",
+      "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+      "discovered_at": "2026-12-14T22:10:36+08:00",
+      "heat_evidence": {
+        "review_count": null,
+        "positive_ratio": null,
+        "media_publishers": [],
+        "verified_sales": null,
+        "review_source": null,
+        "review_as_of": null,
+        "sales_source": null,
+        "components": {
+          "review_scale": 0,
+          "media_breadth": 0,
+          "verified_sales": 0
+        },
+        "missing": [
+          "verified_sales",
+          "review_count",
+          "media_coverage"
+        ]
+      }
+    },
+    {
+      "id": "steam-5647910",
+      "name": "Epeiros: Heroes",
+      "aliases": [
+        "Epeiros: Heroes"
+      ],
+      "developer": null,
+      "publisher": null,
+      "official_url": "https://store.steampowered.com/app/5647910/",
+      "steam_app_id": 5647910,
+      "heat_grade": "B",
+      "heat_score": null,
+      "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+      "investment_relation": "无明确关联",
+      "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+      "discovered_at": "2026-12-14T22:10:36+08:00",
+      "heat_evidence": {
+        "review_count": null,
+        "positive_ratio": null,
+        "media_publishers": [],
+        "verified_sales": null,
+        "review_source": null,
+        "review_as_of": null,
+        "sales_source": null,
+        "components": {
+          "review_scale": 0,
+          "media_breadth": 0,
+          "verified_sales": 0
+        },
+        "missing": [
+          "verified_sales",
+          "review_count",
+          "media_coverage"
+        ]
+      }
+    },
+    {
+      "id": "steam-5651480",
+      "name": "Epeiros: Your Story",
+      "aliases": [
+        "Epeiros: Your Story"
+      ],
+      "developer": null,
+      "publisher": null,
+      "official_url": "https://store.steampowered.com/app/5651480/",
+      "steam_app_id": 5651480,
+      "heat_grade": "B",
+      "heat_score": null,
+      "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+      "investment_relation": "无明确关联",
+      "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+      "discovered_at": "2026-12-14T22:10:36+08:00",
+      "heat_evidence": {
+        "review_count": null,
+        "positive_ratio": null,
+        "media_publishers": [],
+        "verified_sales": null,
+        "review_source": null,
+        "review_as_of": null,
+        "sales_source": null,
+        "components": {
+          "review_scale": 0,
+          "media_breadth": 0,
+          "verified_sales": 0
+        },
+        "missing": [
+          "verified_sales",
+          "review_count",
+          "media_coverage"
+        ]
+      }
+    },
+    {
+      "id": "steam-4718370",
+      "name": "双蚁",
+      "aliases": [
+        "双蚁"
+      ],
+      "developer": null,
+      "publisher": null,
+      "official_url": "https://store.steampowered.com/app/4718370/",
+      "steam_app_id": 4718370,
+      "heat_grade": "B",
+      "heat_score": null,
+      "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+      "investment_relation": "无明确关联",
+      "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+      "discovered_at": "2026-12-14T22:10:36+08:00",
+      "heat_evidence": {
+        "review_count": null,
+        "positive_ratio": null,
+        "media_publishers": [],
+        "verified_sales": null,
+        "review_source": null,
+        "review_as_of": null,
+        "sales_source": null,
+        "components": {
+          "review_scale": 0,
+          "media_breadth": 0,
+          "verified_sales": 0
+        },
+        "missing": [
+          "verified_sales",
+          "review_count",
+          "media_coverage"
+        ]
+      }
+    },
+    {
+      "id": "steam-5361640",
+      "name": "Duck Duck Run",
+      "aliases": [
+        "Duck Duck Run"
+      ],
+      "developer": null,
+      "publisher": null,
+      "official_url": "https://store.steampowered.com/app/5361640/",
+      "steam_app_id": 5361640,
+      "heat_grade": "B",
+      "heat_score": null,
+      "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+      "investment_relation": "无明确关联",
+      "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+      "discovered_at": "2026-12-14T22:10:36+08:00",
+      "heat_evidence": {
+        "review_count": null,
+        "positive_ratio": null,
+        "media_publishers": [],
+        "verified_sales": null,
+        "review_source": null,
+        "review_as_of": null,
+        "sales_source": null,
+        "components": {
+          "review_scale": 0,
+          "media_breadth": 0,
+          "verified_sales": 0
+        },
+        "missing": [
+          "verified_sales",
+          "review_count",
+          "media_coverage"
+        ]
+      }
+    },
+    {
+      "id": "steam-5702100",
+      "name": "Birds Are Not Real Demo",
+      "aliases": [
+        "Birds Are Not Real Demo"
+      ],
+      "developer": null,
+      "publisher": null,
+      "official_url": "https://store.steampowered.com/app/5702100/",
+      "steam_app_id": 5702100,
+      "heat_grade": "B",
+      "heat_score": null,
+      "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+      "investment_relation": "无明确关联",
+      "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+      "discovered_at": "2026-12-14T22:10:36+08:00",
+      "heat_evidence": {
+        "review_count": null,
+        "positive_ratio": null,
+        "media_publishers": [],
+        "verified_sales": null,
+        "review_source": null,
+        "review_as_of": null,
+        "sales_source": null,
+        "components": {
+          "review_scale": 0,
+          "media_breadth": 0,
+          "verified_sales": 0
+        },
+        "missing": [
+          "verified_sales",
+          "review_count",
+          "media_coverage"
+        ]
+      }
+    },
+    {
+      "id": "steam-2905730",
+      "name": "FFFF : Fatal Five Finger Fillet",
+      "aliases": [
+        "FFFF : Fatal Five Finger Fillet"
+      ],
+      "developer": null,
+      "publisher": null,
+      "official_url": "https://store.steampowered.com/app/2905730/",
+      "steam_app_id": 2905730,
+      "heat_grade": "B",
+      "heat_score": null,
+      "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+      "investment_relation": "无明确关联",
+      "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+      "discovered_at": "2026-12-14T22:10:36+08:00",
+      "heat_evidence": {
+        "review_count": null,
+        "positive_ratio": null,
+        "media_publishers": [],
+        "verified_sales": null,
+        "review_source": null,
+        "review_as_of": null,
+        "sales_source": null,
+        "components": {
+          "review_scale": 0,
+          "media_breadth": 0,
+          "verified_sales": 0
+        },
+        "missing": [
+          "verified_sales",
+          "review_count",
+          "media_coverage"
+        ]
+      }
+    },
+    {
+      "id": "steam-448510",
+      "name": "Overcooked",
+      "aliases": [
+        "Overcooked"
+      ],
+      "developer": null,
+      "publisher": null,
+      "official_url": "https://store.steampowered.com/app/448510/",
+      "steam_app_id": 448510,
+      "heat_grade": "B",
+      "heat_score": null,
+      "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+      "investment_relation": "无明确关联",
+      "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+      "discovered_at": "2026-12-14T22:10:36+08:00",
+      "heat_evidence": {
+        "review_count": null,
+        "positive_ratio": null,
+        "media_publishers": [],
+        "verified_sales": null,
+        "review_source": null,
+        "review_as_of": null,
+        "sales_source": null,
+        "components": {
+          "review_scale": 0,
+          "media_breadth": 0,
+          "verified_sales": 0
+        },
+        "missing": [
+          "verified_sales",
+          "review_count",
+          "media_coverage"
+        ]
+      }
+    },
+    {
+      "id": "steam-5576930",
+      "name": "Crawlers",
+      "aliases": [
+        "Crawlers"
+      ],
+      "developer": null,
+      "publisher": null,
+      "official_url": "https://store.steampowered.com/app/5576930/",
+      "steam_app_id": 5576930,
+      "heat_grade": "B",
+      "heat_score": null,
+      "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+      "investment_relation": "无明确关联",
+      "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+      "discovered_at": "2026-12-14T22:10:36+08:00",
+      "heat_evidence": {
+        "review_count": null,
+        "positive_ratio": null,
+        "media_publishers": [],
+        "verified_sales": null,
+        "review_source": null,
+        "review_as_of": null,
+        "sales_source": null,
+        "components": {
+          "review_scale": 0,
+          "media_breadth": 0,
+          "verified_sales": 0
+        },
+        "missing": [
+          "verified_sales",
+          "review_count",
+          "media_coverage"
+        ]
+      }
+    },
+    {
+      "id": "steam-5375270",
+      "name": "BIGGER BEASTS!",
+      "aliases": [
+        "BIGGER BEASTS!"
+      ],
+      "developer": null,
+      "publisher": null,
+      "official_url": "https://store.steampowered.com/app/5375270/",
+      "steam_app_id": 5375270,
+      "heat_grade": "B",
+      "heat_score": null,
+      "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+      "investment_relation": "无明确关联",
+      "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+      "discovered_at": "2026-12-14T22:10:36+08:00",
+      "heat_evidence": {
+        "review_count": null,
+        "positive_ratio": null,
+        "media_publishers": [],
+        "verified_sales": null,
+        "review_source": null,
+        "review_as_of": null,
+        "sales_source": null,
+        "components": {
+          "review_scale": 0,
+          "media_breadth": 0,
+          "verified_sales": 0
+        },
+        "missing": [
+          "verified_sales",
+          "review_count",
+          "media_coverage"
+        ]
+      }
+    },
+    {
+      "id": "steam-5108680",
+      "name": "Maybe... I'll go to the beach",
+      "aliases": [
+        "Maybe... I'll go to the beach"
+      ],
+      "developer": null,
+      "publisher": null,
+      "official_url": "https://store.steampowered.com/app/5108680/",
+      "steam_app_id": 5108680,
+      "heat_grade": "B",
+      "heat_score": null,
+      "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+      "investment_relation": "无明确关联",
+      "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+      "discovered_at": "2026-12-14T22:10:36+08:00",
+      "heat_evidence": {
+        "review_count": null,
+        "positive_ratio": null,
+        "media_publishers": [],
+        "verified_sales": null,
+        "review_source": null,
+        "review_as_of": null,
+        "sales_source": null,
+        "components": {
+          "review_scale": 0,
+          "media_breadth": 0,
+          "verified_sales": 0
+        },
+        "missing": [
+          "verified_sales",
+          "review_count",
+          "media_coverage"
+        ]
+      }
+    },
+    {
+      "id": "steam-2382210",
+      "name": "太空守卫者",
+      "aliases": [
+        "太空守卫者"
+      ],
+      "developer": null,
+      "publisher": null,
+      "official_url": "https://store.steampowered.com/app/2382210/",
+      "steam_app_id": 2382210,
+      "heat_grade": "B",
+      "heat_score": null,
+      "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+      "investment_relation": "无明确关联",
+      "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+      "discovered_at": "2026-12-14T22:10:36+08:00",
+      "heat_evidence": {
+        "review_count": null,
+        "positive_ratio": null,
+        "media_publishers": [],
+        "verified_sales": null,
+        "review_source": null,
+        "review_as_of": null,
+        "sales_source": null,
+        "components": {
+          "review_scale": 0,
+          "media_breadth": 0,
+          "verified_sales": 0
+        },
+        "missing": [
+          "verified_sales",
+          "review_count",
+          "media_coverage"
+        ]
+      }
+    },
+    {
+      "id": "steam-5326090",
+      "name": "Demidoff Corp Pico",
+      "aliases": [
+        "Demidoff Corp Pico"
+      ],
+      "developer": null,
+      "publisher": null,
+      "official_url": "https://store.steampowered.com/app/5326090/",
+      "steam_app_id": 5326090,
+      "heat_grade": "B",
+      "heat_score": null,
+      "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+      "investment_relation": "无明确关联",
+      "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+      "discovered_at": "2026-12-14T22:10:36+08:00",
+      "heat_evidence": {
+        "review_count": null,
+        "positive_ratio": null,
+        "media_publishers": [],
+        "verified_sales": null,
+        "review_source": null,
+        "review_as_of": null,
+        "sales_source": null,
+        "components": {
+          "review_scale": 0,
+          "media_breadth": 0,
+          "verified_sales": 0
+        },
+        "missing": [
+          "verified_sales",
+          "review_count",
+          "media_coverage"
+        ]
+      }
+    },
+    {
+      "id": "steam-5108090",
+      "name": "考试院：3厘米门缝",
+      "aliases": [
+        "考试院：3厘米门缝"
+      ],
+      "developer": null,
+      "publisher": null,
+      "official_url": "https://store.steampowered.com/app/5108090/",
+      "steam_app_id": 5108090,
+      "heat_grade": "B",
+      "heat_score": null,
+      "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+      "investment_relation": "无明确关联",
+      "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+      "discovered_at": "2026-12-14T22:10:36+08:00",
+      "heat_evidence": {
+        "review_count": null,
+        "positive_ratio": null,
+        "media_publishers": [],
+        "verified_sales": null,
+        "review_source": null,
+        "review_as_of": null,
+        "sales_source": null,
+        "components": {
+          "review_scale": 0,
+          "media_breadth": 0,
+          "verified_sales": 0
+        },
+        "missing": [
+          "verified_sales",
+          "review_count",
+          "media_coverage"
+        ]
+      }
+    },
+    {
+      "id": "steam-4683730",
+      "name": "Secret of Circadia",
+      "aliases": [
+        "Secret of Circadia"
+      ],
+      "developer": null,
+      "publisher": null,
+      "official_url": "https://store.steampowered.com/app/4683730/",
+      "steam_app_id": 4683730,
+      "heat_grade": "B",
+      "heat_score": null,
+      "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+      "investment_relation": "无明确关联",
+      "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+      "discovered_at": "2026-12-14T22:10:36+08:00",
+      "heat_evidence": {
+        "review_count": null,
+        "positive_ratio": null,
+        "media_publishers": [],
+        "verified_sales": null,
+        "review_source": null,
+        "review_as_of": null,
+        "sales_source": null,
+        "components": {
+          "review_scale": 0,
+          "media_breadth": 0,
+          "verified_sales": 0
+        },
+        "missing": [
+          "verified_sales",
+          "review_count",
+          "media_coverage"
+        ]
+      }
+    },
+    {
+      "id": "steam-5611200",
+      "name": "Early Birds",
+      "aliases": [
+        "Early Birds"
+      ],
+      "developer": null,
+      "publisher": null,
+      "official_url": "https://store.steampowered.com/app/5611200/",
+      "steam_app_id": 5611200,
+      "heat_grade": "B",
+      "heat_score": null,
+      "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+      "investment_relation": "无明确关联",
+      "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+      "discovered_at": "2026-12-14T22:10:36+08:00",
+      "heat_evidence": {
+        "review_count": null,
+        "positive_ratio": null,
+        "media_publishers": [],
+        "verified_sales": null,
+        "review_source": null,
+        "review_as_of": null,
+        "sales_source": null,
+        "components": {
+          "review_scale": 0,
+          "media_breadth": 0,
+          "verified_sales": 0
+        },
+        "missing": [
+          "verified_sales",
+          "review_count",
+          "media_coverage"
+        ]
+      }
     }
   ],
   "events": [
@@ -70806,28 +71426,28 @@
       "index_name": "中证动漫游戏指数",
       "index_code": "930901",
       "price_type": "exchange_close",
-      "as_of": "2026-12-11",
-      "data_cutoff_time": "2026-12-11T15:00:00+08:00",
+      "as_of": "2026-12-14",
+      "data_cutoff_time": "2026-12-14T15:00:00+08:00",
       "source": "Eastmoney",
       "source_url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.516770&klt=101&fqt=0&beg=20230101&end=20500101",
       "adjustment": "unadjusted",
       "volume_unit": "shares",
       "latest": {
-        "close": 0.986,
-        "change_pct": 0.00921187308085969,
-        "volume": 13373000.0,
-        "amount": 13021209.0
+        "close": 0.995,
+        "change_pct": 0.009127789046653234,
+        "volume": 22583500.0,
+        "amount": 22774081.0
       },
       "indicators": {
-        "ma5": 0.9654,
-        "ma10": 0.9692000000000001,
-        "ma20": 0.9695499999999999,
-        "ma60": 1.0577166666666666,
-        "return5": 0.04893617021276597,
-        "return20": -0.08788159111933391,
-        "return60": -0.1579846285226303,
-        "rsi14": 54.166666666666664,
-        "volatility20": 0.45063575316125903
+        "ma5": 0.9762000000000001,
+        "ma10": 0.9686999999999999,
+        "ma20": 0.9668500000000002,
+        "ma60": 1.0551166666666665,
+        "return5": 0.057385759829968075,
+        "return20": -0.05147759771210669,
+        "return60": -0.13553431798436144,
+        "rsi14": 57.79467680608366,
+        "volatility20": 0.4426629729247297
       },
       "prices": [
         {
@@ -79424,6 +80044,15 @@
           "close": 0.986,
           "volume": 13373000.0,
           "amount": 13021209.0
+        },
+        {
+          "date": "2026-12-14",
+          "open": 0.996,
+          "high": 1.035,
+          "low": 0.984,
+          "close": 0.995,
+          "volume": 22583500.0,
+          "amount": 22774081.0
         }
       ],
       "holdings": [
@@ -79718,7 +80347,7 @@
       "calendar": {
         "status": "verified",
         "verified": true,
-        "expected_last_session": "2026-12-11",
+        "expected_last_session": "2026-12-14",
         "source_url": "https://www.sse.com.cn/disclosure/announcement/general/c/c_20251222_10802507.shtml",
         "coverage_year": 2026,
         "published_date": "2025-12-22",
@@ -79736,7 +80365,7 @@
         "source": "Sina",
         "source_url": "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_data=/CN_MarketDataService.getKLineData",
         "adjustment": "price_index_not_total_return",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-14",
         "prices": [
           {
             "date": "2023-01-03",
@@ -83557,6 +84186,10 @@
           {
             "date": "2026-12-11",
             "close": 3989.751
+          },
+          {
+            "date": "2026-12-14",
+            "close": 3998.255
           }
         ],
         "limitation": "宽基市场对照，并非 ETF 跟踪的动漫游戏指数；指数价格收益不含股息"
@@ -83569,28 +84202,28 @@
       "index_name": "中证动漫游戏指数",
       "index_code": "930901",
       "price_type": "exchange_close",
-      "as_of": "2026-12-11",
-      "data_cutoff_time": "2026-12-11T15:00:00+08:00",
+      "as_of": "2026-12-14",
+      "data_cutoff_time": "2026-12-14T15:00:00+08:00",
       "source": "Eastmoney",
       "source_url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.159869&klt=101&fqt=0&beg=20230101&end=20500101",
       "adjustment": "unadjusted",
       "volume_unit": "shares",
       "latest": {
-        "close": 0.933,
-        "change_pct": 0.009740259740259827,
-        "volume": 416104900.0,
-        "amount": 383035030.1
+        "close": 0.94,
+        "change_pct": 0.007502679528402778,
+        "volume": 614384400.0,
+        "amount": 586446129.97
       },
       "indicators": {
-        "ma5": 0.913,
-        "ma10": 0.9178,
-        "ma20": 0.9180499999999998,
-        "ma60": 1.00245,
-        "return5": 0.048314606741573174,
-        "return20": -0.0888671875,
-        "return60": -0.16172506738544468,
-        "rsi14": 53.87596899224807,
-        "volatility20": 0.4604973586846615
+        "ma5": 0.923,
+        "ma10": 0.9169,
+        "ma20": 0.9153500000000001,
+        "ma60": 0.9998499999999999,
+        "return5": 0.05617977528089879,
+        "return20": -0.05432595573440646,
+        "return60": -0.14233576642335777,
+        "rsi14": 57.2549019607843,
+        "volatility20": 0.4524898430162748
       },
       "prices": [
         {
@@ -92187,6 +92820,15 @@
           "close": 0.933,
           "volume": 416104900.0,
           "amount": 383035030.1
+        },
+        {
+          "date": "2026-12-14",
+          "open": 0.947,
+          "high": 0.98,
+          "low": 0.931,
+          "close": 0.94,
+          "volume": 614384400.0,
+          "amount": 586446129.97
         }
       ],
       "holdings": [
@@ -92391,7 +93033,7 @@
       "calendar": {
         "status": "verified",
         "verified": true,
-        "expected_last_session": "2026-12-11",
+        "expected_last_session": "2026-12-14",
         "source_url": "https://www.sse.com.cn/disclosure/announcement/general/c/c_20251222_10802507.shtml",
         "coverage_year": 2026,
         "published_date": "2025-12-22",
@@ -92409,7 +93051,7 @@
         "source": "Sina",
         "source_url": "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_data=/CN_MarketDataService.getKLineData",
         "adjustment": "price_index_not_total_return",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-14",
         "prices": [
           {
             "date": "2023-01-03",
@@ -96230,6 +96872,10 @@
           {
             "date": "2026-12-11",
             "close": 3989.751
+          },
+          {
+            "date": "2026-12-14",
+            "close": 3998.255
           }
         ],
         "limitation": "宽基市场对照，并非 ETF 跟踪的动漫游戏指数；指数价格收益不含股息"
@@ -96242,28 +96888,28 @@
       "index_name": "中证动漫游戏指数",
       "index_code": "930901",
       "price_type": "exchange_close",
-      "as_of": "2026-12-11",
-      "data_cutoff_time": "2026-12-11T15:00:00+08:00",
+      "as_of": "2026-12-14",
+      "data_cutoff_time": "2026-12-14T15:00:00+08:00",
       "source": "Eastmoney",
       "source_url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.516010&klt=101&fqt=0&beg=20230101&end=20500101",
       "adjustment": "unadjusted",
       "volume_unit": "shares",
       "latest": {
-        "close": 0.926,
-        "change_pct": 0.007616974972796564,
-        "volume": 84069900.0,
-        "amount": 76905096.0
+        "close": 0.934,
+        "change_pct": 0.008639308855291628,
+        "volume": 135476200.0,
+        "amount": 127895540.0
       },
       "indicators": {
-        "ma5": 0.9071999999999999,
-        "ma10": 0.9111,
-        "ma20": 0.91175,
-        "ma60": 0.9955666666666666,
-        "return5": 0.04869762174405445,
-        "return20": -0.08858267716535428,
-        "return60": -0.16199095022624432,
-        "rsi14": 54.15019762845851,
-        "volatility20": 0.45381689888668597
+        "ma5": 0.917,
+        "ma10": 0.9103,
+        "ma20": 0.90915,
+        "ma60": 0.9930333333333331,
+        "return5": 0.05536723163841817,
+        "return20": -0.05273833671399586,
+        "return60": -0.13996316758747696,
+        "rsi14": 57.312252964426875,
+        "volatility20": 0.44584207718725827
       },
       "prices": [
         {
@@ -104860,6 +105506,15 @@
           "close": 0.926,
           "volume": 84069900.0,
           "amount": 76905096.0
+        },
+        {
+          "date": "2026-12-14",
+          "open": 0.935,
+          "high": 0.972,
+          "low": 0.924,
+          "close": 0.934,
+          "volume": 135476200.0,
+          "amount": 127895540.0
         }
       ],
       "holdings": [
@@ -105388,7 +106043,7 @@
       "calendar": {
         "status": "verified",
         "verified": true,
-        "expected_last_session": "2026-12-11",
+        "expected_last_session": "2026-12-14",
         "source_url": "https://www.sse.com.cn/disclosure/announcement/general/c/c_20251222_10802507.shtml",
         "coverage_year": 2026,
         "published_date": "2025-12-22",
@@ -105406,7 +106061,7 @@
         "source": "Sina",
         "source_url": "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_data=/CN_MarketDataService.getKLineData",
         "adjustment": "price_index_not_total_return",
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-14",
         "prices": [
           {
             "date": "2023-01-03",
@@ -109227,6 +109882,10 @@
           {
             "date": "2026-12-11",
             "close": 3989.751
+          },
+          {
+            "date": "2026-12-14",
+            "close": 3998.255
           }
         ],
         "limitation": "宽基市场对照，并非 ETF 跟踪的动漫游戏指数；指数价格收益不含股息"
@@ -109238,7 +109897,7 @@
     {
       "signal_date": "2026-12-14",
       "etf_code": "516770",
-      "data_cutoff_time": "2026-12-11T15:00:00+08:00",
+      "data_cutoff_time": "2026-12-14T15:00:00+08:00",
       "signal": "观察等待",
       "signal_score": 0.0,
       "confidence_basis": "启发式规则，尚未经足够样本的独立验证；评分不是上涨概率",
@@ -109257,16 +109916,16 @@
       ],
       "strategy_version": "1.0.0-heuristic",
       "source_ids": [
-        "prices:516770:2026-12-11"
+        "prices:516770:2026-12-14"
       ],
       "score_breakdown": [],
-      "price_age_days": 3,
-      "recorded_at": "2026-12-14T11:55:45+08:00"
+      "price_age_days": 0,
+      "recorded_at": "2026-12-14T22:10:36+08:00"
     },
     {
       "signal_date": "2026-12-14",
       "etf_code": "159869",
-      "data_cutoff_time": "2026-12-11T15:00:00+08:00",
+      "data_cutoff_time": "2026-12-14T15:00:00+08:00",
       "signal": "观察等待",
       "signal_score": 0.0,
       "confidence_basis": "启发式规则，尚未经足够样本的独立验证；评分不是上涨概率",
@@ -109285,16 +109944,16 @@
       ],
       "strategy_version": "1.0.0-heuristic",
       "source_ids": [
-        "prices:159869:2026-12-11"
+        "prices:159869:2026-12-14"
       ],
       "score_breakdown": [],
-      "price_age_days": 3,
-      "recorded_at": "2026-12-14T11:55:45+08:00"
+      "price_age_days": 0,
+      "recorded_at": "2026-12-14T22:10:36+08:00"
     },
     {
       "signal_date": "2026-12-14",
       "etf_code": "516010",
-      "data_cutoff_time": "2026-12-11T15:00:00+08:00",
+      "data_cutoff_time": "2026-12-14T15:00:00+08:00",
       "signal": "观察等待",
       "signal_score": 0.0,
       "confidence_basis": "启发式规则，尚未经足够样本的独立验证；评分不是上涨概率",
@@ -109313,16 +109972,16 @@
       ],
       "strategy_version": "1.0.0-heuristic",
       "source_ids": [
-        "prices:516010:2026-12-11"
+        "prices:516010:2026-12-14"
       ],
       "score_breakdown": [],
-      "price_age_days": 3,
-      "recorded_at": "2026-12-14T11:55:45+08:00"
+      "price_age_days": 0,
+      "recorded_at": "2026-12-14T22:10:36+08:00"
     }
   ],
   "report": {
     "date": "2026-12-14",
-    "generated_at": "2026-12-14T11:56:24+08:00",
+    "generated_at": "2026-12-14T22:11:14+08:00",
     "summary": "观察等待",
     "reasons": [
       "未同时满足已确认催化剂、趋势及受益关联条件",
@@ -109334,7 +109993,7 @@
       "未复权价格不含分红再投资，不能视为总回报"
     ],
     "source_ids": [
-      "prices:516770:2026-12-11"
+      "prices:516770:2026-12-14"
     ],
     "ai_status": "unavailable",
     "ai_summary": "AI分析暂不可用",
@@ -109342,16 +110001,16 @@
   },
   "system": {
     "status": "partial_failure",
-    "generated_at": "2026-12-14T11:56:24+08:00",
+    "generated_at": "2026-12-14T22:11:14+08:00",
     "last_success_at": null,
-    "last_partial_success_at": "2026-12-14T11:56:24+08:00",
+    "last_partial_success_at": "2026-12-14T22:11:14+08:00",
     "source_status": [
       {
         "id": "steam_discovery",
         "name": "Steam 动态游戏发现",
         "status": "ok",
         "records": 24,
-        "checked_at": "2026-12-14T11:55:45+08:00",
+        "checked_at": "2026-12-14T22:10:36+08:00",
         "url": "https://store.steampowered.com/api/featuredcategories",
         "error": null
       },
@@ -109359,8 +110018,8 @@
         "id": "steam_news",
         "name": "Steam 官方公告",
         "status": "ok",
-        "checked_at": "2026-12-14T11:55:59+08:00",
-        "records": 46,
+        "checked_at": "2026-12-14T22:10:50+08:00",
+        "records": 36,
         "url": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/",
         "error": null
       },
@@ -109368,7 +110027,7 @@
         "id": "playstation",
         "name": "PlayStation Blog",
         "status": "ok",
-        "checked_at": "2026-12-14T11:56:00+08:00",
+        "checked_at": "2026-12-14T22:10:50+08:00",
         "records": 10,
         "url": "https://blog.playstation.com/feed/",
         "error": null
@@ -109377,7 +110036,7 @@
         "id": "gematsu",
         "name": "Gematsu",
         "status": "ok",
-        "checked_at": "2026-12-14T11:56:00+08:00",
+        "checked_at": "2026-12-14T22:10:51+08:00",
         "records": 20,
         "url": "https://www.gematsu.com/feed",
         "error": null
@@ -109386,7 +110045,7 @@
         "id": "pcgamer",
         "name": "PC Gamer",
         "status": "ok",
-        "checked_at": "2026-12-14T11:56:00+08:00",
+        "checked_at": "2026-12-14T22:10:51+08:00",
         "records": 40,
         "url": "https://www.pcgamer.com/rss/",
         "error": null
@@ -109395,7 +110054,7 @@
         "id": "steam_details_2358720",
         "name": "黑神话：悟空 官方日期",
         "status": "ok",
-        "checked_at": "2026-12-14T11:55:45+08:00",
+        "checked_at": "2026-12-14T22:10:36+08:00",
         "records": 1,
         "url": "https://store.steampowered.com/app/2358720/",
         "error": null
@@ -109404,143 +110063,143 @@
         "id": "steam_reviews_2358720",
         "name": "黑神话：悟空 评价数据",
         "status": "error",
-        "checked_at": "2026-12-14T11:55:45+08:00",
+        "checked_at": "2026-12-14T22:10:36+08:00",
         "records": 0,
         "url": "https://store.steampowered.com/appreviews/2358720",
         "error": "JSONDecodeError"
       },
       {
-        "id": "steam_details_5516980",
-        "name": "Tidy Up: Bricks n Blocks 官方日期",
+        "id": "steam_details_2861730",
+        "name": "Food Devils 官方日期",
         "status": "ok",
-        "checked_at": "2026-12-14T11:55:45+08:00",
+        "checked_at": "2026-12-14T22:10:36+08:00",
         "records": 1,
-        "url": "https://store.steampowered.com/app/5516980/",
+        "url": "https://store.steampowered.com/app/2861730/",
         "error": null
       },
       {
-        "id": "steam_reviews_5516980",
-        "name": "Tidy Up: Bricks n Blocks 评价数据",
+        "id": "steam_reviews_2861730",
+        "name": "Food Devils 评价数据",
         "status": "error",
-        "checked_at": "2026-12-14T11:55:45+08:00",
+        "checked_at": "2026-12-14T22:10:36+08:00",
         "records": 0,
-        "url": "https://store.steampowered.com/appreviews/5516980",
+        "url": "https://store.steampowered.com/appreviews/2861730",
         "error": "JSONDecodeError"
       },
       {
-        "id": "steam_details_5210430",
-        "name": "Break the Piñatas 官方日期",
+        "id": "steam_details_5095030",
+        "name": "Colorizing: Sunrise 官方日期",
         "status": "ok",
-        "checked_at": "2026-12-14T11:55:45+08:00",
+        "checked_at": "2026-12-14T22:10:36+08:00",
         "records": 1,
-        "url": "https://store.steampowered.com/app/5210430/",
+        "url": "https://store.steampowered.com/app/5095030/",
         "error": null
       },
       {
-        "id": "steam_reviews_5210430",
-        "name": "Break the Piñatas 评价数据",
+        "id": "steam_reviews_5095030",
+        "name": "Colorizing: Sunrise 评价数据",
         "status": "error",
-        "checked_at": "2026-12-14T11:55:45+08:00",
+        "checked_at": "2026-12-14T22:10:36+08:00",
         "records": 0,
-        "url": "https://store.steampowered.com/appreviews/5210430",
+        "url": "https://store.steampowered.com/appreviews/5095030",
         "error": "JSONDecodeError"
       },
       {
-        "id": "steam_details_5534310",
-        "name": "Find The Needle: Haystack Hunt 官方日期",
-        "status": "ok",
-        "checked_at": "2026-12-14T11:55:45+08:00",
-        "records": 1,
-        "url": "https://store.steampowered.com/app/5534310/",
-        "error": null
+        "id": "steam_details_5496010",
+        "name": "Ex Simulacris Demo 官方日期",
+        "status": "error",
+        "checked_at": "2026-12-14T22:10:36+08:00",
+        "records": 0,
+        "url": "https://store.steampowered.com/app/5496010/",
+        "error": "ValueError"
       },
       {
-        "id": "steam_reviews_5534310",
-        "name": "Find The Needle: Haystack Hunt 评价数据",
+        "id": "steam_reviews_5496010",
+        "name": "Ex Simulacris Demo 评价数据",
         "status": "error",
-        "checked_at": "2026-12-14T11:55:45+08:00",
+        "checked_at": "2026-12-14T22:10:36+08:00",
         "records": 0,
-        "url": "https://store.steampowered.com/appreviews/5534310",
+        "url": "https://store.steampowered.com/appreviews/5496010",
         "error": "JSONDecodeError"
       },
       {
-        "id": "steam_details_4949800",
-        "name": "Click the Faithless 官方日期",
+        "id": "steam_details_5352510",
+        "name": "Game Translation 官方日期",
         "status": "ok",
-        "checked_at": "2026-12-14T11:55:45+08:00",
+        "checked_at": "2026-12-14T22:10:36+08:00",
         "records": 1,
-        "url": "https://store.steampowered.com/app/4949800/",
+        "url": "https://store.steampowered.com/app/5352510/",
         "error": null
       },
       {
-        "id": "steam_reviews_4949800",
-        "name": "Click the Faithless 评价数据",
+        "id": "steam_reviews_5352510",
+        "name": "Game Translation 评价数据",
         "status": "error",
-        "checked_at": "2026-12-14T11:55:45+08:00",
+        "checked_at": "2026-12-14T22:10:36+08:00",
         "records": 0,
-        "url": "https://store.steampowered.com/appreviews/4949800",
+        "url": "https://store.steampowered.com/appreviews/5352510",
         "error": "JSONDecodeError"
       },
       {
-        "id": "steam_details_3237870",
-        "name": "Cloudy with a Chance of Kittens 官方日期",
+        "id": "steam_details_5363250",
+        "name": "In Triplicate 官方日期",
         "status": "ok",
-        "checked_at": "2026-12-14T11:55:45+08:00",
+        "checked_at": "2026-12-14T22:10:36+08:00",
         "records": 1,
-        "url": "https://store.steampowered.com/app/3237870/",
+        "url": "https://store.steampowered.com/app/5363250/",
         "error": null
       },
       {
-        "id": "steam_reviews_3237870",
-        "name": "Cloudy with a Chance of Kittens 评价数据",
+        "id": "steam_reviews_5363250",
+        "name": "In Triplicate 评价数据",
         "status": "error",
-        "checked_at": "2026-12-14T11:55:45+08:00",
+        "checked_at": "2026-12-14T22:10:36+08:00",
         "records": 0,
-        "url": "https://store.steampowered.com/appreviews/3237870",
+        "url": "https://store.steampowered.com/appreviews/5363250",
         "error": "JSONDecodeError"
       },
       {
-        "id": "steam_details_2151730",
-        "name": "这不是罗马 官方日期",
-        "status": "ok",
-        "checked_at": "2026-12-14T11:55:45+08:00",
-        "records": 1,
-        "url": "https://store.steampowered.com/app/2151730/",
-        "error": null
+        "id": "steam_details_5265740",
+        "name": "Pulse Drive - Customization Kit 官方日期",
+        "status": "error",
+        "checked_at": "2026-12-14T22:10:36+08:00",
+        "records": 0,
+        "url": "https://store.steampowered.com/app/5265740/",
+        "error": "ValueError"
       },
       {
-        "id": "steam_reviews_2151730",
-        "name": "这不是罗马 评价数据",
+        "id": "steam_reviews_5265740",
+        "name": "Pulse Drive - Customization Kit 评价数据",
         "status": "error",
-        "checked_at": "2026-12-14T11:55:45+08:00",
+        "checked_at": "2026-12-14T22:10:36+08:00",
         "records": 0,
-        "url": "https://store.steampowered.com/appreviews/2151730",
+        "url": "https://store.steampowered.com/appreviews/5265740",
         "error": "JSONDecodeError"
       },
       {
-        "id": "steam_details_5172860",
-        "name": "亡灵苏生 官方日期",
+        "id": "steam_details_5442520",
+        "name": "Blocade 官方日期",
         "status": "ok",
-        "checked_at": "2026-12-14T11:55:45+08:00",
+        "checked_at": "2026-12-14T22:10:36+08:00",
         "records": 1,
-        "url": "https://store.steampowered.com/app/5172860/",
+        "url": "https://store.steampowered.com/app/5442520/",
         "error": null
       },
       {
-        "id": "steam_reviews_5172860",
-        "name": "亡灵苏生 评价数据",
+        "id": "steam_reviews_5442520",
+        "name": "Blocade 评价数据",
         "status": "error",
-        "checked_at": "2026-12-14T11:55:45+08:00",
+        "checked_at": "2026-12-14T22:10:36+08:00",
         "records": 0,
-        "url": "https://store.steampowered.com/appreviews/5172860",
+        "url": "https://store.steampowered.com/appreviews/5442520",
         "error": "JSONDecodeError"
       },
       {
         "id": "benchmark",
         "name": "沪深300市场对照",
         "status": "ok",
-        "checked_at": "2026-12-14T11:56:18+08:00",
-        "records": 955,
+        "checked_at": "2026-12-14T22:11:08+08:00",
+        "records": 956,
         "url": "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_data=/CN_MarketDataService.getKLineData",
         "error": null
       },
@@ -109548,7 +110207,7 @@
         "id": "holdings_516770",
         "name": "游戏ETF华泰柏瑞持仓",
         "status": "ok",
-        "checked_at": "2026-12-14T11:56:21+08:00",
+        "checked_at": "2026-12-14T22:11:12+08:00",
         "records": 15,
         "url": "https://fundf10.eastmoney.com/ccmx_516770.html",
         "error": null
@@ -109557,8 +110216,8 @@
         "id": "prices_516770",
         "name": "游戏ETF华泰柏瑞行情",
         "status": "ok",
-        "checked_at": "2026-12-14T11:55:45+08:00",
-        "records": 955,
+        "checked_at": "2026-12-14T22:10:36+08:00",
+        "records": 956,
         "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.516770&klt=101&fqt=0&beg=20230101&end=20500101",
         "error": null
       },
@@ -109566,7 +110225,7 @@
         "id": "holdings_159869",
         "name": "游戏ETF华夏持仓",
         "status": "ok",
-        "checked_at": "2026-12-14T11:56:23+08:00",
+        "checked_at": "2026-12-14T22:11:13+08:00",
         "records": 10,
         "url": "https://fundf10.eastmoney.com/ccmx_159869.html",
         "error": null
@@ -109575,8 +110234,8 @@
         "id": "prices_159869",
         "name": "游戏ETF华夏行情",
         "status": "ok",
-        "checked_at": "2026-12-14T11:55:45+08:00",
-        "records": 955,
+        "checked_at": "2026-12-14T22:10:36+08:00",
+        "records": 956,
         "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.159869&klt=101&fqt=0&beg=20230101&end=20500101",
         "error": null
       },
@@ -109584,7 +110243,7 @@
         "id": "holdings_516010",
         "name": "游戏ETF国泰持仓",
         "status": "ok",
-        "checked_at": "2026-12-14T11:56:24+08:00",
+        "checked_at": "2026-12-14T22:11:14+08:00",
         "records": 28,
         "url": "https://fundf10.eastmoney.com/ccmx_516010.html",
         "error": null
@@ -109593,8 +110252,8 @@
         "id": "prices_516010",
         "name": "游戏ETF国泰行情",
         "status": "ok",
-        "checked_at": "2026-12-14T11:55:45+08:00",
-        "records": 955,
+        "checked_at": "2026-12-14T22:10:36+08:00",
+        "records": 956,
         "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.516010&klt=101&fqt=0&beg=20230101&end=20500101",
         "error": null
       }
@@ -109613,11 +110272,11 @@
       "attempts": 0
     },
     "last_ai_success_at": null,
-    "latest_market_date": "2026-12-11",
+    "latest_market_date": "2026-12-14",
     "market_calendar_status": "已核验 2026 年上交所休市表；跨年及缺失应完成交易日时暂停判断",
     "build_status": "production_build_passed",
-    "build_commit": "f7261eff72548d5268d96add5b1528591e93b43c",
-    "build_run_url": "https://github.com/zjjxwpstcnsm-gif/game516770/actions/runs/49208637553"
+    "build_commit": "76b17b91739f4bdc56218fd451ec05286a899f58",
+    "build_run_url": "https://github.com/zjjxwpstcnsm-gif/game516770/actions/runs/49305485670"
   },
   "event_studies": [
     {
@@ -110209,7 +110868,7 @@
     "win_rate": null,
     "cumulative_return": 0.0,
     "max_drawdown": 0,
-    "buy_hold_return": 0.28218465539661897,
+    "buy_hold_return": 0.2938881664499349,
     "trades": [],
     "transaction_cost_bps": 5,
     "slippage_bps": 5,
