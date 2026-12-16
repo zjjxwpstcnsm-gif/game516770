@@ -1,5 +1,62 @@
 [
   {
+    "id": "2fdf799b12f366fca4fb",
+    "title": "Pragmata surpasses 3 million copies sold, proving that players don't just want remakes and sequels",
+    "url": "https://www.pcgamer.com/games/third-person-shooter/pragmata-surpasses-3-million-copies-sold-proving-that-players-dont-just-want-remakes-and-sequels",
+    "source": "PC Gamer",
+    "published_at": "2026-12-16T11:38:46+00:00",
+    "collected_at": "2026-12-16T19:45:50+08:00",
+    "game_ids": [],
+    "category": "sales",
+    "summary": "What they want is Xbox 360-era third-person shooters with a cool twist.",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "55d996b27902fd81ccb1",
+    "title": "Iron Saga VS for PS5 launches December 18",
+    "url": "https://www.gematsu.com/2026/12/iron-saga-vs-for-ps5-launches-december-18",
+    "source": "Gematsu",
+    "published_at": "2026-12-16T07:31:38+00:00",
+    "collected_at": "2026-12-16T19:45:50+08:00",
+    "game_ids": [],
+    "category": "release",
+    "summary": "The PlayStation 5 version of mecha fighting game Iron Saga VS will launch on December &hellip;",
+    "verification_status": "reported",
+    "credibility_score": 80,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "a68e9338be898dfd6183",
+    "title": "BOKURA for PS5, PS4 now available",
+    "url": "https://www.gematsu.com/2026/12/bokura-for-ps5-ps4-now-available",
+    "source": "Gematsu",
+    "published_at": "2026-12-16T05:05:12+00:00",
+    "collected_at": "2026-12-16T19:45:50+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "The PlayStation 5 and PlayStation 4 versions of two-player puzzle adventure game BOKURA are now &hellip;",
+    "verification_status": "reported",
+    "credibility_score": 80,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
     "id": "863b9a8723c2a954670d",
     "title": "PRAGMATA sales top three million",
     "url": "https://www.gematsu.com/2026/12/pragmata-sales-top-three-million",
@@ -3913,6 +3970,25 @@
       "仅使用公开订阅摘要，未存储网页全文"
     ],
     "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "1b2690d6886bab004ead",
+    "title": "An Update and a Big Thank You!",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137116914",
+    "source": "Steam 官方公告",
+    "published_at": "2026-12-11T01:44:31+00:00",
+    "collected_at": "2026-12-16T19:45:45+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Since the release of ELEMENTAIL, we've received so much support and feedback from all of you.We've carefully reviewed everything you've shared with us and prepared this update. Thank you from the bottom of our hearts for all your love and support for ELEMENTAIL.Here's what's included in this update.Fixed an issue where decimal values for three-element multipliers and combat probabilities were incorrectly interpreted depending on regional settings.Fixed an issue where the card foil selection wind",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
     "summary_status": "source_excerpt",
     "summary_language": null
   },
@@ -15452,6 +15528,25 @@
     "summary_language": null
   },
   {
+    "id": "21de9d83bab9f23939b6",
+    "title": "1.0.2 patch 28/11/26",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852992156",
+    "source": "Steam 官方公告",
+    "published_at": "2026-11-28T03:59:29+00:00",
+    "collected_at": "2026-12-16T19:45:39+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "- Rewards for Space level have been reduced as these were awarding too many Credits and Gems on these stages. - Fixed a bug where the last spin of a Bonus event would sometimes not allow a normal spin after ending. - Fixed a bug when fighting the Underwater Boss where the poison could reduce your credits to zero during a Bonus event which would cause a soft lock. - Minor visual/ui bugs corrected and performance improvements.",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
     "id": "47928e417292412ab6e1",
     "title": "Necro Rising Update | Frame Rate Settings, Camp Fixes, and Story Translations",
     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852991986",
@@ -22898,101 +22993,6 @@
     "summary": "Fizzglee Studio will host the closed &#8220;Doki Test&#8221; for &#8220;3D RIDER girl dokidoki romance RPG&#8221; &hellip;",
     "verification_status": "reported",
     "credibility_score": 80,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "d4b2240c3f53350ef534",
-    "title": "'I've done some stupid stuff', says WoW: Forever dev who's adding unique, fun items to the game: 'There's a lot they've not seen that I'm very happy with'",
-    "url": "https://www.pcgamer.com/games/world-of-warcraft/ive-done-some-stupid-stuff-says-wow-forever-dev-whos-adding-unique-fun-items-to-the-game-theres-a-lot-theyve-not-seen-that-im-very-happy-with",
-    "source": "PC Gamer",
-    "published_at": "2026-11-20T11:52:22+00:00",
-    "collected_at": "2026-11-21T01:54:57+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "\"There may be an item that is master looter BiS.\"",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "360e53f504b1808a4923",
-    "title": "Update 1.3: roofs up top, a dog, six new faces, and your reviews",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110431910",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-20T11:50:30+00:00",
-    "collected_at": "2026-12-13T21:30:07+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "This is the biggest update since launch. I read every review, forum post and comment from this week, checked each point in the game, and fixed what was wrong. The rest is new: roofs so you can build up top, a dog, new people, more to build, and the bunker looking more alive. New: roofs, and building up top Put walls all round a space in the yard, with a door, and it gets a roof by itself. Under a roof you can set up a workshop, a store, a kitchen, a mess, a rec room, a lab, a hydroponics farm an",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "3939ebf2898f549ba086",
-    "title": "How to fix the railing in GTA 6",
-    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fix-railing-house-repairs",
-    "source": "PC Gamer",
-    "published_at": "2026-11-20T11:34:11+00:00",
-    "collected_at": "2026-11-21T01:54:57+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Complete Jason's house repairs before Lucia arrives.",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "d885c546fc9ef8c69bcb",
-    "title": "Patch 1.2.3: Endless Shift remembers every name",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110431774",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-20T11:10:46+00:00",
-    "collected_at": "2026-11-23T15:42:09+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "In Endless Shift, R-202 now remembers every name you have filed for the whole run. Before this patch it only kept the most recent few hundred, so on a long shift an old name could come back and be graded as new, and the book and the desk disagreed. On very long runs, once the plain names run out, new intakes carry a middle initial, so no two people share a name. New: the Intake book. A cheap line on Form 31-A that keeps every earlier intake's full name, A to Z, in your binder: the names R-202 co",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "6265dbb77577a3b1f5f1",
-    "title": "AMD's next-gen Zen 6 desktop CPUs are rumoured to be delayed, may be pushed back to second half of 2027",
-    "url": "https://www.pcgamer.com/hardware/processors/amds-next-gen-zen-6-desktop-cpus-are-rumoured-to-be-delayed-may-be-pushed-back-to-second-half-of-2027",
-    "source": "PC Gamer",
-    "published_at": "2026-11-20T11:08:26+00:00",
-    "collected_at": "2026-11-21T01:54:57+08:00",
-    "game_ids": [],
-    "category": "delay",
-    "summary": "A process switch to TSMC N2X is said to be behind the delay.",
-    "verification_status": "reported",
-    "credibility_score": 75,
     "limitations": [
       "仅使用公开订阅摘要，未存储网页全文"
     ],
