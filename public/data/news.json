@@ -1,5 +1,484 @@
 [
   {
+    "id": "b1d7aefd5c03f560ebfa",
+    "title": "Marathon ‘Free Starter Edition’ announced",
+    "url": "https://www.gematsu.com/2026/12/marathon-free-starter-edition-announced",
+    "source": "Gematsu",
+    "published_at": "2026-12-16T18:35:18+00:00",
+    "collected_at": "2026-12-17T03:32:07+08:00",
+    "game_ids": [],
+    "category": "announcement",
+    "summary": "Bungie has announced a &#8220;Free Starter Edition&#8221; of Marathon, which will launch alongside the game&#8217;s &hellip;",
+    "verification_status": "reported",
+    "credibility_score": 80,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "5d5bdf785116a5353409",
+    "title": "As we wait The Elder Scrolls 6, the developers of Skyrim's best imitator have knocked out a whole new game",
+    "url": "https://www.pcgamer.com/games/rpg/as-we-wait-the-elder-scrolls-6-the-developers-of-skyrims-best-imitator-have-knocked-out-a-whole-new-game",
+    "source": "PC Gamer",
+    "published_at": "2026-12-16T18:31:07+00:00",
+    "collected_at": "2026-12-17T03:32:07+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Tainted Grail: A King Foretold comes out next year.",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "927d0d94fa399e253255",
+    "title": "Big Walk's Jake Strasser on the making of PC Gamer's 2026 GOTY",
+    "url": "https://www.pcgamer.com/games/puzzle/big-walks-jake-strasser-on-the-making-of-pc-gamers-2026-goty",
+    "source": "PC Gamer",
+    "published_at": "2026-12-16T18:28:38+00:00",
+    "collected_at": "2026-12-17T03:32:07+08:00",
+    "game_ids": [
+      "steam-1478500"
+    ],
+    "category": "industry",
+    "summary": "In which we learn the origin of the 'nubbins,' and a little bit about House House's plans for the future.",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "7476efe0469068c53c71",
+    "title": "Marathon's fantastic Symbiosis update sets the stage for a true Bungie comeback",
+    "url": "https://www.pcgamer.com/games/fps/marathons-fantastic-symbiosis-update-sets-the-stage-for-a-true-bungie-comeback",
+    "source": "PC Gamer",
+    "published_at": "2026-12-16T18:01:00+00:00",
+    "collected_at": "2026-12-17T03:32:07+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Bungie's new FPS had a turbulent first year, but it has only gotten better in Symbiosis.",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "18568b79086d424a4923",
+    "title": "The Witcher 4's game director was sad that Iorveth didn't appear in The Witcher 3, and brought him back for the sequel because 'he fits the moment'",
+    "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-was-sad-that-iorveth-didnt-appear-in-the-witcher-3-and-brought-him-back-for-the-sequel-because-he-fits-the-moment",
+    "source": "PC Gamer",
+    "published_at": "2026-12-16T17:33:09+00:00",
+    "collected_at": "2026-12-17T03:32:07+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "\"It's literally the role written for him.\"",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "71b59c2637b951359695",
+    "title": "Over 50 million smartphones are forecast to get refurbished memory in 2027, and here's hoping us PC gamers benefit from the initiative",
+    "url": "https://www.pcgamer.com/hardware/memory/over-50-million-smartphones-are-forecast-to-get-refurbished-memory-in-2027-and-heres-hoping-us-pc-gamers-benefit-from-the-initiative",
+    "source": "PC Gamer",
+    "published_at": "2026-12-16T17:26:19+00:00",
+    "collected_at": "2026-12-17T03:32:07+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "If manufacturers have to make compromises, hopefully we see the benefits.",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "730ad8c2023fc98a2718",
+    "title": "'Patching closes the door,' warns Bitdefender about MS server vulnerability: 'But it does not kick out attackers who already opened a window from inside the house'",
+    "url": "https://www.pcgamer.com/software/security/patching-closes-the-door-warns-bitdefender-about-ms-server-vulnerability-but-it-does-not-kick-out-attackers-who-already-opened-a-window-from-inside-the-house",
+    "source": "PC Gamer",
+    "published_at": "2026-12-16T16:56:55+00:00",
+    "collected_at": "2026-12-17T03:32:07+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "\"Surviving NemesIIS is only phase one,\" says the cybersecurity firm.",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "da052e7b414f822aac83",
+    "title": "During the Avengers: Doomsday press tour Anthony Mackie revealed that he had GTA 6 'months before it came out'",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/during-the-avengers-doomsday-press-tour-anthony-mackie-revealed-that-he-had-gta-6-months-before-it-came-out",
+    "source": "PC Gamer",
+    "published_at": "2026-12-16T16:30:39+00:00",
+    "collected_at": "2026-12-17T03:32:07+08:00",
+    "game_ids": [],
+    "category": "announcement",
+    "summary": "\"It's a great game. I enjoyed it.\"",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "dd76899746b835f395ad",
+    "title": "Nvidia's superb Android TV box, Nvidia Shield, could make a comeback if recently discovered codenames mean anything",
+    "url": "https://www.pcgamer.com/hardware/streaming/nvidias-superb-android-tv-box-nvidia-shield-could-make-a-comeback-if-recently-discovered-codenames-mean-anything",
+    "source": "PC Gamer",
+    "published_at": "2026-12-16T16:11:55+00:00",
+    "collected_at": "2026-12-17T03:32:07+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "If Nvidia Shield is so good, why isn't there a—",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "a6ba2401c178d0865890",
+    "title": "Squadron 42, Star Citizen's singleplayer campaign, is finally set to launch in June 2027—15 years after it was announced",
+    "url": "https://www.pcgamer.com/games/sim/squadron-42-star-citizens-singleplayer-campaign-is-finally-set-to-launch-in-june-2027-15-years-after-it-was-announced",
+    "source": "PC Gamer",
+    "published_at": "2026-12-16T16:06:15+00:00",
+    "collected_at": "2026-12-17T03:32:07+08:00",
+    "game_ids": [],
+    "category": "release",
+    "summary": "An actual release date. Will it hold? We'll see.",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "52985750697b7d0d283e",
+    "title": "Why The Witcher 4 is doubling down on schools even though author Andrzej Sapkowski calls them 'unworthy of development and narratively incorrect'",
+    "url": "https://www.pcgamer.com/games/the-witcher/why-the-witcher-4-is-doubling-down-on-schools-even-though-author-andrzej-sapkowski-calls-them-unworthy-of-development-and-narratively-incorrect",
+    "source": "PC Gamer",
+    "published_at": "2026-12-16T16:05:42+00:00",
+    "collected_at": "2026-12-17T03:32:07+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Game director Sebastian Kalemba loves the \"world building of this concept\".",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "1cce253be5dc280239e2",
+    "title": "Squadron 42 launches June 30, 2027",
+    "url": "https://www.gematsu.com/2026/12/squadron-42-launches-june-30-2027",
+    "source": "Gematsu",
+    "published_at": "2026-12-16T16:04:56+00:00",
+    "collected_at": "2026-12-17T03:32:07+08:00",
+    "game_ids": [],
+    "category": "release",
+    "summary": "Squadron 42, the cinematic single-player science-fiction adventure game set in the Star Citizen universe, will &hellip;",
+    "verification_status": "reported",
+    "credibility_score": 80,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "2e202b7b9f2fb7b32f4b",
+    "title": "Matthew Mercer says his first role in Warframe was the result of a long 'social dance' between himself and creative director Rebecca Ford",
+    "url": "https://www.pcgamer.com/games/mmo/matthew-mercer-says-his-first-role-in-warframe-was-the-result-of-a-long-social-dance-between-himself-and-creative-director-rebecca-ford",
+    "source": "PC Gamer",
+    "published_at": "2026-12-16T15:33:18+00:00",
+    "collected_at": "2026-12-17T03:32:07+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "\"This is one with the right kind of people, I want to be a part of this.\"",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "860197496516d0cf4e2c",
+    "title": "ReVamp adds PS5, Switch 2, and Switch versions",
+    "url": "https://www.gematsu.com/2026/12/revamp-adds-ps5-switch-2-and-switch-versions",
+    "source": "Gematsu",
+    "published_at": "2026-12-16T15:32:08+00:00",
+    "collected_at": "2026-12-17T03:32:07+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Roguelite tower defense game ReVamp will launch for PlayStation 5, Switch 2, and Switch alongside &hellip;",
+    "verification_status": "reported",
+    "credibility_score": 80,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "356f41c644a5d9bd4e96",
+    "title": "EA is merging with Saudi Arabia's Savvy Games Group to create Savvy Entertainment",
+    "url": "https://www.pcgamer.com/gaming-industry/ea-is-merging-with-saudi-arabias-savvy-games-group-to-create-savvy-entertainment",
+    "source": "PC Gamer",
+    "published_at": "2026-12-16T15:30:34+00:00",
+    "collected_at": "2026-12-17T03:32:07+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "EA CEO Andrew Wilson will oversee the new company.",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "d416e7090ebe3573e0fc",
+    "title": "Curse of the Crimson Stag launches January 18, 2027",
+    "url": "https://www.gematsu.com/2026/12/curse-of-the-crimson-stag-launches-january-18-2027",
+    "source": "Gematsu",
+    "published_at": "2026-12-16T14:17:28+00:00",
+    "collected_at": "2026-12-17T03:32:07+08:00",
+    "game_ids": [],
+    "category": "release",
+    "summary": "Story-driven mystery adventure game Curse of the Crimson Stag will launch for PlayStation 5, Xbox &hellip;",
+    "verification_status": "reported",
+    "credibility_score": 80,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "76c71929391904457e73",
+    "title": "Path of Exile 2 dev details post launch fixes as players complain that its endgame is too hard: 'There were quite a few things in the endgame that didn't get enough balance attention before launch'",
+    "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-dev-details-post-launch-fixes-as-players-complain-that-its-endgame-is-too-hard-there-were-quite-a-few-things-in-the-endgame-that-didnt-get-enough-balance-attention-before-launch",
+    "source": "PC Gamer",
+    "published_at": "2026-12-16T14:06:53+00:00",
+    "collected_at": "2026-12-17T03:32:07+08:00",
+    "game_ids": [],
+    "category": "release",
+    "summary": "Changes will be implemented \"over the coming days\".",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "22cf11fcb281a994af4c",
+    "title": "DokeV launches in 2028 for PS5, Xbox Series, and PC; gameplay trailer",
+    "url": "https://www.gematsu.com/2026/12/dokev-launches-in-2028-for-ps5-xbox-series-and-pc-gameplay-trailer",
+    "source": "Gematsu",
+    "published_at": "2026-12-16T14:00:42+00:00",
+    "collected_at": "2026-12-17T03:32:07+08:00",
+    "game_ids": [],
+    "category": "release",
+    "summary": "Open-world action adventure game DokeV will launch for PlayStation 5, Xbox Series, and PC in &hellip;",
+    "verification_status": "reported",
+    "credibility_score": 80,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "ca095666e7cf36a7115b",
+    "title": "Vampire Survivors has announced what its final update will be because 'we're stupid enough to announce something like this'",
+    "url": "https://www.pcgamer.com/games/action/vampire-survivors-has-announced-what-its-final-update-will-be-because-were-stupid-enough-to-announce-something-like-this",
+    "source": "PC Gamer",
+    "published_at": "2026-12-16T13:49:23+00:00",
+    "collected_at": "2026-12-17T03:32:07+08:00",
+    "game_ids": [],
+    "category": "announcement",
+    "summary": "\"This time we're not even trying to hide how much content we packed into the expansion.\"",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "ae72182c7de5ce9f05b0",
+    "title": "Palworld: Palfarm reveals new details in developer interview",
+    "url": "https://www.gematsu.com/2026/12/palworld-palfarm-reveals-new-details-in-developer-interview",
+    "source": "Gematsu",
+    "published_at": "2026-12-16T13:35:13+00:00",
+    "collected_at": "2026-12-17T03:32:07+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Pocketpair has released a new developer interview and screenshots for cozy farming life simulation game &hellip;",
+    "verification_status": "reported",
+    "credibility_score": 80,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "7972bbc21ad72df05b46",
+    "title": "Rideshare “Stimulator” launches February 9, 2027",
+    "url": "https://www.gematsu.com/2026/12/rideshare-stimulator-launches-february-9-2027",
+    "source": "Gematsu",
+    "published_at": "2026-12-16T13:21:34+00:00",
+    "collected_at": "2026-12-17T03:32:07+08:00",
+    "game_ids": [],
+    "category": "release",
+    "summary": "Rideshare &#8220;Stimulator&#8221; will launch for PlayStation 5, Xbox Series, PC via Steam, and Luna on &hellip;",
+    "verification_status": "reported",
+    "credibility_score": 80,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "95554642a40a4819234d",
+    "title": "Finally, the moment we've all been waiting for: Windows 11 gets a fresh new Run dialog box",
+    "url": "https://www.pcgamer.com/software/windows/finally-the-moment-weve-all-been-waiting-for-windows-11-gets-a-fresh-new-run-dialog-box",
+    "source": "PC Gamer",
+    "published_at": "2026-12-16T13:02:01+00:00",
+    "collected_at": "2026-12-17T03:32:07+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Earth shattering, I know.",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "a566454a3d6af96517d0",
+    "title": "World of Warcraft: Forever will continue to nerf its 'prohibitively expensive' raids, as pricey consumables could also see further adjustments",
+    "url": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forever-will-continue-to-nerf-its-prohibitively-expensive-raids-as-pricey-consumables-could-also-see-further-adjustments",
+    "source": "PC Gamer",
+    "published_at": "2026-12-16T12:13:09+00:00",
+    "collected_at": "2026-12-17T03:32:07+08:00",
+    "game_ids": [
+      "steam-648800"
+    ],
+    "category": "industry",
+    "summary": "\"The launch difficulty of the raids missed the mark.\"",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "a3afb5058c0c5ddb538f",
+    "title": "Bless You Again launches January 26, 2027",
+    "url": "https://www.gematsu.com/2026/12/bless-you-again-launches-january-26-2027",
+    "source": "Gematsu",
+    "published_at": "2026-12-16T12:00:27+00:00",
+    "collected_at": "2026-12-17T03:32:07+08:00",
+    "game_ids": [],
+    "category": "release",
+    "summary": "Anime-style 3D roguelite action game Bless You Again will launch for PC via Steam on &hellip;",
+    "verification_status": "reported",
+    "credibility_score": 80,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "e5260892104dbbfea838",
+    "title": "Downloads from Keychron Launcher 'may not have been genuine' between 5–9 December – now I've unlocked a new fear for keyboard and mouse web apps",
+    "url": "https://www.pcgamer.com/software/security/downloads-from-keychron-launcher-may-not-have-been-genuine-between-5-9-december-now-ive-unlocked-a-new-fear-for-keyboard-and-mouse-web-apps",
+    "source": "PC Gamer",
+    "published_at": "2026-12-16T11:52:09+00:00",
+    "collected_at": "2026-12-17T03:32:07+08:00",
+    "game_ids": [],
+    "category": "release",
+    "summary": "Keychron Assist and QMK Toolbox downloads might have been compromised.",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
     "id": "2fdf799b12f366fca4fb",
     "title": "Pragmata surpasses 3 million copies sold, proving that players don't just want remakes and sequels",
     "url": "https://www.pcgamer.com/games/third-person-shooter/pragmata-surpasses-3-million-copies-sold-proving-that-players-dont-just-want-remakes-and-sequels",
@@ -11,6 +490,101 @@
     "summary": "What they want is Xbox 360-era third-person shooters with a cool twist.",
     "verification_status": "reported",
     "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "88eea6986edbb76507be",
+    "title": "Fate/EXTRA Record ‘Combat Guide: Caster’ trailer",
+    "url": "https://www.gematsu.com/2026/12/fate-extra-record-combat-guide-caster-trailer",
+    "source": "Gematsu",
+    "published_at": "2026-12-16T11:00:56+00:00",
+    "collected_at": "2026-12-17T03:32:07+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Publisher Aniplex and developers Meteorise and TYPE-MOON have released a new trailer for Fate/EXTRA Record &hellip;",
+    "verification_status": "reported",
+    "credibility_score": 80,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "54943a68b886b80360ac",
+    "title": "Console Archives Nekozamurai launches December 17",
+    "url": "https://www.gematsu.com/2026/12/console-archives-nekozamurai-launches-december-17",
+    "source": "Gematsu",
+    "published_at": "2026-12-16T10:10:36+00:00",
+    "collected_at": "2026-12-17T03:32:07+08:00",
+    "game_ids": [],
+    "category": "release",
+    "summary": "Console Archives Nekozamurai will launch for PlayStation 5 and Switch 2 on December 17 for $7.99 &hellip;",
+    "verification_status": "reported",
+    "credibility_score": 80,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "30355a830fa4da3b350c",
+    "title": "Muramasa: Revenant Blades ‘The Tale of Kisuke’ gameplay",
+    "url": "https://www.gematsu.com/2026/12/muramasa-revenant-blades-the-tale-of-kisuke-gameplay",
+    "source": "Gematsu",
+    "published_at": "2026-12-16T09:00:42+00:00",
+    "collected_at": "2026-12-17T03:32:07+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Publisher Marvelous and developer Vanillaware have released a new gameplay video of side-scrolling action RPG &hellip;",
+    "verification_status": "reported",
+    "credibility_score": 80,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "6319e7d1b53da0153227",
+    "title": "Arcade Archives Ridge Racer 2 launches December 17",
+    "url": "https://www.gematsu.com/2026/12/arcade-archives-ridge-racer-2-launches-december-17",
+    "source": "Gematsu",
+    "published_at": "2026-12-16T08:05:37+00:00",
+    "collected_at": "2026-12-17T03:32:07+08:00",
+    "game_ids": [],
+    "category": "release",
+    "summary": "Arcade Archives 2 Ridge Racer 2 will launch for PlayStation 5, Xbox Series, and Switch 2, &hellip;",
+    "verification_status": "reported",
+    "credibility_score": 80,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "ba77bd7818b11c16393f",
+    "title": "Into the Dead: Our Darkest Days launches March 10, 2027",
+    "url": "https://www.gematsu.com/2026/12/into-the-dead-our-darkest-days-launches-march-10-2027",
+    "source": "Gematsu",
+    "published_at": "2026-12-16T08:00:18+00:00",
+    "collected_at": "2026-12-17T03:32:07+08:00",
+    "game_ids": [],
+    "category": "release",
+    "summary": "Zombie shelter survival game Into the Dead: Our Darkest Days will leave Early Access and &hellip;",
+    "verification_status": "reported",
+    "credibility_score": 80,
     "limitations": [
       "仅使用公开订阅摘要，未存储网页全文"
     ],
@@ -17450,6 +18024,25 @@
     "summary_language": null
   },
   {
+    "id": "400dc6de8bf5e49f56c5",
+    "title": "Over 5,500 Claims — Thank You for Supporting Our Little Plant Wall!",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852983794",
+    "source": "Steam 官方公告",
+    "published_at": "2026-11-26T03:10:29+00:00",
+    "collected_at": "2026-12-17T03:31:54+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Hello, everyone! Can I see your...plants? has now been claimed for free on Steam over 5,500 times! Thank you to everyone who has added the game to their library and made room for our little plant wall. Thank you as well to those who have started planting, left a review, or shared suggestions. Whether you have already arranged your own plant wall or have just claimed the game to try when you have a quiet moment, we are glad you are here. The full game is currently free to play, with no in-game pu",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
     "id": "293ac77f071b39dcecf3",
     "title": "Dragon Quest Monsters: The Withered World ‘Final’ trailer",
     "url": "https://www.gematsu.com/2026/11/dragon-quest-monsters-the-withered-world-final-trailer",
@@ -22395,602 +22988,6 @@
     "game_ids": [],
     "category": "industry",
     "summary": "First-person psychological horror game BrokenLore: DON&#8217;T PLAY will launch for Switch 2 alongside its previously &hellip;",
-    "verification_status": "reported",
-    "credibility_score": 80,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "a6fca4222e679c886235",
-    "title": "Third-person survival horror game Ugly Within to be published by Serafini Productions for PS5, Xbox Series, Switch 2, and PC",
-    "url": "https://www.gematsu.com/2026/11/third-person-survival-horror-game-ugly-within-to-be-published-by-serafini-productions-for-ps5-xbox-series-switch-2-and-pc",
-    "source": "Gematsu",
-    "published_at": "2026-11-20T21:06:26+00:00",
-    "collected_at": "2026-11-21T15:12:06+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Serafini Productions will publish Yamaitachi-developed third-person survival horror game Ugly Within when it launches or &hellip;",
-    "verification_status": "reported",
-    "credibility_score": 80,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "d58de462cd2abc39e03c",
-    "title": "BrokenLore: MIKI-CHAN adds Switch 2 version",
-    "url": "https://www.gematsu.com/2026/11/brokenlore-miki-chan-adds-switch-2-version",
-    "source": "Gematsu",
-    "published_at": "2026-11-20T21:01:33+00:00",
-    "collected_at": "2026-11-21T15:12:06+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "First-person psychological horror game BrokenLore: MIKI-CHAN will launch for Switch 2 alongside its previously announced &hellip;",
-    "verification_status": "reported",
-    "credibility_score": 80,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "9c0d3e31b0de85b32a5d",
-    "title": "21% of Rockstar staff have been employed by the company for over 10 years, which explains a lot about GTA 6's record-breaking launch",
-    "url": "https://www.pcgamer.com/games/grand-theft-auto/21-percent-of-rockstar-staff-have-been-employed-by-the-company-for-over-10-years-which-explains-a-lot-about-gta-6s-record-breaking-launch",
-    "source": "PC Gamer",
-    "published_at": "2026-11-20T20:41:34+00:00",
-    "collected_at": "2026-11-21T15:12:06+08:00",
-    "game_ids": [],
-    "category": "release",
-    "summary": "It's easier to make successful games when you hold onto the people who know how.",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "347b40f29221b9afcb94",
-    "title": "PSYCHO DEAD launches April 15, 2027",
-    "url": "https://www.gematsu.com/2026/11/psycho-dead-launches-april-15-2027",
-    "source": "Gematsu",
-    "published_at": "2026-11-20T20:36:46+00:00",
-    "collected_at": "2026-11-21T15:12:06+08:00",
-    "game_ids": [],
-    "category": "release",
-    "summary": "Third-person survival horror game PSYCHO DEAD will launch or PlayStation 5 and PC via Steam, &hellip;",
-    "verification_status": "reported",
-    "credibility_score": 80,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "3407311e0c904feee410",
-    "title": "echograph demo now available",
-    "url": "https://www.gematsu.com/2026/11/echograph-demo-now-available",
-    "source": "Gematsu",
-    "published_at": "2026-11-20T20:18:17+00:00",
-    "collected_at": "2026-11-21T15:12:06+08:00",
-    "game_ids": [],
-    "category": "demo",
-    "summary": "A demo for ghost photography survival horror game echograph is now available for PC via &hellip;",
-    "verification_status": "reported",
-    "credibility_score": 80,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "25d73000d90e5cd6cffa",
-    "title": "Grand Theft Auto 6 earned $3.79 billion on launch day",
-    "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-earned-usd3-79-billion-on-launch-day",
-    "source": "PC Gamer",
-    "published_at": "2026-11-20T19:51:48+00:00",
-    "collected_at": "2026-11-21T15:12:06+08:00",
-    "game_ids": [],
-    "category": "release",
-    "summary": "Preorders of GTA 6 totalled approximately 32.5 million copies.",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "4e398276cb506dfd0806",
-    "title": "Mr. Magpie’s Harmless Card Game launches February 18, 2027",
-    "url": "https://www.gematsu.com/2026/11/mr-magpies-harmless-card-game-launches-february-18-2027",
-    "source": "Gematsu",
-    "published_at": "2026-11-20T19:50:03+00:00",
-    "collected_at": "2026-11-21T15:12:06+08:00",
-    "game_ids": [],
-    "category": "release",
-    "summary": "Surreal corporate horror deckbuilder Mr. Magpie&#8217;s Harmless Card Game will launch for PlayStation 5, Xbox &hellip;",
-    "verification_status": "reported",
-    "credibility_score": 80,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "9855b4b34ac79b3ab437",
-    "title": "New Bundle Available!",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110433530",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-20T19:42:11+00:00",
-    "collected_at": "2026-12-13T21:30:05+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Hey!Deep Space Miner is now available in a bundle together with Become Blackhole!If you're interested in both games, you can grab them together at a discount :)Check out the bundle here:",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "fc0b073c5ec450f3073d",
-    "title": "Grand Theft Auto VI tops $3.79 billion in day one retail sales after 32.5 million pre-orders",
-    "url": "https://www.gematsu.com/2026/11/grand-theft-auto-vi-tops-3-79-billion-in-day-one-retail-sales-after-32-5-million-pre-orders",
-    "source": "Gematsu",
-    "published_at": "2026-11-20T19:35:15+00:00",
-    "collected_at": "2026-11-21T15:12:06+08:00",
-    "game_ids": [],
-    "category": "sales",
-    "summary": "Grand Theft Auto VI achieved $3.79 billion in day one retail sales after selling 32.5 &hellip;",
-    "verification_status": "reported",
-    "credibility_score": 80,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "79142fbfe9042769ff55",
-    "title": "Baptiste delayed to March 25, 2027",
-    "url": "https://www.gematsu.com/2026/11/baptiste-delayed-to-march-25-2027",
-    "source": "Gematsu",
-    "published_at": "2026-11-20T19:09:11+00:00",
-    "collected_at": "2026-11-21T15:12:06+08:00",
-    "game_ids": [],
-    "category": "delay",
-    "summary": "Developer Digital Dreams, and publisher and developer Firenut Games have delayed psychological horror game Baptiste &hellip;",
-    "verification_status": "reported",
-    "credibility_score": 80,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "60eea48175c53272b8d1",
-    "title": "Etsy sellers are closing their stores in response to the platform's new AI training policy",
-    "url": "https://www.pcgamer.com/software/ai/etsy-sellers-are-closing-their-stores-in-response-to-the-platforms-new-ai-training-policy",
-    "source": "PC Gamer",
-    "published_at": "2026-11-20T19:02:52+00:00",
-    "collected_at": "2026-11-21T15:12:06+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "The platform says the new AI training policy is aimed solely at improving storefronts and tools, but not everyone is buying it.",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "92aeb88cdb90c2995de3",
-    "title": "Official PlayStation Podcast Episode 553: Peak Gaming",
-    "url": "https://blog.playstation.com/2026/11/20/official-playstation-podcast-episode-553-peak-gaming",
-    "source": "PlayStation Blog",
-    "published_at": "2026-11-20T18:28:32+00:00",
-    "collected_at": "2026-11-21T15:12:06+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Email us at PSPodcast@sony.com! Subscribe via Apple Podcasts, Spotify, or download here Hey, y&#8217;all! Kristen and Tim dive into what they&#8217;ve been playing this week and favorite holiday dishes, while celebrating the launch of Grand Theft Auto VI. Stuff We Talked About The Cast Thanks to Dormilón for our rad theme song and show music. [&#8230;]",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "19cdcfc5f51c1cd8f2c7",
-    "title": "Desert Cleaner is out now! Thank you for 100 wishlists",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110433296",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-20T18:08:57+00:00",
-    "collected_at": "2026-11-24T17:56:31+08:00",
-    "game_ids": [
-      "steam-5531790"
-    ],
-    "category": "industry",
-    "summary": "Hi everyone, Desert Cleaner is out now on Steam! Right before launch it also passed 100 wishlists, which still feels a bit unreal for a tiny studio. Thank you so much for all your support: every wishlist, follow and kind word meant a lot. It's a cozy first-person game about cleaning up a whole desert: you scoop sand into your backpack, turn it into gold at the machine and slowly dig out a buried oasis that turns green again. What's inside Eight tools, from the White Glove to the Sandstorm Robots",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "031bd22e5774491399e2",
-    "title": "Digbound is OUT NOW! ⛏️",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110433262",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-20T18:00:37+00:00",
-    "collected_at": "2026-11-24T17:56:39+08:00",
-    "game_ids": [
-      "steam-5130880"
-    ],
-    "category": "industry",
-    "summary": "I'm excited to announce that Digbound is officially available on Steam!Explore mysterious underground areas, discover hidden secrets, and see what lies at the bottom of the mine!🎉 To celebrate the launch, Digbound is available at a 20% launch discount!After months of development, I'm really happy to finally share the full game with you. Thank you to everyone who played the demo, shared feedback, or supported the game along the way. It means a lot!I hope you enjoy your time digging, and I'd love ",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "64889459b50fc39adef0",
-    "title": "Alchedoom 1.11 Update | Sort Your Qiankun Pouch and Load Saves Mid-Run",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110433131",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-20T17:27:31+00:00",
-    "collected_at": "2026-12-11T10:46:35+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Greetings, alchemists! Version 1.11 makes a few everyday tasks in the alchemy room easier. You can find an elixir by value, arrange your collection by hand, or pick up a different save without leaving for the title screen. Arrange your Qiankun Pouch You can sort relics from Tier 1 to Tier 5. Relics you received by letter that have no listed price come last. Elixirs start out sorted from highest to lowest value. Choose “Value: Low to High” when you want to find your cheapest ones first. Prefer yo",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "84d79c20a58ad75e07c1",
-    "title": "Share of the Week: Texture",
-    "url": "https://blog.playstation.com/2026/11/20/share-of-the-week-texture",
-    "source": "PlayStation Blog",
-    "published_at": "2026-11-20T17:00:19+00:00",
-    "collected_at": "2026-11-21T01:54:56+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Last week, we asked you to share textures from the game of your choice using #PSshare #PSBlog for a chance to be featured. Here are this week’s highlights: John_Varela_R shared a detailed look at Arjun’s necklace in Saros heavenlydemon94 shared the stones beneath water in Ghost of Yōtei den_g shared a stony road covered in [&#8230;]",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "9e65b266fb0ceb2cc8b5",
-    "title": "Hotfix 1",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110433008",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-20T16:56:21+00:00",
-    "collected_at": "2026-11-25T04:15:46+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Quick hotfix for users restarting their saves that may have carried over from the demo.",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "af57a6e9461046b75be3",
-    "title": "NYT report documents ex-Nvidia CEO Jensen Huang's decades of berating employees: 'He said he would rip both arms off a subordinate and beat the person over the head to death with them'",
-    "url": "https://www.pcgamer.com/hardware/graphics-cards/nyt-report-documents-ex-nvidia-ceo-jensen-huangs-decades-of-berating-employees-he-said-he-would-rip-both-arms-off-a-subordinate-and-beat-the-person-over-the-head-to-death-with-them",
-    "source": "PC Gamer",
-    "published_at": "2026-11-20T16:52:44+00:00",
-    "collected_at": "2026-11-21T01:54:57+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Huang claims \"he couldn’t motivate them simply with money\".",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "66843dd8993638f47534",
-    "title": "GameStop boss calls for return of physical discs just as GTA 6 does digital gangbusters",
-    "url": "https://www.pcgamer.com/gaming-industry/gamestop-boss-calls-for-return-of-physical-discs-just-as-gta-6-does-digital-gangbusters",
-    "source": "PC Gamer",
-    "published_at": "2026-11-20T16:45:10+00:00",
-    "collected_at": "2026-11-21T01:54:57+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Yes, it's true: this man has no disc.",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "412c1d27ee09a9f7e5de",
-    "title": "Want to stay anonymous when doing crimes in GTA 6? Grab yourself a mask",
-    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mask-location",
-    "source": "PC Gamer",
-    "published_at": "2026-11-20T16:22:53+00:00",
-    "collected_at": "2026-11-21T01:54:57+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "This special neckwear is helpful in robberies.",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "411959ff0571cc3048d4",
-    "title": "Way Too Many Fish v.1.0.6",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110432760",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-20T15:51:50+00:00",
-    "collected_at": "2026-11-21T01:54:55+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "-Fixed all upgrades not showing in book correctly -Made the short near Coral Gardens easier to dock",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "a7d5f3e319179783c117",
-    "title": "DICE HAVE NO EYES IS OUT NOW!",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110432705",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-20T15:36:39+00:00",
-    "collected_at": "2026-11-25T04:15:52+08:00",
-    "game_ids": [
-      "steam-4535880",
-      "steam-4940860"
-    ],
-    "category": "industry",
-    "summary": "Hi hello Dice Have No Eyes is officially out! There's lots of changes here's the most important ones: Meta currency balance This was the most requested change. The upgrade prices have all been rebalanced. It should now be easier to progress through them. You can now also earn gold stars by beating Shallows. https://clan.akamai.steamstatic.com/images/46097284/a87c2032d00deeb96f236065d2cb62f44bfa4577.png Scoreboards! Global statistics to compare your peepees, star counts, best scores and more http",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "18dc73083c3b05f91abf",
-    "title": "The 5 year-long mystery of the UFO house has finally been solved in GTA 6, but one NPC knows too much",
-    "url": "https://www.pcgamer.com/games/grand-theft-auto/the-5-year-long-mystery-of-the-ufo-house-has-finally-been-solved-in-gta-6-but-one-npc-knows-too-much",
-    "source": "PC Gamer",
-    "published_at": "2026-11-20T15:09:50+00:00",
-    "collected_at": "2026-11-21T01:54:57+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "It's giving Charlie from It's Always Sunny in Philadelphia.",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "3e1890387dced316ba5c",
-    "title": "A 'GTA 6 PC scam kit' using a fake PC port as bait is available for $200 on the dark web, says NordVPN, so watch what you click",
-    "url": "https://www.pcgamer.com/games/grand-theft-auto/a-gta-6-pc-scam-kit-using-a-fake-pc-port-as-bait-is-available-for-usd200-on-the-dark-web-says-nordvpn-so-watch-what-you-click",
-    "source": "PC Gamer",
-    "published_at": "2026-11-20T14:29:35+00:00",
-    "collected_at": "2026-11-21T01:54:57+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "There are other PC games to play, you know.",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "fb38f2a5e5c9a630878e",
-    "title": "Zenless Zone Zero version 3.4 update ‘The Finality of the Day’ launches December 2",
-    "url": "https://www.gematsu.com/2026/11/zenless-zone-zero-version-3-4-update-the-finality-of-the-day-launches-december-2",
-    "source": "Gematsu",
-    "published_at": "2026-11-20T13:05:15+00:00",
-    "collected_at": "2026-11-21T01:54:56+08:00",
-    "game_ids": [],
-    "category": "release",
-    "summary": "The version 3.4 update for Zenless Zone Zero, dubbed &#8220;The Finality of the Day,&#8221; will &hellip;",
-    "verification_status": "reported",
-    "credibility_score": 80,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "ade7071215363b2187b9",
-    "title": "Temtem: Swarm for Switch launches January 21, 2027",
-    "url": "https://www.gematsu.com/2026/11/temtem-swarm-for-switch-launches-january-21-2027",
-    "source": "Gematsu",
-    "published_at": "2026-11-20T13:00:17+00:00",
-    "collected_at": "2026-11-21T01:54:56+08:00",
-    "game_ids": [],
-    "category": "release",
-    "summary": "The Switch version of roguelike action game Temtem: Swarm will launch on January 21, 2027, &hellip;",
-    "verification_status": "reported",
-    "credibility_score": 80,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "e5ec5d0b45913f187ca8",
-    "title": "Is Niko Bellic in GTA 6?",
-    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-niko-bellic",
-    "source": "PC Gamer",
-    "published_at": "2026-11-20T12:44:35+00:00",
-    "collected_at": "2026-11-21T01:54:57+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "And can you go bowling with him if so?",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "4d9b14637d6193959c04",
-    "title": "OpenAI says it redesigned an AMD GPU and AMD is using some of those tweaks ‘for use in future products’",
-    "url": "https://www.pcgamer.com/hardware/openai-says-it-redesigned-an-amd-gpu-and-amd-is-using-some-of-those-tweaks-for-use-in-future-products",
-    "source": "PC Gamer",
-    "published_at": "2026-11-20T12:40:28+00:00",
-    "collected_at": "2026-11-21T01:54:57+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Let's hope we actually see some performance gains from it.",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "f23173bb9c377dbf7762",
-    "title": "The actress who plays Mandy in GTA 6 has revealed herself: 'If you play the game, let me know if you find me'",
-    "url": "https://www.pcgamer.com/games/grand-theft-auto/the-actress-who-plays-mandy-in-gta-6-has-revealed-herself-if-you-play-the-game-let-me-know-if-you-find-me",
-    "source": "PC Gamer",
-    "published_at": "2026-11-20T12:26:52+00:00",
-    "collected_at": "2026-11-21T01:54:57+08:00",
-    "game_ids": [],
-    "category": "announcement",
-    "summary": "I think most players will find Mandy.",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "db9d8c7eca0a07763267",
-    "title": "WoW: Forever item designer wants to 'get rid of BiS', encouraging players who want to sweatily optimise to bring unique sets of gear to raids",
-    "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-item-designer-wants-to-get-rid-of-bis-encouraging-players-who-want-to-sweatily-optimise-to-bring-unique-sets-of-gear-to-raids",
-    "source": "PC Gamer",
-    "published_at": "2026-11-20T12:07:57+00:00",
-    "collected_at": "2026-11-21T01:54:57+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "\"I think your BiS should be different every single boss.\"",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "3762b05edccaf7d6325a",
-    "title": "Chasing Kaleidorider closed ‘Doki Test’ begins December 17",
-    "url": "https://www.gematsu.com/2026/11/chasing-kaleidorider-closed-doki-test-begins-december-17",
-    "source": "Gematsu",
-    "published_at": "2026-11-20T12:00:13+00:00",
-    "collected_at": "2026-11-21T01:54:56+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Fizzglee Studio will host the closed &#8220;Doki Test&#8221; for &#8220;3D RIDER girl dokidoki romance RPG&#8221; &hellip;",
     "verification_status": "reported",
     "credibility_score": 80,
     "limitations": [

@@ -1,32 +1,32 @@
 {
   "status": "partial_failure",
-  "generated_at": "2026-12-16T19:46:17+08:00",
+  "generated_at": "2026-12-17T03:32:29+08:00",
   "last_success_at": null,
-  "last_partial_success_at": "2026-12-16T19:46:17+08:00",
+  "last_partial_success_at": "2026-12-17T03:32:29+08:00",
   "source_status": [
     {
       "id": "steam_discovery",
       "name": "Steam 动态游戏发现",
       "status": "ok",
       "records": 23,
-      "checked_at": "2026-12-16T19:45:35+08:00",
+      "checked_at": "2026-12-17T03:31:52+08:00",
       "url": "https://store.steampowered.com/api/featuredcategories",
       "error": null
     },
     {
       "id": "steam_news",
       "name": "Steam 官方公告",
-      "status": "error",
-      "checked_at": "2026-12-16T19:45:49+08:00",
-      "records": 40,
+      "status": "ok",
+      "checked_at": "2026-12-17T03:32:06+08:00",
+      "records": 21,
       "url": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/",
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=85334&count=15&maxlength=600&feeds=steam_community_announcements'\nFor more inf"
+      "error": null
     },
     {
       "id": "playstation",
       "name": "PlayStation Blog",
       "status": "ok",
-      "checked_at": "2026-12-16T19:45:50+08:00",
+      "checked_at": "2026-12-17T03:32:07+08:00",
       "records": 10,
       "url": "https://blog.playstation.com/feed/",
       "error": null
@@ -35,7 +35,7 @@
       "id": "gematsu",
       "name": "Gematsu",
       "status": "ok",
-      "checked_at": "2026-12-16T19:45:50+08:00",
+      "checked_at": "2026-12-17T03:32:07+08:00",
       "records": 20,
       "url": "https://www.gematsu.com/feed",
       "error": null
@@ -44,7 +44,7 @@
       "id": "pcgamer",
       "name": "PC Gamer",
       "status": "ok",
-      "checked_at": "2026-12-16T19:45:50+08:00",
+      "checked_at": "2026-12-17T03:32:07+08:00",
       "records": 40,
       "url": "https://www.pcgamer.com/rss/",
       "error": null
@@ -53,7 +53,7 @@
       "id": "steam_details_2358720",
       "name": "黑神话：悟空 官方日期",
       "status": "ok",
-      "checked_at": "2026-12-16T19:45:35+08:00",
+      "checked_at": "2026-12-17T03:31:52+08:00",
       "records": 1,
       "url": "https://store.steampowered.com/app/2358720/",
       "error": null
@@ -62,142 +62,142 @@
       "id": "steam_reviews_2358720",
       "name": "黑神话：悟空 评价数据",
       "status": "error",
-      "checked_at": "2026-12-16T19:45:35+08:00",
+      "checked_at": "2026-12-17T03:31:52+08:00",
       "records": 0,
       "url": "https://store.steampowered.com/appreviews/2358720",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_4973920",
-      "name": "Squircle 官方日期",
+      "id": "steam_details_5401480",
+      "name": "Memory Games Apple 官方日期",
       "status": "ok",
-      "checked_at": "2026-12-16T19:45:35+08:00",
+      "checked_at": "2026-12-17T03:31:52+08:00",
       "records": 1,
-      "url": "https://store.steampowered.com/app/4973920/",
+      "url": "https://store.steampowered.com/app/5401480/",
       "error": null
     },
     {
-      "id": "steam_reviews_4973920",
-      "name": "Squircle 评价数据",
+      "id": "steam_reviews_5401480",
+      "name": "Memory Games Apple 评价数据",
       "status": "error",
-      "checked_at": "2026-12-16T19:45:35+08:00",
+      "checked_at": "2026-12-17T03:31:52+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/4973920",
+      "url": "https://store.steampowered.com/appreviews/5401480",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_4228600",
-      "name": "转福传 官方日期",
+      "id": "steam_details_5401460",
+      "name": "Memory Games Ice cream 官方日期",
       "status": "ok",
-      "checked_at": "2026-12-16T19:45:35+08:00",
+      "checked_at": "2026-12-17T03:31:52+08:00",
       "records": 1,
-      "url": "https://store.steampowered.com/app/4228600/",
+      "url": "https://store.steampowered.com/app/5401460/",
       "error": null
     },
     {
-      "id": "steam_reviews_4228600",
-      "name": "转福传 评价数据",
+      "id": "steam_reviews_5401460",
+      "name": "Memory Games Ice cream 评价数据",
       "status": "error",
-      "checked_at": "2026-12-16T19:45:35+08:00",
+      "checked_at": "2026-12-17T03:31:52+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/4228600",
+      "url": "https://store.steampowered.com/appreviews/5401460",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_4368020",
-      "name": "wozitdev's 3D Sniper 官方日期",
+      "id": "steam_details_5264830",
+      "name": "Boardroom Wars: Fight for Kashistan 官方日期",
       "status": "ok",
-      "checked_at": "2026-12-16T19:45:35+08:00",
+      "checked_at": "2026-12-17T03:31:52+08:00",
       "records": 1,
-      "url": "https://store.steampowered.com/app/4368020/",
+      "url": "https://store.steampowered.com/app/5264830/",
       "error": null
     },
     {
-      "id": "steam_reviews_4368020",
-      "name": "wozitdev's 3D Sniper 评价数据",
+      "id": "steam_reviews_5264830",
+      "name": "Boardroom Wars: Fight for Kashistan 评价数据",
       "status": "error",
-      "checked_at": "2026-12-16T19:45:35+08:00",
+      "checked_at": "2026-12-17T03:31:52+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/4368020",
+      "url": "https://store.steampowered.com/appreviews/5264830",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_4732190",
-      "name": "Crowns & Tiles 官方日期",
-      "status": "ok",
-      "checked_at": "2026-12-16T19:45:35+08:00",
-      "records": 1,
-      "url": "https://store.steampowered.com/app/4732190/",
-      "error": null
-    },
-    {
-      "id": "steam_reviews_4732190",
-      "name": "Crowns & Tiles 评价数据",
+      "id": "steam_details_5333360",
+      "name": "Boardroom Wars: Fight for Kashistan Soundtrack 官方日期",
       "status": "error",
-      "checked_at": "2026-12-16T19:45:35+08:00",
+      "checked_at": "2026-12-17T03:31:52+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/4732190",
-      "error": "JSONDecodeError"
-    },
-    {
-      "id": "steam_details_3839890",
-      "name": "ELEMENTAIL : 元素尾巴 官方日期",
-      "status": "ok",
-      "checked_at": "2026-12-16T19:45:35+08:00",
-      "records": 1,
-      "url": "https://store.steampowered.com/app/3839890/",
-      "error": null
-    },
-    {
-      "id": "steam_reviews_3839890",
-      "name": "ELEMENTAIL : 元素尾巴 评价数据",
-      "status": "error",
-      "checked_at": "2026-12-16T19:45:35+08:00",
-      "records": 0,
-      "url": "https://store.steampowered.com/appreviews/3839890",
-      "error": "JSONDecodeError"
-    },
-    {
-      "id": "steam_details_3949060",
-      "name": "Astro Industry Wars 官方日期",
-      "status": "ok",
-      "checked_at": "2026-12-16T19:45:35+08:00",
-      "records": 1,
-      "url": "https://store.steampowered.com/app/3949060/",
-      "error": null
-    },
-    {
-      "id": "steam_reviews_3949060",
-      "name": "Astro Industry Wars 评价数据",
-      "status": "error",
-      "checked_at": "2026-12-16T19:45:35+08:00",
-      "records": 0,
-      "url": "https://store.steampowered.com/appreviews/3949060",
-      "error": "JSONDecodeError"
-    },
-    {
-      "id": "steam_details_85334",
-      "name": "EA SPORTS FC™ 26 和 27 同捆包 官方日期",
-      "status": "error",
-      "checked_at": "2026-12-16T19:45:35+08:00",
-      "records": 0,
-      "url": "https://store.steampowered.com/app/85334/",
+      "url": "https://store.steampowered.com/app/5333360/",
       "error": "ValueError"
     },
     {
-      "id": "steam_reviews_85334",
-      "name": "EA SPORTS FC™ 26 和 27 同捆包 评价数据",
+      "id": "steam_reviews_5333360",
+      "name": "Boardroom Wars: Fight for Kashistan Soundtrack 评价数据",
       "status": "error",
-      "checked_at": "2026-12-16T19:45:35+08:00",
+      "checked_at": "2026-12-17T03:31:52+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/85334",
+      "url": "https://store.steampowered.com/appreviews/5333360",
+      "error": "JSONDecodeError"
+    },
+    {
+      "id": "steam_details_5476870",
+      "name": "Boardroom Wars: Fight for Kashistan - Wallpaper Pack 官方日期",
+      "status": "error",
+      "checked_at": "2026-12-17T03:31:52+08:00",
+      "records": 0,
+      "url": "https://store.steampowered.com/app/5476870/",
+      "error": "ValueError"
+    },
+    {
+      "id": "steam_reviews_5476870",
+      "name": "Boardroom Wars: Fight for Kashistan - Wallpaper Pack 评价数据",
+      "status": "error",
+      "checked_at": "2026-12-17T03:31:52+08:00",
+      "records": 0,
+      "url": "https://store.steampowered.com/appreviews/5476870",
+      "error": "JSONDecodeError"
+    },
+    {
+      "id": "steam_details_5100770",
+      "name": "At Once, My Lord! 官方日期",
+      "status": "ok",
+      "checked_at": "2026-12-17T03:31:52+08:00",
+      "records": 1,
+      "url": "https://store.steampowered.com/app/5100770/",
+      "error": null
+    },
+    {
+      "id": "steam_reviews_5100770",
+      "name": "At Once, My Lord! 评价数据",
+      "status": "error",
+      "checked_at": "2026-12-17T03:31:52+08:00",
+      "records": 0,
+      "url": "https://store.steampowered.com/appreviews/5100770",
+      "error": "JSONDecodeError"
+    },
+    {
+      "id": "steam_details_5045330",
+      "name": "DOTARIX 官方日期",
+      "status": "ok",
+      "checked_at": "2026-12-17T03:31:52+08:00",
+      "records": 1,
+      "url": "https://store.steampowered.com/app/5045330/",
+      "error": null
+    },
+    {
+      "id": "steam_reviews_5045330",
+      "name": "DOTARIX 评价数据",
+      "status": "error",
+      "checked_at": "2026-12-17T03:31:52+08:00",
+      "records": 0,
+      "url": "https://store.steampowered.com/appreviews/5045330",
       "error": "JSONDecodeError"
     },
     {
       "id": "benchmark",
       "name": "沪深300市场对照",
       "status": "ok",
-      "checked_at": "2026-12-16T19:46:09+08:00",
+      "checked_at": "2026-12-17T03:32:24+08:00",
       "records": 958,
       "url": "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_data=/CN_MarketDataService.getKLineData",
       "error": null
@@ -206,7 +206,7 @@
       "id": "holdings_516770",
       "name": "游戏ETF华泰柏瑞持仓",
       "status": "ok",
-      "checked_at": "2026-12-16T19:46:13+08:00",
+      "checked_at": "2026-12-17T03:32:27+08:00",
       "records": 15,
       "url": "https://fundf10.eastmoney.com/ccmx_516770.html",
       "error": null
@@ -215,16 +215,16 @@
       "id": "prices_516770",
       "name": "游戏ETF华泰柏瑞行情",
       "status": "ok",
-      "checked_at": "2026-12-16T19:45:35+08:00",
+      "checked_at": "2026-12-17T03:31:52+08:00",
       "records": 958,
-      "url": "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_data=/CN_MarketDataService.getKLineData?symbol=sh516770&scale=240&ma=no&datalen=1023",
-      "error": "Eastmoney: RemoteProtocolError"
+      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.516770&klt=101&fqt=0&beg=20230101&end=20500101",
+      "error": null
     },
     {
       "id": "holdings_159869",
       "name": "游戏ETF华夏持仓",
       "status": "ok",
-      "checked_at": "2026-12-16T19:46:15+08:00",
+      "checked_at": "2026-12-17T03:32:28+08:00",
       "records": 10,
       "url": "https://fundf10.eastmoney.com/ccmx_159869.html",
       "error": null
@@ -233,16 +233,16 @@
       "id": "prices_159869",
       "name": "游戏ETF华夏行情",
       "status": "ok",
-      "checked_at": "2026-12-16T19:45:35+08:00",
+      "checked_at": "2026-12-17T03:31:52+08:00",
       "records": 958,
-      "url": "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_data=/CN_MarketDataService.getKLineData?symbol=sz159869&scale=240&ma=no&datalen=1023",
-      "error": "Eastmoney: RemoteProtocolError"
+      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.159869&klt=101&fqt=0&beg=20230101&end=20500101",
+      "error": null
     },
     {
       "id": "holdings_516010",
       "name": "游戏ETF国泰持仓",
       "status": "ok",
-      "checked_at": "2026-12-16T19:46:17+08:00",
+      "checked_at": "2026-12-17T03:32:29+08:00",
       "records": 28,
       "url": "https://fundf10.eastmoney.com/ccmx_516010.html",
       "error": null
@@ -251,10 +251,10 @@
       "id": "prices_516010",
       "name": "游戏ETF国泰行情",
       "status": "ok",
-      "checked_at": "2026-12-16T19:45:35+08:00",
+      "checked_at": "2026-12-17T03:31:52+08:00",
       "records": 958,
-      "url": "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_data=/CN_MarketDataService.getKLineData?symbol=sh516010&scale=240&ma=no&datalen=1023",
-      "error": "Eastmoney: RemoteProtocolError"
+      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.516010&klt=101&fqt=0&beg=20230101&end=20500101",
+      "error": null
     }
   ],
   "strategy_version": "1.0.0-heuristic",
@@ -274,6 +274,6 @@
   "latest_market_date": "2026-12-16",
   "market_calendar_status": "已核验 2026 年上交所休市表；跨年及缺失应完成交易日时暂停判断",
   "build_status": "production_build_passed",
-  "build_commit": "f1a509766632a8304100a6ee0c6a2a577abbb8d6",
-  "build_run_url": "https://github.com/zjjxwpstcnsm-gif/game516770/actions/runs/49788897178"
+  "build_commit": "9c636255875eec2611d0d0fea4dad69dde6252a2",
+  "build_run_url": "https://github.com/zjjxwpstcnsm-gif/game516770/actions/runs/49885419837"
 }
