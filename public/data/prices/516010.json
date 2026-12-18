@@ -4,28 +4,28 @@
   "index_name": "中证动漫游戏指数",
   "index_code": "930901",
   "price_type": "exchange_close",
-  "as_of": "2026-12-17",
-  "data_cutoff_time": "2026-12-17T15:00:00+08:00",
+  "as_of": "2026-12-18",
+  "data_cutoff_time": "2026-12-18T15:00:00+08:00",
   "source": "Eastmoney",
   "source_url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.516010&klt=101&fqt=0&beg=20230101&end=20500101",
   "adjustment": "unadjusted",
   "volume_unit": "shares",
   "latest": {
-    "close": 0.901,
-    "change_pct": -0.008800880088008833,
-    "volume": 70887700.0,
-    "amount": 64220501.0
+    "close": 0.893,
+    "change_pct": -0.008879023307436174,
+    "volume": 105085900.0,
+    "amount": 94033293.0
   },
   "indicators": {
-    "ma5": 0.917,
-    "ma10": 0.9078000000000002,
-    "ma20": 0.9047499999999999,
-    "ma60": 0.9850666666666666,
-    "return5": -0.019586507072905324,
-    "return20": -0.01422319474835887,
-    "return60": -0.15557638238050608,
-    "rsi14": 45.68527918781726,
-    "volatility20": 0.4268263492586991
+    "ma5": 0.9103999999999999,
+    "ma10": 0.9088,
+    "ma20": 0.90585,
+    "ma60": 0.9822333333333333,
+    "return5": -0.0356371490280778,
+    "return20": 0.025258323765786406,
+    "return60": -0.15992474129821255,
+    "rsi14": 36.464088397790086,
+    "volatility20": 0.39007724076611516
   },
   "prices": [
     {
@@ -8658,6 +8658,15 @@
       "close": 0.901,
       "volume": 70887700.0,
       "amount": 64220501.0
+    },
+    {
+      "date": "2026-12-18",
+      "open": 0.905,
+      "high": 0.912,
+      "low": 0.888,
+      "close": 0.893,
+      "volume": 105085900.0,
+      "amount": 94033293.0
     }
   ],
   "holdings": [
@@ -9186,7 +9195,7 @@
   "calendar": {
     "status": "verified",
     "verified": true,
-    "expected_last_session": "2026-12-17",
+    "expected_last_session": "2026-12-18",
     "source_url": "https://www.sse.com.cn/disclosure/announcement/general/c/c_20251222_10802507.shtml",
     "coverage_year": 2026,
     "published_date": "2025-12-22",
@@ -9195,16 +9204,16 @@
     "session_close": "15:00",
     "limitation": "按已公布全年休市表；临时停市需另外核验，跨年自动暂停"
   },
-  "benchmark_verified": false,
+  "benchmark_verified": true,
   "benchmark": {
-    "status": "historical_snapshot",
+    "status": "ok",
     "code": "000300",
     "name": "沪深300指数",
     "price_type": "index_close",
     "source": "Sina",
     "source_url": "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_data=/CN_MarketDataService.getKLineData",
     "adjustment": "price_index_not_total_return",
-    "as_of": "2026-12-17",
+    "as_of": "2026-12-18",
     "prices": [
       {
         "date": "2023-01-03",
@@ -13041,10 +13050,13 @@
       {
         "date": "2026-12-17",
         "close": 3992.542
+      },
+      {
+        "date": "2026-12-18",
+        "close": 3990.696
       }
     ],
-    "limitation": "宽基市场对照，并非 ETF 跟踪的动漫游戏指数；指数价格收益不含股息",
-    "error": "ConnectTimeout"
+    "limitation": "宽基市场对照，并非 ETF 跟踪的动漫游戏指数；指数价格收益不含股息"
   },
   "direct_relation_verified": false
 }
