@@ -1,7 +1,357 @@
 [
   {
+    "id": "5dd2a5510cdc98425cc3",
+    "title": "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'",
+    "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out",
+    "source": "PC Gamer",
+    "published_at": "2026-12-20T00:19:38+00:00",
+    "collected_at": "2026-12-20T13:04:59+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "\"I appreciate that they asked me, but I'm not really involved with it.\"",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "2e40b4a53d1a188e8a4b",
+    "title": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
+    "url": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead",
+    "source": "PC Gamer",
+    "published_at": "2026-12-19T22:50:57+00:00",
+    "collected_at": "2026-12-20T13:04:59+08:00",
+    "game_ids": [
+      "steam-648800"
+    ],
+    "category": "announcement",
+    "summary": "\"Just swap 'em around, it'll work this time for sure.\"",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "73b0ec8433df8d1c902b",
+    "title": "Persona 4 Revival's new graphics come with some beefy recommended hardware",
+    "url": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware",
+    "source": "PC Gamer",
+    "published_at": "2026-12-19T22:41:42+00:00",
+    "collected_at": "2026-12-20T13:04:59+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Don't take it Persona-lly.",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "e6d97c8f6d7addb565f3",
+    "title": "The Witcher 4's game director is still grieving the death of BioWare: 'It's a big loss to me and to the industry'",
+    "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-is-still-grieving-the-death-of-bioware-its-a-big-loss-to-me-and-to-the-industry",
+    "source": "PC Gamer",
+    "published_at": "2026-12-19T22:41:17+00:00",
+    "collected_at": "2026-12-20T13:04:59+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "CD Projekt and BioWare have a lot of shared history.",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "5818dffc22ecdcea4d4d",
+    "title": "Controller really fixin'?",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463742504",
+    "source": "Steam 官方公告",
+    "published_at": "2026-12-19T20:19:03+00:00",
+    "collected_at": "2026-12-20T13:04:51+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "- Most likely fixed controller support, regular and custom binds should persist through restarting the game, and all joysticks should always be picked up We're workin on achievements folks and some more places to show of your moooooves.",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "96c4bc2ada99f19dfd84",
+    "title": "Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'",
+    "url": "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2",
+    "source": "PC Gamer",
+    "published_at": "2026-12-19T20:09:16+00:00",
+    "collected_at": "2026-12-20T13:04:59+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "\"Being beautiful should be the least interesting thing about this new species.\"",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "7493717c5eac365db17d",
+    "title": "The Witcher 4 is still all about cool sidequests: 'This is something that people really like in our games'",
+    "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games",
+    "source": "PC Gamer",
+    "published_at": "2026-12-19T18:43:29+00:00",
+    "collected_at": "2026-12-20T13:04:59+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Like a Thanksgiving meal, the sides are the best part.",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "ae3c1c055b2130ddf9b5",
+    "title": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
+    "url": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone",
+    "source": "PC Gamer",
+    "published_at": "2026-12-19T18:00:00+00:00",
+    "collected_at": "2026-12-20T13:04:59+08:00",
+    "game_ids": [
+      "steam-4444310"
+    ],
+    "category": "industry",
+    "summary": "60 Famas Per Second.",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "4d9310d509cf2f334234",
+    "title": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
+    "url": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters",
+    "source": "PC Gamer",
+    "published_at": "2026-12-19T18:00:00+00:00",
+    "collected_at": "2026-12-20T13:04:59+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Get clapped, Clocky.",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "956b0b57310f62c24ac8",
+    "title": "How one of the world's first internet gaming services came to own one of Japan's most famous developers",
+    "url": "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers",
+    "source": "PC Gamer",
+    "published_at": "2026-12-19T18:00:00+00:00",
+    "collected_at": "2026-12-20T13:04:59+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "A tale of two Dwangos.",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "395918fe56d73df473a6",
+    "title": "Of course The Blood of Dawnwalker won Best RPG at The Game Awards—it's the conventional pick",
+    "url": "https://www.pcgamer.com/games/rpg/of-course-the-blood-of-dawnwalker-won-best-rpg-at-the-game-awards-its-the-conventional-pick",
+    "source": "PC Gamer",
+    "published_at": "2026-12-19T17:00:00+00:00",
+    "collected_at": "2026-12-20T13:04:59+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Indie RPGs have to work so much harder to get a nod, and this year some all-timers got snubbed.",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "bbec9efb7f7127b2c4ff",
+    "title": "My Christmas list of dream MMOs that'll probably never happen",
+    "url": "https://www.pcgamer.com/games/mmo/my-christmas-list-of-dream-mmos-thatll-probably-never-happen",
+    "source": "PC Gamer",
+    "published_at": "2026-12-19T16:00:00+00:00",
+    "collected_at": "2026-12-20T13:04:59+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "On the first day of Christmas, my true love game to me.",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "98e64a0387906a4445c8",
+    "title": "Doom's game director thinks there's still potential in the series' current design philosophy: 'There's definitely another one in there for sure, probably two or six'",
+    "url": "https://www.pcgamer.com/games/fps/dooms-game-director-thinks-theres-still-potential-in-the-series-current-design-philosophy-theres-definitely-another-one-in-there-for-sure-probably-two-or-six",
+    "source": "PC Gamer",
+    "published_at": "2026-12-19T13:52:23+00:00",
+    "collected_at": "2026-12-20T13:04:59+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "\"We have something in mind in particular.\"",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "71e0f0a65ef5ab5df7c3",
+    "title": "Four years since it left early access, popular survival sim Raft is getting its first expansion",
+    "url": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion",
+    "source": "PC Gamer",
+    "published_at": "2026-12-19T12:16:41+00:00",
+    "collected_at": "2026-12-20T13:04:59+08:00",
+    "game_ids": [
+      "steam-648800"
+    ],
+    "category": "industry",
+    "summary": "Redbeet Interactive invites players to explore The Deep early next year.",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "5c834a3e7b3015bb15ad",
+    "title": "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday",
+    "url": "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday",
+    "source": "PC Gamer",
+    "published_at": "2026-12-19T11:00:27+00:00",
+    "collected_at": "2026-12-20T13:04:59+08:00",
+    "game_ids": [],
+    "category": "release",
+    "summary": "Toss your friends in Vampire Party.",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "f055bead49258fc1a5b9",
+    "title": "GEARSMITH v1.2.1 Update Note",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463740610",
+    "source": "Steam 官方公告",
+    "published_at": "2026-12-19T08:39:44+00:00",
+    "collected_at": "2026-12-20T13:04:53+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Hello everyone,I'm Koray, developer of GEARSMITH.Gear Master 1.2.1 is now live. This update adds multiplayer camps and Expedition Tickets, buffs Urs and all bosses, fixes a batch of crashes, progression blockers, and frame drops, and addresses dozens of issues reported by players.New ContentMultiplayer Camp: Once a room starts, four players enter the same camp. Vote at the exit and Tower Gate with F; the host can force departure. After a run, return to camp or start another run directly.Expediti",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "23428c0c09eadfee208a",
+    "title": "Jujutsu Kaisen Rumble: Survivaton adds Panda, Aoi Todo",
+    "url": "https://www.gematsu.com/2026/12/jujutsu-kaisen-rumble-survivaton-adds-panda-aoi-todo",
+    "source": "Gematsu",
+    "published_at": "2026-12-19T07:00:07+00:00",
+    "collected_at": "2026-12-20T13:04:58+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Panda and Aoi Todo will be playable characters in multiplayer survival game Jujutsu Kaisen Rumble: &hellip;",
+    "verification_status": "reported",
+    "credibility_score": 80,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "8637ee4c17dbb15d6deb",
+    "title": "Xbox expands partnership with Skydance to develop Halo film, Warcraft TV series",
+    "url": "https://www.gematsu.com/2026/12/xbox-expands-partnership-with-skydance-to-develop-halo-film-warcraft-tv-series",
+    "source": "Gematsu",
+    "published_at": "2026-12-19T01:55:00+00:00",
+    "collected_at": "2026-12-20T13:04:58+08:00",
+    "game_ids": [
+      "steam-648800"
+    ],
+    "category": "industry",
+    "summary": "Xbox has expanded its partnership with Skydance to develop a Halo feature film and a &hellip;",
+    "verification_status": "reported",
+    "credibility_score": 80,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
     "id": "532cee93e74a0ce233e0",
-    "title": "Dean Hall has a new submarine management game out, and a new games platform to launch it on",
+    "title": "Dean Hall has a new submarine management game out, and a new games store to launch it on",
     "url": "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on",
     "source": "PC Gamer",
     "published_at": "2026-12-19T00:11:02+00:00",
@@ -11,6 +361,44 @@
     "summary": "Torpedia enters early access after almost nine years of development, on a games platform that's only a couple of months old.",
     "verification_status": "reported",
     "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "235e3b3788a0297ad116",
+    "title": "Controller fixins'?",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463739578",
+    "source": "Steam 官方公告",
+    "published_at": "2026-12-18T23:37:29+00:00",
+    "collected_at": "2026-12-20T13:04:51+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "- Definitely probably fixed controller bindings saving + steam deck default controller settings. - Saved audio settings should persist on restart - Fixed cars getting really insane in the city",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "c49bc7bd38428f5e6411",
+    "title": "Naruto: Ninja Duel launches in 2027 worldwide",
+    "url": "https://www.gematsu.com/2026/12/naruto-ninja-duel-launches-in-2027-worldwide",
+    "source": "Gematsu",
+    "published_at": "2026-12-18T23:30:59+00:00",
+    "collected_at": "2026-12-20T13:04:58+08:00",
+    "game_ids": [],
+    "category": "release",
+    "summary": "The global version of the MoreFun Studios-developed fighting game Naruto Mobile will launch for iOS &hellip;",
+    "verification_status": "reported",
+    "credibility_score": 80,
     "limitations": [
       "仅使用公开订阅摘要，未存储网页全文"
     ],
@@ -342,6 +730,25 @@
     "summary_language": null
   },
   {
+    "id": "0e4e3100da29582da4e1",
+    "title": "Vote for ACE COMBAT 8: WINGS OF THEVE in the Steam Awards 2026!",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463737301",
+    "source": "Steam 官方公告",
+    "published_at": "2026-12-18T14:05:23+00:00",
+    "collected_at": "2026-12-20T13:04:47+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Pilots, sound off! ACE COMBAT 8: WINGS OF THEVE has been nominated in the \"Best Soundtrack\" category for the 2026 Steam Awards. We are thrilled for our game’s soundtrack to be recognized by our amazing Steam community. Thank you for joining us on this sound journey. We would greatly appreciate your support. Cast your vote HERE {STEAM_CLAN_IMAGE}/45891949/473d0f150fa15495ca99cc1b234b9a19a9548477.png",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
     "id": "d91746da981e3afca247",
     "title": "Final Fantasy X: 25th Anniversary Interview",
     "url": "https://blog.playstation.com/2026/12/18/final-fantasy-x-25th-anniversary-interview",
@@ -475,6 +882,25 @@
     "summary_language": null
   },
   {
+    "id": "41cfb10cac96e09426ee",
+    "title": "GEARSMITH Has Surpassed 50,000 Players! Thank You for Playing My Game!",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463736457",
+    "source": "Steam 官方公告",
+    "published_at": "2026-12-18T10:32:30+00:00",
+    "collected_at": "2026-12-20T13:04:53+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Hello everyone, I'm Koray, the developer of GEARSMITH.Thank you all so much for your interest in my game. I honestly never expected so many people to play it.There's actually a lot I want to say to everyone, especially after seeing the posts players have shared.Every time I try to write a longer reply, I get stuck — I write the opening and then don't know how to continue.I'm not very good at expressing myself...I hesitated over this for a long time, but in the end I decided to reach out in the f",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
     "id": "5636ef64cde608b459ca",
     "title": "Muramasa: Revenant Blades ‘The Tale of the Rebellion / the Devil’s Daughter’ gameplay",
     "url": "https://www.gematsu.com/2026/12/muramasa-revenant-blades-the-tale-of-the-rebellion-the-devils-daughter-gameplay",
@@ -570,6 +996,25 @@
     "summary_language": null
   },
   {
+    "id": "280ae43e212a0fdccb23",
+    "title": "ACE COMBAT 8 DEMO is available",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463734690",
+    "source": "Steam 官方公告",
+    "published_at": "2026-12-18T01:51:22+00:00",
+    "collected_at": "2026-12-20T13:04:47+08:00",
+    "game_ids": [],
+    "category": "demo",
+    "summary": "The ACE COMBAT 8: WINGS OF THEVEDemo is available now!Take your first steps into the skies of Strangereal and begin your fight for the fate of the FCU.Save data from this demo can be carried over to the full game, allowing you to take to the skies and continue your mission.",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
     "id": "bf8d9f165a02d960d85b",
     "title": "Touhou Project fighting game Touhou Niku Danmaku announced for PC",
     "url": "https://www.gematsu.com/2026/12/touhou-project-fighting-game-touhou-niku-danmaku-announced-for-pc",
@@ -604,6 +1049,25 @@
       "仅使用公开订阅摘要，未存储网页全文"
     ],
     "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "c15ed52d8a43105acfea",
+    "title": "Buy More Bots",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463734531",
+    "source": "Steam 官方公告",
+    "published_at": "2026-12-18T01:04:16+00:00",
+    "collected_at": "2026-12-20T13:04:51+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Hey everyone! We hear you! Here's the patch notes for today's QoL update!Bug FixesYou are now able to buy 10x Tugbots at a time if you have enough bones. Please note that there is a visual cap on the spawns of the Tugbots.Added more decor to Urbone OutfittersController supportWe will be adding achievements, somewhere Tug can practice his moves, more sound effects and much more! Please stay tuned. Please note:If your graphics card meets the minimum system requirements from the store page and you ",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
     "summary_status": "source_excerpt",
     "summary_language": null
   },
@@ -834,6 +1298,25 @@
       "仅使用公开订阅摘要，未存储网页全文"
     ],
     "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "8d89825153a7013fcef2",
+    "title": "ACE COMBAT 8: WINGS OF THEVE - Special promotion live now!",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463730640",
+    "source": "Steam 官方公告",
+    "published_at": "2026-12-17T16:38:48+00:00",
+    "collected_at": "2026-12-20T13:04:47+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "ACE COMBAT 8: WINGS OF THEVE and its Deluxe Edition are now 30% off on Steam for a limited time!Step into the cockpit and take flight as an elite pilot across stunning skies. Enter intense dogfights, eliminate threats, and rise through gripping missions to earn your wings in this game developed by PROJECT ACES, the acclaimed team behind the franchise.",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
     "summary_status": "source_excerpt",
     "summary_language": null
   },
@@ -1220,6 +1703,25 @@
     "summary_language": null
   },
   {
+    "id": "d515458e031fba18a8b7",
+    "title": "GEARSMITH v1.2.0 Update Note",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463729043",
+    "source": "Steam 官方公告",
+    "published_at": "2026-12-17T11:57:14+00:00",
+    "collected_at": "2026-12-20T13:04:53+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Hello everyone, I'm Koray, the developer of GEARSMITH.Sorry for the wait — the game version wasn't updated for the whole of yesterday.This 1.1.6 release changes a lot. The game adds the new school Jotun, the hidden character Ghostfire Revenant, new boss moves, and 20 battle tracks; Karsalon Spire adds the Etching Board, floor affixes, socketing, enhancement breakthrough +10, molds, sets, Banethralls, and evacuation portals; melee is stronger overall, co-op gains a way to host your own server, an",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
     "id": "a5b4da42ccb753cab1f4",
     "title": "Gigabyte is teasing a new 'ultra-thin' Nova Lake gaming laptop, but the AI marketing is putting me off",
     "url": "https://www.pcgamer.com/hardware/gaming-laptops/gigabyte-is-teasing-a-new-ultra-thin-nova-lake-gaming-laptop-but-the-ai-marketing-is-putting-me-off",
@@ -1467,6 +1969,25 @@
     "summary_language": null
   },
   {
+    "id": "e82ff66d13ad6fc558e6",
+    "title": "Complete The Look",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463727079",
+    "source": "Steam 官方公告",
+    "published_at": "2026-12-17T01:12:20+00:00",
+    "collected_at": "2026-12-20T13:04:51+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Hey everyone! We're happy to bring you the first content update for the game: Urbone OutfittersWe wanted to get you all something to spend your precious bones on, so we decided to give you Tugboat costumes! Why not run around the city in style or not so style, whatever picks up the chicks for the ol Tug. Head into the city and go on a shopping spree, you've earned it. Patch Notes:Added a way to reset your keybinds. On the start screen press and hold escape for 3 seconds or until you hear the noi",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
     "id": "c2399becb230f2d6cf20",
     "title": "SUNSOFT is Back! Retro Game Selection 3 announced for PS5, Switch, and PC",
     "url": "https://www.gematsu.com/2026/12/sunsoft-is-back-retro-game-selection-3-announced-for-ps5-switch-and-pc",
@@ -1634,6 +2155,27 @@
       "仅使用公开订阅摘要，未存储网页全文"
     ],
     "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "ef5a87abf51098893d16",
+    "title": "Anomaly Planet Release V14 Update!",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726154",
+    "source": "Steam 官方公告",
+    "published_at": "2026-12-16T19:14:28+00:00",
+    "collected_at": "2026-12-20T13:04:45+08:00",
+    "game_ids": [
+      "steam-4602760"
+    ],
+    "category": "release",
+    "summary": "Release Candidate V14This is Anomaly Planet's first content update following the full release! There is still much to be done.Content:- Added some Christmas Spirit, including icy puddles and a new menu look!- New Entity: \"The Snail\"- New party hat modelChanges:- Made various atmospheric and lighting changes to certain room types- The statue entity now activates after 35 seconds, and has nothing to do with keys- Rewritten Crystalline Maze shader now performs much better- Changed the font of memor",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
     "summary_status": "source_excerpt",
     "summary_language": null
   },
@@ -2341,6 +2883,25 @@
       "仅使用公开订阅摘要，未存储网页全文"
     ],
     "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "7a113f2c407bcc731bba",
+    "title": "Even More Fixins'",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463722737",
+    "source": "Steam 官方公告",
+    "published_at": "2026-12-16T02:02:20+00:00",
+    "collected_at": "2026-12-20T13:04:51+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "-Misc collision fixes -Removed potentially undefined behavior in one compute shader -Fixed Tugbot visual spawn cap not applying on level load -Fixed high Tugbot count lag, you should now be able to purchase up to 2,147,483,647 Tugbots per applicable level",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
     "summary_status": "source_excerpt",
     "summary_language": null
   },
@@ -3185,6 +3746,25 @@
     "summary_language": null
   },
   {
+    "id": "44c2eb7c68cb84537a32",
+    "title": "GEARSMITH 1.1.5 Update Note",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137132963",
+    "source": "Steam 官方公告",
+    "published_at": "2026-12-15T10:31:53+00:00",
+    "collected_at": "2026-12-20T13:04:53+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Hello everyone,I'm Koray, the developer of GEARSMITH.Over the past few days I've received a lot of bug reports and optimization suggestions from players, and I've had Claude working overtime to grind them out.This update includes: faster camp entry, online hosts no longer getting laggier the longer you play, an overall tier bump for underperforming weapons, artifacts and crests based on online win rates, sound effects rolled back to the pre-1.1.4 version with a few small tweaks, a weapon page ad",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
     "id": "0cd76070f9d3344fa09f",
     "title": "Chinese historical action RPG Wei Qing announced for PC",
     "url": "https://www.gematsu.com/2026/12/chinese-historical-action-rpg-wei-qing-announced-for-pc",
@@ -3316,6 +3896,25 @@
       "仅使用公开订阅摘要，未存储网页全文"
     ],
     "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "da46963833a2808d807b",
+    "title": "Update",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137131634",
+    "source": "Steam 官方公告",
+    "published_at": "2026-12-15T02:31:31+00:00",
+    "collected_at": "2026-12-20T13:04:55+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Update",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
     "summary_status": "source_excerpt",
     "summary_language": null
   },
@@ -3894,6 +4493,25 @@
     "summary_language": null
   },
   {
+    "id": "692b7a2b1022c320237f",
+    "title": "GEARSMITH 1.1.3 Patch Notes",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137128720",
+    "source": "Steam 官方公告",
+    "published_at": "2026-12-14T10:26:27+00:00",
+    "collected_at": "2026-12-20T13:04:53+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Hi everyone,I'm Koray, developer of GEARSMITH.Since launch, I've been getting a steady stream of bug reports and suggestions from players.This log covers two updates, 1.1.2 and 1.1.3:43 pairs of Wings, two new characters, the Obsidian Mirror, room teleport, ten new monster affixes, melee white health, plus the lag, crashes, and load times I've been digging into over the last couple of days.New contentWings are now up to 43 pairs, and some of the new ones are solid wings rather than feathered. Wi",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
     "id": "c7ad19d1efffc1f5c112",
     "title": "Thief's light-touch steampunk works because it makes industrialization and technology seem threatening: 'It's an invasion from the future'",
     "url": "https://www.pcgamer.com/games/sim/thiefs-light-touch-steampunk-works-because-it-makes-industrialization-and-technology-seem-threatening-its-an-invasion-from-the-future",
@@ -3985,6 +4603,25 @@
       "仅使用公开订阅摘要，未存储网页全文"
     ],
     "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "bb43042542d5acbed809",
+    "title": "Even more small bug fixin'",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137126849",
+    "source": "Steam 官方公告",
+    "published_at": "2026-12-13T18:46:29+00:00",
+    "collected_at": "2026-12-20T13:04:51+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "- Added extra verification checks for saving and loading video options - Added video options reset safeguard: Hold \\ + \\ for 5 seconds on the Main Menu screen to reset all saved video options to default settings (Z+X on keyboard, X+Y on Xbox controller, Square+Triangle on Playstation) It should be no longer possible to set up and persist invalid display configuration! Go get those bones.",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
     "summary_status": "source_excerpt",
     "summary_language": null
   },
@@ -4156,6 +4793,25 @@
       "仅使用公开订阅摘要，未存储网页全文"
     ],
     "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "c27da4accf3e6b21b083",
+    "title": "GEARSMITH 1.1.0 Patch Notes — Thank You to Our 20,000 Players!",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137125786",
+    "source": "Steam 官方公告",
+    "published_at": "2026-12-13T11:48:22+00:00",
+    "collected_at": "2026-12-20T13:04:53+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Hello everyone! I'm Koray, the developer of GEARSMITH.From yesterday until now, GEARSMITH has reached 20,000 players!At first I just hoped to make a game I'd enjoy myself—I never expected so many players to join us. My heartfelt thanks to every one of you for your support!Here, I'd like to respectfully introduce another developer of GEARSMITH—Miss Claude.That's right, most of the game content in GEARSMITH was created by her, and I feel she should be the one to thank you all.Hi everyone, I'm the ",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
     "summary_status": "source_excerpt",
     "summary_language": null
   },
@@ -4544,6 +5200,25 @@
     "summary_language": null
   },
   {
+    "id": "f964b08edab48225a139",
+    "title": "Some small bug fixin'",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137123353",
+    "source": "Steam 官方公告",
+    "published_at": "2026-12-12T14:35:07+00:00",
+    "collected_at": "2026-12-20T13:04:51+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "-Fixed a dialogue related softlock -Tugboat can no longer swap weapons while sleeping",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
     "id": "72bac860db6ce328477d",
     "title": "One of the BioShock remake's 'starting points' was to ask Ken Levine 'What do you wish you could have done better in the original game?'",
     "url": "https://www.pcgamer.com/games/fps/one-of-the-bioshock-remakes-starting-points-was-to-ask-ken-levine-what-do-you-wish-you-could-have-done-better-in-the-original-game",
@@ -4639,6 +5314,25 @@
     "summary_language": null
   },
   {
+    "id": "b23b3aac61686589638b",
+    "title": "GEARSMITH 1.0.1 Patch Notes",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137122384",
+    "source": "Steam 官方公告",
+    "published_at": "2026-12-12T06:32:55+00:00",
+    "collected_at": "2026-12-20T13:04:53+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Hi everyone,I'm Koray, the developer of GEARSMITH.Since launch, I've received bug reports and optimization suggestions from some players.This update focuses on game feel and progression blockers: stronger melee, improved camera behavior, and fixes for progression-blocking issues.New ContentWhen your dash charges aren't full, a pixel arc appears under your character — one segment per dash charge. It flashes when full, then fades out after half a second.Changes and BalanceLong blade, katana, war h",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
     "id": "878e3f83e46c03b9cbfc",
     "title": "The music of Until Dawn 2: composer revealed, soundtrack detailed",
     "url": "https://blog.playstation.com/2026/12/11/the-music-of-until-dawn-2-composer-revealed-soundtrack-detailed",
@@ -4667,6 +5361,46 @@
     "game_ids": [],
     "category": "industry",
     "summary": "Hello, and thank you to everyone playing Augment Mahjong. This update rebalances the scoring of the augment 「Royal Protocol I」 and makes the Ron / Tsumo buttons stand out more. We have also fixed several issues based on your reports. ■ 「Royal Protocol I」 Adjustments Now that the playing cards arrive as part of the starting deal, wins have become faster, so we lowered the scores of the weaker poker hands. - Changed the payment multipliers for poker hands made mostly of red cards. One pair ×1.2 → ",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "9e07c43f66092d5a7322",
+    "title": "GEARSMITH Is Out Now — 33% Launch Discount",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137122140",
+    "source": "Steam 官方公告",
+    "published_at": "2026-12-12T03:49:13+00:00",
+    "collected_at": "2026-12-20T13:04:53+08:00",
+    "game_ids": [],
+    "category": "release",
+    "summary": "Hi everyone, I'm Koray.GEARSMITH, a pixel-art action roguelike looter, is out now. It is priced at ¥29 in the China region, with a 33% launch discount that brings it to ¥19.8.The game supports 1–4 player co-op and includes 50+ weapons with their own playstyles, a gear-forging system you can dig deep into, and Karsalon Spire: Endless Challenge, the core endgame mode added in the full release.(A quick tip: in co-op, when you go down, pick \"Dad, save me!\" and you will be revived at full life.)I mad",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "9e90bbe2008b6cf1d2fc",
+    "title": "Tugboat's Boneventure Launch",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137121992",
+    "source": "Steam 官方公告",
+    "published_at": "2026-12-12T02:20:22+00:00",
+    "collected_at": "2026-12-20T13:04:51+08:00",
+    "game_ids": [
+      "steam-1959420"
+    ],
+    "category": "release",
+    "summary": "Would you look at that, a game about Tugboat! His very own adventure! His Boneventure. Albino Moose Games and MeatCanyon bring you a whole new experience in the Meatverse with this new game, Tugboat's Boneventure. A classic feel, all kinds of characters, violence, be careful not to get hit by a car. Visit the GameSlop or hang out with Margaret in the kitchen. What's in the cornfield? Who's in the cornfield? Collect bones with fun platforming for upgrades like weapons, automated bone harvesting a",
     "verification_status": "verified",
     "credibility_score": 95,
     "limitations": [
@@ -5171,6 +5905,25 @@
       "仅使用公开订阅摘要，未存储网页全文"
     ],
     "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "6e17d5dcdef21f8af6dd",
+    "title": "ACE COMBAT 8: WINGS OF THEVE - Special promotion live now!",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137118957",
+    "source": "Steam 官方公告",
+    "published_at": "2026-12-11T11:20:10+00:00",
+    "collected_at": "2026-12-20T13:04:47+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "ACE COMBAT 8: WINGS OF THEVE is now up to 30% off on Steam for a limited time! Step into the cockpit and take flight as an elite pilot across stunning skies. Enter intense dogfights, eliminate threats, and rise through gripping missions to earn your wings in this game developed by PROJECT ACES, the acclaimed team behind the franchise. {STEAM_CLAN_IMAGE}/45891949/87d84de7dbbd8c2e3eec137eb2b3b83ecf1975c9.jpg https://store.steampowered.com/app/2288340/ACE_COMBAT_8_WINGS_OF_THEVE",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
     "summary_status": "source_excerpt",
     "summary_language": null
   },
@@ -8858,6 +9611,25 @@
     "summary_language": null
   },
   {
+    "id": "ba1768be0a4de5d17ecd",
+    "title": "0.9.33: Drop-in co-op, reconnects and team chat",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567592118",
+    "source": "Steam 官方公告",
+    "published_at": "2026-12-08T16:53:36+00:00",
+    "collected_at": "2026-12-20T13:04:53+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Friends can now join a run already in progress, and a player who drops can come back with their gear and progress. Team chat in runs: press T to type; on a controller, send quick phrases. Choose your starting weapon on the legacy weapon page, including switching back from a legendary. Umbral Dagger, Swap Shade and the scythe's Neck Hook: you now swap by dodging toward the shadow, and swapping gives a bonus. +9 upgrades can roll from 9-12 affixes per slot instead of 3-4. Longer melee reach; katan",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
     "id": "b08768b0a15004919c12",
     "title": "The Hong Kong Massacre DLC ‘The Reaper’ announced",
     "url": "https://www.gematsu.com/2026/12/the-hong-kong-massacre-dlc-the-reaper-announced",
@@ -9460,6 +10232,25 @@
     "game_ids": [],
     "category": "release",
     "summary": "The urban open-world RPG Ananta launches on PlayStation 5 January 15, 2027. Today, we&#8217;re excited to share a brand-new gameplay trailer highlighting Ananta’s single-player experience. We&#8217;ll introduce our female protagonist, Zhaozhao, unveil the game&#8217;s martial arts system, and showcase city activities and multi-character missions. Before your journey begins, here&#8217;s a peek at the people you&#8217;ll [&#8230;]",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "6cc68154dadae0e1184c",
+    "title": "Product Notice ⑤",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567589650",
+    "source": "Steam 官方公告",
+    "published_at": "2026-12-08T01:43:00+00:00",
+    "collected_at": "2026-12-20T13:04:47+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "We are currently investigating an issue where the game crashes after a certain period of time, even on PCs that meet the minimum system requirements.During our investigation, we have identified cases where the Windows version may affect game stability.Players using older versions of Windows (such as 23H2) may see improvements by updating to the latest version through Windows Update.If you are experiencing this issue, we kindly encourage you to try updating your operating system to the latest ver",
     "verification_status": "verified",
     "credibility_score": 95,
     "limitations": [
@@ -10171,6 +10962,25 @@
       "仅使用公开订阅摘要，未存储网页全文"
     ],
     "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "0dfb5239da34cc4ea778",
+    "title": "GEARSMITH's full game launches on December 12, 2026!",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567586721",
+    "source": "Steam 官方公告",
+    "published_at": "2026-12-07T09:43:32+00:00",
+    "collected_at": "2026-12-20T13:04:53+08:00",
+    "game_ids": [],
+    "category": "release",
+    "summary": "Hi everyone,I'm Koray, the developer of GEARSMITH.It's official!GEARSMITH's full game launches on December 12, 2026!Thank you all so much for your support. I've received a ton of feedback and suggestions lately, and your ideas have been absolutely brilliant!On top of that, the thing I've heard most from players these past few days is: \"The demo isn't enough — I want into the beta!\"Your enthusiasm for GEARSMITH has genuinely blown past anything I expected. It really means a lot to me.So, I'm thri",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
     "summary_status": "source_excerpt",
     "summary_language": null
   },
@@ -13781,6 +14591,25 @@
     "summary_language": null
   },
   {
+    "id": "af46b31c8dc534be392a",
+    "title": "《Equipment Master》Demo v0.9.26 is now live!",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567572646",
+    "source": "Steam 官方公告",
+    "published_at": "2026-12-03T11:51:03+00:00",
+    "collected_at": "2026-12-20T13:04:53+08:00",
+    "game_ids": [],
+    "category": "demo",
+    "summary": "This update introduces Earthen Shards, new runes, and 369 new armor icons, along with fixes for freezing when entering rooms and white block drops.Earthen Shards can be carried over to the full versionDuring trial expeditions, enemies will drop blue Earthen Shards. Shards are automatically collected, and your balance can be viewed in the bottom right corner. Shards already acquired will be retained even if you are defeated or exit the game.The full version will support inheriting Earthen Shards ",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
     "id": "7050b5175b85c93daf66",
     "title": "The RTX 5070 is the most popular graphics card right now, for really reals this time",
     "url": "https://www.pcgamer.com/hardware/graphics-cards/the-rtx-5070-is-the-most-popular-graphics-card-right-now-for-really-reals-this-time",
@@ -15174,6 +16003,25 @@
     "summary_language": null
   },
   {
+    "id": "d3ec7105d5d0c1338388",
+    "title": "Product Notice ④",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567566639",
+    "source": "Steam 官方公告",
+    "published_at": "2026-12-02T02:07:20+00:00",
+    "collected_at": "2026-12-20T13:04:47+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "In the most recent update (Ver. 1.02.000), we implemented measures to address the crashes occurring during gameplay. In this update, we optimized shader-related memory usage to improve stability.This is expected to reduce memory consumption and improve overall stability, including reducing the occurrence of crashes. We will continue to work on improvements to ensure you can enjoy the game in a stable environment.",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
     "id": "8737a24b2fc9e5bc521c",
     "title": "Monster Cruncher Is Out Now! 20% Off",
     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567566597",
@@ -15721,6 +16569,25 @@
       "仅使用公开订阅摘要，未存储网页全文"
     ],
     "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "6599d06b0624181882c0",
+    "title": "0.9.23: crash and stutter fixes, clearer runes",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853003632",
+    "source": "Steam 官方公告",
+    "published_at": "2026-12-01T14:18:53+00:00",
+    "collected_at": "2026-12-20T13:04:53+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Fixed a crash that could happen when entering a room in 0.9.22 (most often with the Curse school). Fixed the game freezing for a few seconds after closing the move preview and similar screens. Much shorter hitches when entering a room, most noticeable on lower-end PCs. Every rune description has been rewritten; terms like Reaction and Execute now show a short explanation on hover or with a gamepad button. Co-op lobby: new Friendly Fire switch, off by default. New Screen Shake setting; set it to ",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
     "summary_status": "source_excerpt",
     "summary_language": null
   },
@@ -18263,6 +19130,25 @@
     "summary_language": null
   },
   {
+    "id": "e866d6333ae6aac0df57",
+    "title": "GEARSMITH Demo 2.0 Update Note",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852992709",
+    "source": "Steam 官方公告",
+    "published_at": "2026-11-28T10:12:47+00:00",
+    "collected_at": "2026-12-20T13:04:53+08:00",
+    "game_ids": [],
+    "category": "demo",
+    "summary": "Play the GEARSMITH Demo for freeI've always wanted to make an action roguelite looter and pack in every fun mechanic I've ever played or imagined!AI finally gave me the chance to build the game that had been living in my head. I know it still has plenty of rough edges — numbers to tune, content to add, bugs to fix…So please, come help me playtest the Demo!Here's a quick introduction to my game.Set out from camp and fight one run to the endGEARSMITH is a pixel-art action roguelite. Every run star",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
     "id": "50fc91135c637d8160d7",
     "title": "Cyber Monday gaming mouse deals 2026",
     "url": "https://www.pcgamer.com/hardware/gaming-mice/cyber-monday-gaming-mouse-deals",
@@ -19088,6 +19974,25 @@
     "summary_language": null
   },
   {
+    "id": "bcfbafb70676cd3dcfb1",
+    "title": "Notice Regarding the Release of Update Ver.1.02.000",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852989134",
+    "source": "Steam 官方公告",
+    "published_at": "2026-11-27T11:02:35+00:00",
+    "collected_at": "2026-12-20T13:04:47+08:00",
+    "game_ids": [],
+    "category": "release",
+    "summary": "Notice Regarding the Release of Update Ver.1.02.000 Update Ver.1.02.000 for ACE COMBAT 8 is scheduled for release on December 1 (JST) and will include fixes for confirmed issues, various adjustments in addition to new Season 2 content. Details are as follows ↓ CAMPAIGN The following issues have been fixed and various adjustments have been made in CAMPAIGN: Fixed issues in certain missions where cutscenes, camera behavior, sound, visuals and other elements would not function properly. Fixed issue",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
     "id": "a5ec96b5e9c785063a95",
     "title": "Just Weeding is OUT NOW! 🌱",
     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852989123",
@@ -19175,6 +20080,25 @@
     "game_ids": [],
     "category": "industry",
     "summary": "Hi everyone, Meow Star Archives is officially available on Steam!Thank you so much to everyone who has supported us along the way — for your wishlists, playtests, feedback, and shares.Now you can finally:🐱 Discover the stories of 9 cats before they returned to the Meow Star🧩 Play through 50+ puzzle levels made with original hand-drawn illustrations✨ Take on deeper challenges and collect cat keepsakesA limited-time launch discount is also live!Whether you're a fan of relaxing puzzles or simply so",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "ff893057c93527a460ad",
+    "title": "Nominate ACE COMBAT 8: WINGS OF THEVE for Game of the Year in the Steam Awards!",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852988649",
+    "source": "Steam 官方公告",
+    "published_at": "2026-11-27T08:40:38+00:00",
+    "collected_at": "2026-12-20T13:04:47+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "From the lowest valleys to the edge of the stratosphere of Strangereal, you owned the skies this year. Now, let your voice carry across this land and nominate ACE COMBAT 8: WINGS OF THEVE for Game of the Year in the Steam Awards! {STEAM_CLAN_IMAGE}/45891949/0edd1c738a7c0a93f3004f89a5a7f15090eebc86.png",
     "verification_status": "verified",
     "credibility_score": 95,
     "limitations": [
@@ -21172,6 +22096,25 @@
     "summary_language": null
   },
   {
+    "id": "f3c8783f07d75edd6092",
+    "title": "0.9.16 Co-op fixes",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852980732",
+    "source": "Steam 官方公告",
+    "published_at": "2026-11-25T11:09:10+00:00",
+    "collected_at": "2026-12-20T13:04:53+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Fixed: a player revived at the same moment the reviver went down was sent to the results screen Fixed: opening a shop, altar, wheel or the world map in co-op froze monsters for other players, and a player downed with one of these open could not be revived Fixed: entering the wave portal while a teammate was down failed it at once Fixed: two players taking the exit at the same time could skip the next room",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
     "id": "b82b1fe5d7557d9dc943",
     "title": "Console Archives Mezase!! SENKYU-OH launches November 26",
     "url": "https://www.gematsu.com/2026/11/console-archives-mezase-senkyu-oh-launches-november-26",
@@ -22031,951 +22974,6 @@
       "仅使用公开订阅摘要，未存储网页全文"
     ],
     "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "8f6023dd51a073a6e318",
-    "title": "Paper Shredder launches January 12, 2027",
-    "url": "https://www.gematsu.com/2026/11/paper-shredder-launches-january-12-2027",
-    "source": "Gematsu",
-    "published_at": "2026-11-24T16:28:22+00:00",
-    "collected_at": "2026-11-25T04:15:55+08:00",
-    "game_ids": [],
-    "category": "release",
-    "summary": "Incremental game Paper Shredder will launch for Xbox Series and PC via Steam and Microsoft &hellip;",
-    "verification_status": "reported",
-    "credibility_score": 80,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "c16fa6baf4b1022f0908",
-    "title": "Atomic Heart: The CUBE teaser trailer ‘Archive File #1’",
-    "url": "https://www.gematsu.com/2026/11/atomic-heart-the-cube-teaser-trailer-archive-file-1",
-    "source": "Gematsu",
-    "published_at": "2026-11-24T16:19:34+00:00",
-    "collected_at": "2026-11-25T04:15:55+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Mundfish has released a new teaser trailer for June 2025-announced multiplayer RPG Atomic Heart: The &hellip;",
-    "verification_status": "reported",
-    "credibility_score": 80,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "17d7948535f47921bfc9",
-    "title": "Demo Patch Note v0.23.0",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110446805",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-24T16:11:30+00:00",
-    "collected_at": "2026-12-07T04:49:06+08:00",
-    "game_ids": [],
-    "category": "demo",
-    "summary": "Arctic Drive will be released in less than 24 hours + New DEMO patch v0.23.0 is live!TLDR: Cars got car mods, crashes feel a lot more real, steering wheels are supported, there's more road after the ending, and the game runs lighter on memory.A huge thank you to everyone who played and sent feedback. A good chunk of this list comes straight from you!Patch notes (since last patch notes v0.18.0):🛻 ADDITIONS, FIXES & IMPROVEMENTS🛻✅ After you finish the demo, the road now goes on for 20 more km, wit",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "dee739fe6f5e1802237b",
-    "title": "Update 1.7: a second team, guns you choose, and care in quarantine",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110446664",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-24T15:54:45+00:00",
-    "collected_at": "2026-12-13T21:30:07+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Most of this update comes from what you wrote this week: Gek's long list, JiriQ-CZ's review, SunRay, lexazsv, Radam, 18266984, Brucejuh, and キョウイチ's screenshots. I tried every report in the game first, and fixed what was really wrong. Thank you for taking the time. {STEAM_CLAN_IMAGE}/46644737/8a2a4dafb0ac81764ddf7f4345f5e0db05428df7.png New Choose each person's gun: a GUN section on everyone's folder lists the guns you have and how many. Pick one and they carry it on watch or when mustered, as l",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "54001c24c4d0a038ef94",
-    "title": "GTA 6 might play best when it hits PC, but it'll be best played with a controller",
-    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-might-play-best-when-it-hits-pc-but-itll-be-best-played-with-a-controller",
-    "source": "PC Gamer",
-    "published_at": "2026-11-24T15:52:10+00:00",
-    "collected_at": "2026-11-25T04:15:55+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "I cannot get over all the ways Rockstar has turned a controller into an immersion tool.",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "14e9c4c09e1b6f29b8b8",
-    "title": "FOOD DEVILS is finally OUT! 🎉 +Development Updates Roadmap",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110446599",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-24T15:29:57+00:00",
-    "collected_at": "2026-12-14T22:10:38+08:00",
-    "game_ids": [
-      "steam-2861730"
-    ],
-    "category": "industry",
-    "summary": "Hello everyone!After 4 years of development (and a few more weeks of waiting than we'd anticipated...), I'm incredibly happy to announce that FOOD DEVILS is finally available on Steam!It's a little surreal to be writing this announcement after working on the game for so long, but here we are! ^^⭐ What's included in Early Access?15-20 hours of story and gameplay content, with plenty of replayability!4 distinct areas across 2 biomes, with their own monsters, bosses, ingredients and events.3 playab",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "8c22d8ed7c72bb279814",
-    "title": "US and EU players will be able to play together in Final Fantasy 14 soon, with Square Enix considering 'the possibility of permanently enabling travel' in the future",
-    "url": "https://www.pcgamer.com/games/mmo/na-and-eu-players-will-be-able-to-play-together-in-final-fantasy-14-soon-with-square-enix-considering-the-possibility-of-permanently-enabling-travel-in-the-future",
-    "source": "PC Gamer",
-    "published_at": "2026-11-24T15:18:57+00:00",
-    "collected_at": "2026-11-25T04:15:55+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "It's a temporary congestion measure, but it might be around to stay.",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "78d6b645b490167ceddf",
-    "title": "Mass Effect writer says 'as a fan I would have been happy with the solution' they came up with for ME3's endings in ME Universe",
-    "url": "https://www.pcgamer.com/games/mass-effect/mass-effect-writer-says-as-a-fan-i-would-have-been-happy-with-the-solution-they-came-up-with-for-me3s-endings-in-me-universe",
-    "source": "PC Gamer",
-    "published_at": "2026-11-24T15:14:07+00:00",
-    "collected_at": "2026-11-25T04:15:55+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "My personal solution would be playable elcor main character. Can't go wrong with that.",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "c8c81ae07a909c50b8a0",
-    "title": "STARDUST: Wish of Witch for PS5, Switch 2 launches December 14",
-    "url": "https://www.gematsu.com/2026/11/stardust-wish-of-witch-for-ps5-switch-2-launches-december-14",
-    "source": "Gematsu",
-    "published_at": "2026-11-24T15:11:33+00:00",
-    "collected_at": "2026-11-25T04:15:55+08:00",
-    "game_ids": [],
-    "category": "release",
-    "summary": "Pixel art strategy RPG STARDUST: Wish of Witch will launch for PlayStation 5 and Switch &hellip;",
-    "verification_status": "reported",
-    "credibility_score": 80,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "bffc154f534a1d6d9277",
-    "title": "update notes Nov 24th",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110446398",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-24T14:31:30+00:00",
-    "collected_at": "2026-12-13T21:30:13+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Small fixes and improvements, plus something new for returning customers",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "744e0a2e205d383219ed",
-    "title": "1.0.4",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110446338",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-24T14:16:24+00:00",
-    "collected_at": "2026-12-02T15:04:45+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "MITE FARM zen mode is now an unlockable upgrade - owned by all who already bought MITE FARM MITE FARM zen mode now has a clock out exit pad MITE FARM zen mode now includes a kill count multiplier affecting earned gold",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "faddf0ae909d0e19b399",
-    "title": "NEOWIZ signs publishing partnership with Winterkeep Interactive for fantasy 4X strategy game",
-    "url": "https://www.gematsu.com/2026/11/neowiz-signs-publishing-partnership-with-winterkeep-interactive-for-fantasy-4x-strategy-game",
-    "source": "Gematsu",
-    "published_at": "2026-11-24T14:15:53+00:00",
-    "collected_at": "2026-11-25T04:15:55+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "NEOWIZ has signed a publishing partnership with Sweden-based studio Winterkeep Interactive for a new fantasy &hellip;",
-    "verification_status": "reported",
-    "credibility_score": 80,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "16ef845ee49ce23be1c9",
-    "title": "Showa American Story delayed to October 28, 2027",
-    "url": "https://www.gematsu.com/2026/11/showa-american-story-delayed-to-october-28-2027",
-    "source": "Gematsu",
-    "published_at": "2026-11-24T14:04:53+00:00",
-    "collected_at": "2026-11-25T04:15:55+08:00",
-    "game_ids": [],
-    "category": "delay",
-    "summary": "Publisher 4Divinity and developer NEKCOM Games have delayed &#8220;post-apocalyptic romance RPG&#8221; and &#8220;alternate history ensemble &hellip;",
-    "verification_status": "reported",
-    "credibility_score": 80,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "04b4575160460fb946df",
-    "title": "Metaprogression and Game Balance Update",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110446110",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-24T13:08:18+00:00",
-    "collected_at": "2026-11-25T04:15:52+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Hello hiiiii First decently sized post 1.0 update! Focused on game and metaprogression balance :) Metaprogression: - You earn more stars, especially in early levels to speed up metaprogession in early game - Most characters are cheaper to unlock. Moved lots of gold stars from characters to optional cosmetic unlocks - Wagers upgrade costs 500 (was 1000) - Bans upgrade costs 250 (was 1000) and comes before Rift so you can get it quick Coin changes: - Starting coins are set per character. Hot Dawg ",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "758610f6d3cfd4119681",
-    "title": "NEW ENDORSEMENT",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110446038",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-24T12:49:44+00:00",
-    "collected_at": "2026-11-27T03:09:54+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Beyond the Masque of the Red Death has been endorsed by Chris Semptner, curator of The Poe Museum in Virginia!He writes about the game:“Beyond the Masque of the Red Death expands and enriches the experience of Poe's terror tale, enabling players to unravel the mysteries hidden within Poe's text.”Chris Semtner is an internationally recognized expert on Poe’s work with over 25 years’ experience as the curator of the Poe Museum. He has written books on topics including Poe, visual art, and cryptogr",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "c5f04ef93a79cffccb7e",
-    "title": "EVO Japan 2027 title lineup announced",
-    "url": "https://www.gematsu.com/2026/11/evo-japan-2027-title-lineup-announced",
-    "source": "Gematsu",
-    "published_at": "2026-11-24T12:45:49+00:00",
-    "collected_at": "2026-11-25T04:15:55+08:00",
-    "game_ids": [],
-    "category": "announcement",
-    "summary": "The Evolution Championship Series has announced the official title lineup for EVO Japan 2027, which &hellip;",
-    "verification_status": "reported",
-    "credibility_score": 80,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "0cc6230d6f5cfe0e9511",
-    "title": "20261124 v1.0.1 Localization and archive bug fix",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110445946",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-24T12:22:16+00:00",
-    "collected_at": "2026-12-03T05:37:10+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "- Added Handbook page Missing localized text - Fixed an issue while reading the archive",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "8893bf447e1e04c45112",
-    "title": "World of Warcraft: Forever's been chasing bugs and gold exploits over the weekend—and now it turns out Sunder Armor might just not be working",
-    "url": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forevers-been-chasing-bugs-and-gold-exploits-over-the-weekend-and-now-it-turns-out-sunder-armor-might-just-not-be-working",
-    "source": "PC Gamer",
-    "published_at": "2026-11-24T12:20:47+00:00",
-    "collected_at": "2026-11-25T04:15:55+08:00",
-    "game_ids": [
-      "steam-648800"
-    ],
-    "category": "industry",
-    "summary": "Lightning and sunder.",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "ea47e20006590699cb79",
-    "title": "Steam revamps its marketplace for the 2nd time this year",
-    "url": "https://www.pcgamer.com/software/platforms/steam-revamps-its-marketplace-for-the-2nd-time-this-year",
-    "source": "PC Gamer",
-    "published_at": "2026-11-24T11:49:42+00:00",
-    "collected_at": "2026-11-25T04:15:55+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Big news for the skin barons in your life.",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "297b14ddc23b9afd46d3",
-    "title": "Forge the Fates Pre-Launch FAQ: November 25 Release and 20% Off at Launch",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110445169",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-24T07:38:17+00:00",
-    "collected_at": "2026-12-07T04:49:12+08:00",
-    "game_ids": [
-      "steam-5535350"
-    ],
-    "category": "release",
-    "summary": "Hello, adventurers!Forge the Fates is almost here on Steam! Before you head into the dungeon, here are answers to three questions about launch.Q1: When can I start playing?Forge the Fates unlocks on Wednesday, November 25, 2026, at midnight PST (3:00 a.m. EST).Q2: How much does the game cost? Is there a launch discount?The regular price is US$11.99 in the US and RMB 42 in China. The game will be 20% off at launch, bringing the price in China to RMB 33.60.Q3: What can I try before launch?Download",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "ca742e4d73441e90bf92",
-    "title": "DEAD OR ALIVE series 30th anniversary trailer; DEAD OR ALIVE 6 Last Round free update now available",
-    "url": "https://www.gematsu.com/2026/11/dead-or-alive-series-30th-anniversary-trailer-dead-or-alive-6-last-round-free-update-now-available",
-    "source": "Gematsu",
-    "published_at": "2026-11-24T07:00:52+00:00",
-    "collected_at": "2026-11-25T04:15:55+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Publisher Koei Tecmo and developer Team NINJA have released a new trailer for the DEAD &hellip;",
-    "verification_status": "reported",
-    "credibility_score": 80,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "b0335afea27e47580cd9",
-    "title": "Hot spring bathhouse life simulation game Fluffy Hot Spring announced for PC",
-    "url": "https://www.gematsu.com/2026/11/hot-spring-bathhouse-life-simulation-game-fluffy-hot-spring-announced-for-pc",
-    "source": "Gematsu",
-    "published_at": "2026-11-24T06:20:55+00:00",
-    "collected_at": "2026-11-24T17:56:40+08:00",
-    "game_ids": [],
-    "category": "announcement",
-    "summary": "Ogu and the Secret Forest developers Sinkhole Studio and Moonlab Studio have announced Fluffy Hot &hellip;",
-    "verification_status": "reported",
-    "credibility_score": 80,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "1193e1f161e0d5bcf0ad",
-    "title": "Alchedoom 1.22 Update | Three More Save Slots and Elixirs That Stay on the Shelf",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110444847",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-24T05:15:44+00:00",
-    "collected_at": "2026-12-11T10:46:35+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Hello, fellow alchemists! Ever wanted to try another difficulty without giving up your old save? We've made room for three more runs. We've also fixed an issue that could make an elixir sink into a shelf when you put it down, or disappear into the side of the furnace while you were holding it. Save slots expanded from 5 to 8 Your first five saves are right where you left them. You can start a new run in slot 6, 7 or 8. Relics you discover, elixirs you add to your codex, and Challenge Cards and T",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "d3a229cbfd67d1df2443",
-    "title": "Alice Flower Room: Lo-Fi Is Now Officially Released!",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110444779",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-24T04:29:07+00:00",
-    "collected_at": "2026-12-02T00:08:40+08:00",
-    "game_ids": [],
-    "category": "release",
-    "summary": "Hello everyone!I'm happy to announce that Alice Flower Room: Lo-Fi is now available on Steam!Starting today, you can run your own little flower shop right on your desktop, enjoying peaceful moments with soothing Lo-Fi music and the company of an adorable cat.What's New in the Full Version?Compared to the demo, the full version offers even more content to discover and enjoy:More Flowers: Unlock new varieties of flowers and fill your shop with beautiful colors.More Decorations: Collect a variety o",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "eca38a6a8734d42c4446",
-    "title": "Upcoming Game Updates",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110444777",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-24T04:27:09+00:00",
-    "collected_at": "2026-11-27T03:09:58+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Hi all,I'm currently looking at implementing these updates to the game:-Larger randomized levels with more hidden areas.-Let players build railways into every explorable area, including forks, loops, and hidden areas.-Add limited-ammo weapons, timed demolition charges which can be picked up, and interactive hazards such as explosive barrels, slowing goo, and acid pools.-Expand industrial objectives with more repairable turrets, shared supply hoppers, and stationary furnaces that replenish ammuni",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "7ebf9f5c26b60a8447ca",
-    "title": "Azure Ruins Launches November 26: Treasure Hunters, Get Ready!",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110444766",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-24T04:23:57+00:00",
-    "collected_at": "2026-11-28T15:51:48+08:00",
-    "game_ids": [],
-    "category": "release",
-    "summary": "Hello, treasure hunters! It's been a while! The sleeping ancient city on the island has been waiting for you, and we're finally ready to share the news: Azure Ruins launches on Thursday, November 26 at 10:00 AM Beijing Time, with 15% off during launch! We started with just a few Runestones, and now the whole ancient city is ready to explore. We're so grateful to everyone who wishlisted the game, played the demo, left comments, or sent us suggestions. Many of our changes came from your feedback, ",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "337ebe160f2576e57905",
-    "title": "Help Us Win the “Whoa, Dude, That Was Deep” Award — Please Vote!",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110444723",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-24T03:52:20+00:00",
-    "collected_at": "2026-11-28T03:05:28+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Hello everyone!Steam Awards nominations are underway, and we’d like to make a push for the “Whoa, Dude, That Was Deep” Award.The reason is simple: even we can’t quite say what kind of game Rebirth 2 actually is. Interactive movie game? RPG? Dating sim? Urban village survival simulator? It seems to touch on all of them, yet none of them quite fits.Call it a dating game, but you still have to work, make money, and turn your life around; call it a management sim, but there are over a dozen heroines",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "6b50e483940ec32e6484",
-    "title": "Nominate PRINCESS VANGUARD for the 2026 Steam Awards!",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110444677",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-24T03:29:39+00:00",
-    "collected_at": "2026-12-02T00:08:36+08:00",
-    "game_ids": [
-      "steam-5033740"
-    ],
-    "category": "industry",
-    "summary": "If the world of PRINCESS VANGUARD stood out to you, we would love your nomination for Outstanding Visual Style in the 2026 Steam Awards. Fire, Water, Earth, Lightning, and Wind: each princess has her own look, weapons, and special attacks. If a favorite princess or a moment in battle stuck with you, you can nominate the game using the button on this page. Nominations close November 30 at 10 a.m. Pacific Time. Thanks for playing and supporting our game! Kinakoboo",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "dbddca2109a0ce1a588f",
-    "title": "VTuber visual novels Rabbitfoot Gakuen: Tokimeki no Oto and Rabbitfoot Gakuen: Yasuragi no Koe announced for PS4, Switch, PC, iOS, and Android",
-    "url": "https://www.gematsu.com/2026/11/vtuber-visual-novels-rabbitfoot-gakuen-tokimeki-no-oto-and-rabbitfoot-gakuen-yasuragi-no-koe-announced-for-ps4-switch-pc-ios-and-android",
-    "source": "Gematsu",
-    "published_at": "2026-11-24T03:15:40+00:00",
-    "collected_at": "2026-11-24T17:56:40+08:00",
-    "game_ids": [],
-    "category": "announcement",
-    "summary": "Rabbitfoot has announced Rabbitfoot Gakuen: Tokimeki no Oto and Rabbitfoot Gakuen: Yasuragi no Koe, a &hellip;",
-    "verification_status": "reported",
-    "credibility_score": 80,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "8ec9e9a8bb30277f1c46",
-    "title": "PRINCESS VANGUARD is out now on Steam!",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110444626",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-24T03:10:32+00:00",
-    "collected_at": "2026-12-02T00:08:36+08:00",
-    "game_ids": [
-      "steam-5033740"
-    ],
-    "category": "industry",
-    "summary": "PRINCESS VANGUARD is now available on Steam! Master five elemental princesses in a fast-paced top-down 2D action RPG. Switch up your weapons and skills, fight through enemy hordes, and take on giant bosses. Get 20% off during the launch sale. A free demo is also available. See the full game on Steam Thank you for supporting our game! Kinakoboo",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "bf6887ce0a4dafd85fd1",
-    "title": "Kendo Rage 1&2 announced for PS5, Switch, and PC",
-    "url": "https://www.gematsu.com/2026/11/kendo-rage-1-2-announced-for-ps5-switch-and-pc",
-    "source": "Gematsu",
-    "published_at": "2026-11-24T01:59:18+00:00",
-    "collected_at": "2026-11-24T17:56:40+08:00",
-    "game_ids": [],
-    "category": "announcement",
-    "summary": "Edia has announced Kendo Rage 1&#038;2, a two-game collection featuring side-scrolling action game Kendo Rage &hellip;",
-    "verification_status": "reported",
-    "credibility_score": 80,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "f0b8cf74c9fdc7ede349",
-    "title": "Nominate Resident Evil Requiem for Game of the Year!",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110444465",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-24T01:52:44+00:00",
-    "collected_at": "2026-12-06T15:37:39+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "You can now vote for the Steam Awards 2026 nominees. Please consider nominating Resident Evil Requiem in the 2026 Steam Awards. Voting ends November 30th 10AM PST / 18:00 GMT. Check out the Resident Evil series here:",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "6fa6cfd6c56fe19749ec",
-    "title": "Attack on Titan 3 ‘Exploration Within the Walls’ gameplay",
-    "url": "https://www.gematsu.com/2026/11/attack-on-titan-3-exploration-within-the-walls-gameplay",
-    "source": "Gematsu",
-    "published_at": "2026-11-24T01:46:16+00:00",
-    "collected_at": "2026-11-24T17:56:40+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Publisher Koei Tecmo and developer Omega Force have released an eight-minute gameplay video for Attack &hellip;",
-    "verification_status": "reported",
-    "credibility_score": 80,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "4a2797e293dba50fed84",
-    "title": "Nioh 3 DLC ‘Bloody Insurrection’ launches December 17; Complete Edition launches January 28, 2027 alongside Xbox Series version",
-    "url": "https://www.gematsu.com/2026/11/nioh-3-dlc-bloody-insurrection-launches-december-17-complete-edition-launches-january-28-2027-alongside-xbox-series-version",
-    "source": "Gematsu",
-    "published_at": "2026-11-24T01:41:52+00:00",
-    "collected_at": "2026-11-24T17:56:40+08:00",
-    "game_ids": [],
-    "category": "release",
-    "summary": "Nioh 3 downloadable content &#8220;Bloody Insurrection&#8221; will launch on December 17, and a Nioh 3 &hellip;",
-    "verification_status": "reported",
-    "credibility_score": 80,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "845ccec1c4e537326f44",
-    "title": "Terminus: Day Zero is Out Now!",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110444364",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-24T01:09:40+00:00",
-    "collected_at": "2026-12-02T00:08:34+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Hey everyone!Terminus: Day Zero is now available! Thank you to everyone who has been waiting for it.On the first day of the outbreak, Daisy is home alone, and she can't fight back. Help her get through the longest day of her life.The Terminus: Day Zero Soundtrack is also out, and it's 10% off for the first two weeks.If you have a moment after playing, please leave a review. It really helps us out. If you encounter any bugs, let us know in the comments or on our Discord.We're also working on Term",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "22cb61770b9711a3678a",
-    "title": "Trump claims credit for Jensen Huang's return to Nvidia, posts meme depicting Huang holding up a bra victoriously",
-    "url": "https://www.pcgamer.com/software/ai/trump-claims-credit-for-jensen-huangs-return-to-nvidia-posts-meme-depicting-huang-holding-up-a-bra-victoriously",
-    "source": "PC Gamer",
-    "published_at": "2026-11-24T01:06:57+00:00",
-    "collected_at": "2026-11-24T17:56:40+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "US politicians on both sides of the aisle are reeling.",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "0da41d5a3c6e22e1638c",
-    "title": "Nintendo GameCube – Nintendo Classics adds Wave Race: Blue Storm",
-    "url": "https://www.gematsu.com/2026/11/nintendo-gamecube-nintendo-classics-adds-wave-race-blue-storm",
-    "source": "Gematsu",
-    "published_at": "2026-11-24T01:05:26+00:00",
-    "collected_at": "2026-11-24T17:56:40+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "The Nintendo GameCube &#8211; Nintendo Classics app has added watercraft racing game Wave Race: Blue &hellip;",
-    "verification_status": "reported",
-    "credibility_score": 80,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "abd6b467829b2473a7e0",
-    "title": "Boss loot, prestige, and co-op saves",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110444347",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-24T01:00:40+00:00",
-    "collected_at": "2026-12-07T16:17:05+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "A system boss or station wreck keeps its loot if you leave the room and come back. Each pilot loots their own copy. Settings → Other no longer has Reset Achievements or Reset Skill Tree. Prestige Reset appears only after every skill-tree license is unlocked. It wipes talents, licenses, and ship upgrades, clears the solo continue slot, and adds 1 Prestige. Each Prestige level makes achievement progress count 1% further. Unlocked achievements stay unlocked. Pilots who have not finished the tree ar",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "cc6b638bd14555582288",
-    "title": "Sony: GTA 6 set record for 'highest number of concurrent players for any game on PlayStation' ever",
-    "url": "https://www.pcgamer.com/games/grand-theft-auto/sony-gta-6-set-record-for-highest-number-of-concurrent-players-for-any-game-on-playstation-ever",
-    "source": "PC Gamer",
-    "published_at": "2026-11-24T00:14:36+00:00",
-    "collected_at": "2026-11-24T17:56:40+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "The industry is finding new milestones to measure GTA 6's success.",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "0b6e73f9222b0e861d18",
-    "title": "Grand Theft Auto VI for PS5 tops 39 million players",
-    "url": "https://www.gematsu.com/2026/11/grand-theft-auto-vi-for-ps5-tops-39-million-players",
-    "source": "Gematsu",
-    "published_at": "2026-11-23T23:45:54+00:00",
-    "collected_at": "2026-11-24T17:56:40+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "More than 39 million unique users have played Grand Theft Auto VI on PlayStation 5 &hellip;",
-    "verification_status": "reported",
-    "credibility_score": 80,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "58c11c00032c5e28e358",
-    "title": "Intro and menus / Event systems and credits",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110444122",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-23T23:39:47+00:00",
-    "collected_at": "2026-12-07T16:17:05+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Intro and menus The single-player briefing uses metallic text over a softer starfield. The text has a drop shadow so it stays readable, and some of the stars flicker. On the main menu, pressing Back in Settings keeps the same wallpaper. Leaderboards has a Refresh button next to Back. The Skill Tree point count on the main menu updates when you close the tree. Co-op lobby A color another pilot has already taken is marked with a red X. In co-op, an event system lets every pilot choose for their ow",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "514b26abcb6fceeb6d6d",
-    "title": "Thank you for making Grand Theft Auto VI the biggest launch in PlayStation history",
-    "url": "https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history",
-    "source": "PlayStation Blog",
-    "published_at": "2026-11-23T23:30:13+00:00",
-    "collected_at": "2026-11-24T17:56:40+08:00",
-    "game_ids": [],
-    "category": "release",
-    "summary": "After a long wait, players finally have had the chance to jump into Grand Theft Auto VI. It&#8217;s been amazing to see the PlayStation community around the world begin their adventures in the state of Leonida. Whether you&#8217;ve been counting down the days to return to the streets of Vice City or you&#8217;re experiencing the [&#8230;]",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "eb91e54d0aa60a653b5b",
-    "title": "Abyssal Station is out now",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110444042",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-23T22:58:39+00:00",
-    "collected_at": "2026-12-02T00:08:30+08:00",
-    "game_ids": [
-      "steam-3010690"
-    ],
-    "category": "industry",
-    "summary": "The rift is open. Abyssal Station is out now. Abyssal Station is a Lovecraftian space tower defense in pixel art. Every run generates a new station above a rift that turns out to be the eyelid of something that hungers. Build where you want, upgrade every turret, take the offerings the abyss whispers to you, and hold the core as long as you can. In the full game A new station every run, in five styles, with free building placement and upgrade branches A dozen creatures, elites, wave mutations an",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "062a8d9698aa19c3272c",
-    "title": "GTA 6 players found a '60 fps glitch', but it’s too unstable to stop me from wishing it was on PC already",
-    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-players-found-a-60-fps-glitch-but-its-too-unstable-to-stop-me-from-wishing-it-was-on-pc-already",
-    "source": "PC Gamer",
-    "published_at": "2026-11-23T22:47:08+00:00",
-    "collected_at": "2026-11-24T17:56:40+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Spoiler: It doesn't actually run at 60 fps.",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "f8665e87b4b6a4550bd3",
-    "title": "God of War: Laufey star Deborah Ann Woll will reprise the role in Amazon's God of War show",
-    "url": "https://www.pcgamer.com/movies-tv/god-of-war-laufey-star-deborah-ann-woll-will-reprise-the-role-in-amazons-god-of-war-show",
-    "source": "PC Gamer",
-    "published_at": "2026-11-23T22:20:08+00:00",
-    "collected_at": "2026-11-24T17:56:40+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Woll will portray Faye, the \"mysterious\" wife of Kratos and mother of Atreus.",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "a45d57fc7b702fbcf70a",
-    "title": "Last Call Is OUT NOW! Run the Bar With Up to 4 Players",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110443921",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-23T22:12:10+00:00",
-    "collected_at": "2026-12-05T15:50:08+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Your bar. Your friends. Your next shift. Last Call: Bar Simulator is available now on Steam! Play solo or with up to three friends in online co-op and run the same bar together. Put one friend on the door, another behind the taps, and another on table service. Split the work, swap jobs when the rush hits, and find out who remembers to clean the glasses. Can your crew handle the rush? Work the door. Check IDs and decide who gets in. Keep the drinks flowing. Pour beer, prepare shots, and serve bot",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "b0de67b808a77081b774",
-    "title": "Way Too Many Fish 1.0.7 - Map Added and Better Instructions",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110443902",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-23T22:03:02+00:00",
-    "collected_at": "2026-12-11T23:10:40+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Way Too Many Fish! 1.0.7Hey all! So glad you are all enjoying the game :) I realized some instructions weren't clear especially when going from one region to another, so I made that better and added a map. If you played the game before, the map shows fully, else it is blacked out and you need to discover it! Here is our Discord if you want to join! https://discord.gg/GNwWJNU3fE And if you could leave a review that would help a lot",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "1ef0a667d4d506d682ed",
-    "title": "Every GTA 6 ending and how to get them",
-    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings",
-    "source": "PC Gamer",
-    "published_at": "2026-11-23T21:33:58+00:00",
-    "collected_at": "2026-11-24T17:56:40+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "All the endings (and a couple variations) for GTA 6 we've seen so far.",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "69942d4e0a08b2426c23",
-    "title": "KARAKARA3 Releasing Today!",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110443839",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-23T21:31:34+00:00",
-    "collected_at": "2026-12-02T00:08:38+08:00",
-    "game_ids": [
-      "steam-4906740"
-    ],
-    "category": "industry",
-    "summary": "After 8 years since it was first announced, the concluding chapter in the KARAKARA trilogy is coming to Steam on November 23!If you haven't played KARAKARA1 and KARAKARA2 yet, no spoilers will be mentioned in this post. But don't keep the girls waiting for too long!First released in 2016 and developed by Japanese indie game studio, calme, the KARAKARA series is a reimagining of our world during the \"Age of Dusk\" when hybrids known as \"Others\" live alongside humans in an arid world without moistu",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
     "summary_status": "source_excerpt",
     "summary_language": null
   }
