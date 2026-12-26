@@ -16,11 +16,11 @@
     "heat_score": null,
     "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
     "investment_relation": "行业情绪；未核实 A 股成分股直接收入权益",
-    "release_date_raw": "2024 年 8 月 19 日",
-    "steam_display_release_date": "2024-08-19",
+    "release_date_raw": "2024 年 8 月 20 日",
+    "steam_display_release_date": "2024-08-20",
     "release_date_precision": "day",
     "release_source": "https://store.steampowered.com/app/2358720/",
-    "release_checked_at": "2026-12-26T00:42:16+08:00",
+    "release_checked_at": "2026-12-26T13:56:14+08:00",
     "release_coming_soon": false,
     "heat_evidence": {
       "review_count": null,
@@ -592,7 +592,7 @@
     "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
     "investment_relation": "无明确关联",
     "discovery_source": "https://store.steampowered.com/api/featuredcategories",
-    "discovered_at": "2026-12-26T00:42:17+08:00",
+    "discovered_at": "2026-12-26T13:56:14+08:00",
     "release_date_raw": "2025 年 3 月 4 日",
     "steam_display_release_date": "2025-03-04",
     "release_date_precision": "day",
@@ -21807,7 +21807,7 @@
     "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
     "investment_relation": "无明确关联",
     "discovery_source": "https://store.steampowered.com/api/featuredcategories",
-    "discovered_at": "2026-12-26T00:42:17+08:00",
+    "discovered_at": "2026-12-26T13:56:14+08:00",
     "heat_evidence": {
       "review_count": null,
       "positive_ratio": null,
@@ -25956,7 +25956,7 @@
     "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
     "investment_relation": "无明确关联",
     "discovery_source": "https://store.steampowered.com/api/featuredcategories",
-    "discovered_at": "2026-12-26T00:42:17+08:00",
+    "discovered_at": "2026-12-26T13:56:14+08:00",
     "heat_evidence": {
       "review_count": null,
       "positive_ratio": null,
@@ -25992,7 +25992,7 @@
     "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
     "investment_relation": "无明确关联",
     "discovery_source": "https://store.steampowered.com/api/featuredcategories",
-    "discovered_at": "2026-12-26T00:42:17+08:00",
+    "discovered_at": "2026-12-26T13:56:14+08:00",
     "heat_evidence": {
       "review_count": null,
       "positive_ratio": null,
@@ -47448,7 +47448,7 @@
     "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
     "investment_relation": "无明确关联",
     "discovery_source": "https://store.steampowered.com/api/featuredcategories",
-    "discovered_at": "2026-12-16T03:34:02+08:00",
+    "discovered_at": "2026-12-26T13:56:14+08:00",
     "heat_evidence": {
       "review_count": null,
       "positive_ratio": null,
@@ -51090,7 +51090,7 @@
     "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
     "investment_relation": "无明确关联",
     "discovery_source": "https://store.steampowered.com/api/featuredcategories",
-    "discovered_at": "2026-12-26T00:42:17+08:00",
+    "discovered_at": "2026-12-26T13:56:14+08:00",
     "heat_evidence": {
       "review_count": null,
       "positive_ratio": null,
@@ -51126,7 +51126,7 @@
     "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
     "investment_relation": "无明确关联",
     "discovery_source": "https://store.steampowered.com/api/featuredcategories",
-    "discovered_at": "2026-12-25T14:03:21+08:00",
+    "discovered_at": "2026-12-26T13:56:14+08:00",
     "heat_evidence": {
       "review_count": null,
       "positive_ratio": null,
@@ -55803,8 +55803,8 @@
     "aliases": [
       "Hit Snooze"
     ],
-    "developer": null,
-    "publisher": null,
+    "developer": "Hidden Tower Studios",
+    "publisher": "GrabTheGames",
     "official_url": "https://store.steampowered.com/app/5405870/",
     "steam_app_id": 5405870,
     "heat_grade": "B",
@@ -55831,7 +55831,13 @@
         "review_count",
         "media_coverage"
       ]
-    }
+    },
+    "release_date_raw": "即将推出",
+    "steam_display_release_date": null,
+    "release_date_precision": "unknown",
+    "release_source": "https://store.steampowered.com/app/5405870/",
+    "release_checked_at": "2026-12-26T13:56:14+08:00",
+    "release_coming_soon": true
   },
   {
     "id": "steam-5172310",
@@ -55839,8 +55845,8 @@
     "aliases": [
       "Skyfleet War"
     ],
-    "developer": null,
-    "publisher": null,
+    "developer": "Honeyjam inc",
+    "publisher": "Honeyjam inc",
     "official_url": "https://store.steampowered.com/app/5172310/",
     "steam_app_id": 5172310,
     "heat_grade": "B",
@@ -55867,7 +55873,13 @@
         "review_count",
         "media_coverage"
       ]
-    }
+    },
+    "release_date_raw": "2026 年 12 月 23 日",
+    "steam_display_release_date": "2026-12-23",
+    "release_date_precision": "day",
+    "release_source": "https://store.steampowered.com/app/5172310/",
+    "release_checked_at": "2026-12-26T13:56:14+08:00",
+    "release_coming_soon": false
   },
   {
     "id": "steam-5679510",
@@ -55875,8 +55887,8 @@
     "aliases": [
       "PURE GRIND"
     ],
-    "developer": null,
-    "publisher": null,
+    "developer": "Gottpot",
+    "publisher": "Gottpot",
     "official_url": "https://store.steampowered.com/app/5679510/",
     "steam_app_id": 5679510,
     "heat_grade": "B",
@@ -55903,7 +55915,13 @@
         "review_count",
         "media_coverage"
       ]
-    }
+    },
+    "release_date_raw": "2026 年 12 月 23 日",
+    "steam_display_release_date": "2026-12-23",
+    "release_date_precision": "day",
+    "release_source": "https://store.steampowered.com/app/5679510/",
+    "release_checked_at": "2026-12-26T13:56:14+08:00",
+    "release_coming_soon": false
   },
   {
     "id": "steam-2520980",
@@ -55911,8 +55929,8 @@
     "aliases": [
       "VEGAS Pro Edit 21 Steam Edition"
     ],
-    "developer": null,
-    "publisher": null,
+    "developer": "MAGIX Software GmbH",
+    "publisher": "MAGIX Software GmbH",
     "official_url": "https://store.steampowered.com/app/2520980/",
     "steam_app_id": 2520980,
     "heat_grade": "B",
@@ -55939,7 +55957,13 @@
         "review_count",
         "media_coverage"
       ]
-    }
+    },
+    "release_date_raw": "2023 年 9 月 13 日",
+    "steam_display_release_date": "2023-09-13",
+    "release_date_precision": "day",
+    "release_source": "https://store.steampowered.com/app/2520980/",
+    "release_checked_at": "2026-12-26T13:56:14+08:00",
+    "release_coming_soon": false
   },
   {
     "id": "steam-1144800",
@@ -55947,8 +55971,8 @@
     "aliases": [
       "Drop In - VR F2P"
     ],
-    "developer": null,
-    "publisher": null,
+    "developer": "Wild Ox Studios, Tim van Kan",
+    "publisher": "Wild Ox Studios",
     "official_url": "https://store.steampowered.com/app/1144800/",
     "steam_app_id": 1144800,
     "heat_grade": "B",
@@ -55975,7 +55999,13 @@
         "review_count",
         "media_coverage"
       ]
-    }
+    },
+    "release_date_raw": "2026 年 12 月 22 日",
+    "steam_display_release_date": "2026-12-22",
+    "release_date_precision": "day",
+    "release_source": "https://store.steampowered.com/app/1144800/",
+    "release_checked_at": "2026-12-26T13:56:14+08:00",
+    "release_coming_soon": false
   },
   {
     "id": "steam-5633260",
@@ -55983,8 +56013,8 @@
     "aliases": [
       "Solitaire After Dark"
     ],
-    "developer": null,
-    "publisher": null,
+    "developer": "Motivation Stack LLC",
+    "publisher": "Motivation Stack LLC",
     "official_url": "https://store.steampowered.com/app/5633260/",
     "steam_app_id": 5633260,
     "heat_grade": "B",
@@ -56011,7 +56041,13 @@
         "review_count",
         "media_coverage"
       ]
-    }
+    },
+    "release_date_raw": "2026 年 12 月 22 日",
+    "steam_display_release_date": "2026-12-22",
+    "release_date_precision": "day",
+    "release_source": "https://store.steampowered.com/app/5633260/",
+    "release_checked_at": "2026-12-26T13:56:14+08:00",
+    "release_coming_soon": false
   },
   {
     "id": "steam-4239590",
@@ -56019,8 +56055,8 @@
     "aliases": [
       "剑客物语"
     ],
-    "developer": null,
-    "publisher": null,
+    "developer": "SuperPlanet corp.",
+    "publisher": "SuperPlanet corp.",
     "official_url": "https://store.steampowered.com/app/4239590/",
     "steam_app_id": 4239590,
     "heat_grade": "B",
@@ -56047,7 +56083,13 @@
         "review_count",
         "media_coverage"
       ]
-    }
+    },
+    "release_date_raw": "2026 年 12 月 22 日",
+    "steam_display_release_date": "2026-12-22",
+    "release_date_precision": "day",
+    "release_source": "https://store.steampowered.com/app/4239590/",
+    "release_checked_at": "2026-12-26T13:56:14+08:00",
+    "release_coming_soon": false
   },
   {
     "id": "steam-5212790",
@@ -59053,6 +59095,546 @@
     "investment_relation": "无明确关联",
     "discovery_source": "https://store.steampowered.com/api/featuredcategories",
     "discovered_at": "2026-12-26T00:42:17+08:00",
+    "heat_evidence": {
+      "review_count": null,
+      "positive_ratio": null,
+      "media_publishers": [],
+      "verified_sales": null,
+      "review_source": null,
+      "review_as_of": null,
+      "sales_source": null,
+      "components": {
+        "review_scale": 0,
+        "media_breadth": 0,
+        "verified_sales": 0
+      },
+      "missing": [
+        "verified_sales",
+        "review_count",
+        "media_coverage"
+      ]
+    }
+  },
+  {
+    "id": "steam-5789790",
+    "name": "The Rite of Quellath",
+    "aliases": [
+      "The Rite of Quellath"
+    ],
+    "developer": null,
+    "publisher": null,
+    "official_url": "https://store.steampowered.com/app/5789790/",
+    "steam_app_id": 5789790,
+    "heat_grade": "B",
+    "heat_score": null,
+    "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+    "investment_relation": "无明确关联",
+    "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+    "discovered_at": "2026-12-26T13:56:14+08:00",
+    "heat_evidence": {
+      "review_count": null,
+      "positive_ratio": null,
+      "media_publishers": [],
+      "verified_sales": null,
+      "review_source": null,
+      "review_as_of": null,
+      "sales_source": null,
+      "components": {
+        "review_scale": 0,
+        "media_breadth": 0,
+        "verified_sales": 0
+      },
+      "missing": [
+        "verified_sales",
+        "review_count",
+        "media_coverage"
+      ]
+    }
+  },
+  {
+    "id": "steam-5066730",
+    "name": "Look Again",
+    "aliases": [
+      "Look Again"
+    ],
+    "developer": null,
+    "publisher": null,
+    "official_url": "https://store.steampowered.com/app/5066730/",
+    "steam_app_id": 5066730,
+    "heat_grade": "B",
+    "heat_score": null,
+    "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+    "investment_relation": "无明确关联",
+    "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+    "discovered_at": "2026-12-26T13:56:14+08:00",
+    "heat_evidence": {
+      "review_count": null,
+      "positive_ratio": null,
+      "media_publishers": [],
+      "verified_sales": null,
+      "review_source": null,
+      "review_as_of": null,
+      "sales_source": null,
+      "components": {
+        "review_scale": 0,
+        "media_breadth": 0,
+        "verified_sales": 0
+      },
+      "missing": [
+        "verified_sales",
+        "review_count",
+        "media_coverage"
+      ]
+    }
+  },
+  {
+    "id": "steam-5899660",
+    "name": "小夜怪奇物语追加肉鸽模式：百夜异闻",
+    "aliases": [
+      "小夜怪奇物语追加肉鸽模式：百夜异闻"
+    ],
+    "developer": null,
+    "publisher": null,
+    "official_url": "https://store.steampowered.com/app/5899660/",
+    "steam_app_id": 5899660,
+    "heat_grade": "B",
+    "heat_score": null,
+    "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+    "investment_relation": "无明确关联",
+    "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+    "discovered_at": "2026-12-26T13:56:14+08:00",
+    "heat_evidence": {
+      "review_count": null,
+      "positive_ratio": null,
+      "media_publishers": [],
+      "verified_sales": null,
+      "review_source": null,
+      "review_as_of": null,
+      "sales_source": null,
+      "components": {
+        "review_scale": 0,
+        "media_breadth": 0,
+        "verified_sales": 0
+      },
+      "missing": [
+        "verified_sales",
+        "review_count",
+        "media_coverage"
+      ]
+    }
+  },
+  {
+    "id": "steam-5867140",
+    "name": "NoBody Found Demo",
+    "aliases": [
+      "NoBody Found Demo"
+    ],
+    "developer": null,
+    "publisher": null,
+    "official_url": "https://store.steampowered.com/app/5867140/",
+    "steam_app_id": 5867140,
+    "heat_grade": "B",
+    "heat_score": null,
+    "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+    "investment_relation": "无明确关联",
+    "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+    "discovered_at": "2026-12-26T13:56:14+08:00",
+    "heat_evidence": {
+      "review_count": null,
+      "positive_ratio": null,
+      "media_publishers": [],
+      "verified_sales": null,
+      "review_source": null,
+      "review_as_of": null,
+      "sales_source": null,
+      "components": {
+        "review_scale": 0,
+        "media_breadth": 0,
+        "verified_sales": 0
+      },
+      "missing": [
+        "verified_sales",
+        "review_count",
+        "media_coverage"
+      ]
+    }
+  },
+  {
+    "id": "steam-5707380",
+    "name": "Australian Rules Football Manager 2027",
+    "aliases": [
+      "Australian Rules Football Manager 2027"
+    ],
+    "developer": null,
+    "publisher": null,
+    "official_url": "https://store.steampowered.com/app/5707380/",
+    "steam_app_id": 5707380,
+    "heat_grade": "B",
+    "heat_score": null,
+    "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+    "investment_relation": "无明确关联",
+    "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+    "discovered_at": "2026-12-26T13:56:14+08:00",
+    "heat_evidence": {
+      "review_count": null,
+      "positive_ratio": null,
+      "media_publishers": [],
+      "verified_sales": null,
+      "review_source": null,
+      "review_as_of": null,
+      "sales_source": null,
+      "components": {
+        "review_scale": 0,
+        "media_breadth": 0,
+        "verified_sales": 0
+      },
+      "missing": [
+        "verified_sales",
+        "review_count",
+        "media_coverage"
+      ]
+    }
+  },
+  {
+    "id": "steam-5781860",
+    "name": "Shhh! Babanne's Junkyard",
+    "aliases": [
+      "Shhh! Babanne's Junkyard"
+    ],
+    "developer": null,
+    "publisher": null,
+    "official_url": "https://store.steampowered.com/app/5781860/",
+    "steam_app_id": 5781860,
+    "heat_grade": "B",
+    "heat_score": null,
+    "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+    "investment_relation": "无明确关联",
+    "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+    "discovered_at": "2026-12-26T13:56:14+08:00",
+    "heat_evidence": {
+      "review_count": null,
+      "positive_ratio": null,
+      "media_publishers": [],
+      "verified_sales": null,
+      "review_source": null,
+      "review_as_of": null,
+      "sales_source": null,
+      "components": {
+        "review_scale": 0,
+        "media_breadth": 0,
+        "verified_sales": 0
+      },
+      "missing": [
+        "verified_sales",
+        "review_count",
+        "media_coverage"
+      ]
+    }
+  },
+  {
+    "id": "steam-5335700",
+    "name": "深緑の雫の中で",
+    "aliases": [
+      "深緑の雫の中で"
+    ],
+    "developer": null,
+    "publisher": null,
+    "official_url": "https://store.steampowered.com/app/5335700/",
+    "steam_app_id": 5335700,
+    "heat_grade": "B",
+    "heat_score": null,
+    "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+    "investment_relation": "无明确关联",
+    "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+    "discovered_at": "2026-12-26T13:56:14+08:00",
+    "heat_evidence": {
+      "review_count": null,
+      "positive_ratio": null,
+      "media_publishers": [],
+      "verified_sales": null,
+      "review_source": null,
+      "review_as_of": null,
+      "sales_source": null,
+      "components": {
+        "review_scale": 0,
+        "media_breadth": 0,
+        "verified_sales": 0
+      },
+      "missing": [
+        "verified_sales",
+        "review_count",
+        "media_coverage"
+      ]
+    }
+  },
+  {
+    "id": "steam-5428300",
+    "name": "MOI",
+    "aliases": [
+      "MOI"
+    ],
+    "developer": null,
+    "publisher": null,
+    "official_url": "https://store.steampowered.com/app/5428300/",
+    "steam_app_id": 5428300,
+    "heat_grade": "B",
+    "heat_score": null,
+    "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+    "investment_relation": "无明确关联",
+    "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+    "discovered_at": "2026-12-26T13:56:14+08:00",
+    "heat_evidence": {
+      "review_count": null,
+      "positive_ratio": null,
+      "media_publishers": [],
+      "verified_sales": null,
+      "review_source": null,
+      "review_as_of": null,
+      "sales_source": null,
+      "components": {
+        "review_scale": 0,
+        "media_breadth": 0,
+        "verified_sales": 0
+      },
+      "missing": [
+        "verified_sales",
+        "review_count",
+        "media_coverage"
+      ]
+    }
+  },
+  {
+    "id": "steam-5043970",
+    "name": "Splitbeat",
+    "aliases": [
+      "Splitbeat"
+    ],
+    "developer": null,
+    "publisher": null,
+    "official_url": "https://store.steampowered.com/app/5043970/",
+    "steam_app_id": 5043970,
+    "heat_grade": "B",
+    "heat_score": null,
+    "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+    "investment_relation": "无明确关联",
+    "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+    "discovered_at": "2026-12-26T13:56:14+08:00",
+    "heat_evidence": {
+      "review_count": null,
+      "positive_ratio": null,
+      "media_publishers": [],
+      "verified_sales": null,
+      "review_source": null,
+      "review_as_of": null,
+      "sales_source": null,
+      "components": {
+        "review_scale": 0,
+        "media_breadth": 0,
+        "verified_sales": 0
+      },
+      "missing": [
+        "verified_sales",
+        "review_count",
+        "media_coverage"
+      ]
+    }
+  },
+  {
+    "id": "steam-5786040",
+    "name": "Pencilman Legend",
+    "aliases": [
+      "Pencilman Legend"
+    ],
+    "developer": null,
+    "publisher": null,
+    "official_url": "https://store.steampowered.com/app/5786040/",
+    "steam_app_id": 5786040,
+    "heat_grade": "B",
+    "heat_score": null,
+    "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+    "investment_relation": "无明确关联",
+    "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+    "discovered_at": "2026-12-26T13:56:14+08:00",
+    "heat_evidence": {
+      "review_count": null,
+      "positive_ratio": null,
+      "media_publishers": [],
+      "verified_sales": null,
+      "review_source": null,
+      "review_as_of": null,
+      "sales_source": null,
+      "components": {
+        "review_scale": 0,
+        "media_breadth": 0,
+        "verified_sales": 0
+      },
+      "missing": [
+        "verified_sales",
+        "review_count",
+        "media_coverage"
+      ]
+    }
+  },
+  {
+    "id": "steam-5519820",
+    "name": "BUBBA PEG SURVIVORS",
+    "aliases": [
+      "BUBBA PEG SURVIVORS"
+    ],
+    "developer": null,
+    "publisher": null,
+    "official_url": "https://store.steampowered.com/app/5519820/",
+    "steam_app_id": 5519820,
+    "heat_grade": "B",
+    "heat_score": null,
+    "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+    "investment_relation": "无明确关联",
+    "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+    "discovered_at": "2026-12-26T13:56:14+08:00",
+    "heat_evidence": {
+      "review_count": null,
+      "positive_ratio": null,
+      "media_publishers": [],
+      "verified_sales": null,
+      "review_source": null,
+      "review_as_of": null,
+      "sales_source": null,
+      "components": {
+        "review_scale": 0,
+        "media_breadth": 0,
+        "verified_sales": 0
+      },
+      "missing": [
+        "verified_sales",
+        "review_count",
+        "media_coverage"
+      ]
+    }
+  },
+  {
+    "id": "steam-4908860",
+    "name": "奏的逃脱之路",
+    "aliases": [
+      "奏的逃脱之路"
+    ],
+    "developer": null,
+    "publisher": null,
+    "official_url": "https://store.steampowered.com/app/4908860/",
+    "steam_app_id": 4908860,
+    "heat_grade": "B",
+    "heat_score": null,
+    "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+    "investment_relation": "无明确关联",
+    "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+    "discovered_at": "2026-12-26T13:56:14+08:00",
+    "heat_evidence": {
+      "review_count": null,
+      "positive_ratio": null,
+      "media_publishers": [],
+      "verified_sales": null,
+      "review_source": null,
+      "review_as_of": null,
+      "sales_source": null,
+      "components": {
+        "review_scale": 0,
+        "media_breadth": 0,
+        "verified_sales": 0
+      },
+      "missing": [
+        "verified_sales",
+        "review_count",
+        "media_coverage"
+      ]
+    }
+  },
+  {
+    "id": "steam-5443930",
+    "name": "挂机练功房",
+    "aliases": [
+      "挂机练功房"
+    ],
+    "developer": null,
+    "publisher": null,
+    "official_url": "https://store.steampowered.com/app/5443930/",
+    "steam_app_id": 5443930,
+    "heat_grade": "B",
+    "heat_score": null,
+    "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+    "investment_relation": "无明确关联",
+    "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+    "discovered_at": "2026-12-26T13:56:14+08:00",
+    "heat_evidence": {
+      "review_count": null,
+      "positive_ratio": null,
+      "media_publishers": [],
+      "verified_sales": null,
+      "review_source": null,
+      "review_as_of": null,
+      "sales_source": null,
+      "components": {
+        "review_scale": 0,
+        "media_breadth": 0,
+        "verified_sales": 0
+      },
+      "missing": [
+        "verified_sales",
+        "review_count",
+        "media_coverage"
+      ]
+    }
+  },
+  {
+    "id": "steam-4598920",
+    "name": "辉石纪元",
+    "aliases": [
+      "辉石纪元"
+    ],
+    "developer": null,
+    "publisher": null,
+    "official_url": "https://store.steampowered.com/app/4598920/",
+    "steam_app_id": 4598920,
+    "heat_grade": "B",
+    "heat_score": null,
+    "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+    "investment_relation": "无明确关联",
+    "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+    "discovered_at": "2026-12-26T13:56:14+08:00",
+    "heat_evidence": {
+      "review_count": null,
+      "positive_ratio": null,
+      "media_publishers": [],
+      "verified_sales": null,
+      "review_source": null,
+      "review_as_of": null,
+      "sales_source": null,
+      "components": {
+        "review_scale": 0,
+        "media_breadth": 0,
+        "verified_sales": 0
+      },
+      "missing": [
+        "verified_sales",
+        "review_count",
+        "media_coverage"
+      ]
+    }
+  },
+  {
+    "id": "steam-5633730",
+    "name": "Montamon",
+    "aliases": [
+      "Montamon"
+    ],
+    "developer": null,
+    "publisher": null,
+    "official_url": "https://store.steampowered.com/app/5633730/",
+    "steam_app_id": 5633730,
+    "heat_grade": "B",
+    "heat_score": null,
+    "heat_basis": "启发式热度，非投资评级或预测概率；SSS 需销量、评价规模及多家媒体三类证据",
+    "investment_relation": "无明确关联",
+    "discovery_source": "https://store.steampowered.com/api/featuredcategories",
+    "discovered_at": "2026-12-26T13:56:14+08:00",
     "heat_evidence": {
       "review_count": null,
       "positive_ratio": null,
