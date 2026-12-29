@@ -1,5 +1,45 @@
 [
   {
+    "id": "e47b30f1e3b69ec01115",
+    "title": "Maglev Driver - Patch 1.6",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463773026",
+    "source": "Steam 官方公告",
+    "published_at": "2026-12-29T00:10:39+00:00",
+    "collected_at": "2026-12-29T15:11:17+08:00",
+    "game_ids": [
+      "steam-5507480"
+    ],
+    "category": "industry",
+    "summary": "The trains are now fitted with Linimo-inspired VVVF inverters, enjoy the sound :)Reworked braking system: regenerative when levitating, and friction with gear downSimulated brake reservoir pressure, with audible compressorRemodelled control desk with added detailsAdded rain, snow and wiper FX to the Z0 windshieldThe passenger trains now have a horn!Fixed lag after stopping at a platform, caused by shader compilationFixed a cause of uneven frame timingFixed an issue that could cause unintended Or",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "1473bcc7df5b370d6342",
+    "title": "Tabletop Simulator dev uses 'AI-assisted programming' but denies use of AI-generated art following community suspicions",
+    "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions",
+    "source": "PC Gamer",
+    "published_at": "2026-12-28T22:42:48+00:00",
+    "collected_at": "2026-12-29T15:11:21+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Berserk Games' AI statement attempts to address the community's biggest concerns about AI.",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
     "id": "994bdc58011b6466858d",
     "title": "In a year of great 80+ hour games, Creature Kitchen is bite-sized but plenty fulfilling",
     "url": "https://www.pcgamer.com/games/sim/in-a-year-of-great-80-hour-games-creature-kitchen-is-bite-sized-but-plenty-fulfilling",
@@ -2112,6 +2152,27 @@
     "summary_language": null
   },
   {
+    "id": "2470b5c4cbfd22344b0f",
+    "title": "Maglev Driver 1.5.3",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463753285",
+    "source": "Steam 官方公告",
+    "published_at": "2026-12-23T00:01:36+00:00",
+    "collected_at": "2026-12-29T15:11:17+08:00",
+    "game_ids": [
+      "steam-5507480"
+    ],
+    "category": "industry",
+    "summary": "New cars! The traffic has been completely remodelled with nine original Japanese-style vehicles.New vehicles: kei wagon, kei truck, kei van, hatchback, hybrid, works estate, minivan and taxi, plus a new saloon for you to drive in Race the ExpressReflective glass, detailed head and tail lights, and soft shadows under every carYellow plates for kei cars and green plates for taxisSmoother 115 km/h road out of Uenohara, and tidier junctions and footpathsThe race clock no longer changes size at 10 mi",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
     "id": "5cc6c10cffbb87438226",
     "title": "Inside Echoes of Spencer with Resident Evil Requiem’s producer, pre-orders live today",
     "url": "https://blog.playstation.com/2026/12/22/inside-echoes-of-spencer-with-resident-evil-requiems-producer-pre-orders-live-today",
@@ -3596,6 +3657,27 @@
     "summary_language": null
   },
   {
+    "id": "5be6e2680ff7341e156d",
+    "title": "AlterMage v 1.1.2 - Hotfix",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463742613",
+    "source": "Steam 官方公告",
+    "published_at": "2026-12-19T21:09:28+00:00",
+    "collected_at": "2026-12-29T15:11:15+08:00",
+    "game_ids": [
+      "steam-4085920"
+    ],
+    "category": "industry",
+    "summary": "Hey all! Apologies for the frequent updates, but I hate to leave players hanging while a critical bug exists that impacts their experience. This update resolves one such issue affecting the new Gauntlet challenge level, and includes some other minor fixes as well. If you face any issues yourself, please let me know via the forums, email, or social media, and I'll be happy to get them fixed as soon as possible. Cheers! Bug Fixes Fix to resolve some spells triggering infinite counterspell loops th",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
     "id": "5818dffc22ecdcea4d4d",
     "title": "Controller really fixin'?",
     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463742504",
@@ -4816,6 +4898,27 @@
       "仅使用公开订阅摘要，未存储网页全文"
     ],
     "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "c490f9b7951f03b0ddb2",
+    "title": "AlterMage v1.1 - The Gauntlet Update",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463732612",
+    "source": "Steam 官方公告",
+    "published_at": "2026-12-17T18:16:22+00:00",
+    "collected_at": "2026-12-29T15:11:15+08:00",
+    "game_ids": [
+      "steam-4085920"
+    ],
+    "category": "industry",
+    "summary": "Greetings friends! I am excited to announce the release of AlterMage v1.1! This update includes an all new Gauntlet challenge mode that allows high-level mages to put their combat skills to the test! Delve into the depths of the Citadel as you face increasingly harder waves of enemies to earn new equipment, greater potions, and unlimited memory cores! You can access the Gauntlet from a new set of doors in the Citadel once at least 1 of your Elements has reached level 20. Additionally, new game p",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
     "summary_status": "source_excerpt",
     "summary_language": null
   },
@@ -12060,6 +12163,27 @@
     "summary_language": null
   },
   {
+    "id": "46b3386739cbb592f041",
+    "title": "Maglev Driver 1.5.2",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137116414",
+    "source": "Steam 官方公告",
+    "published_at": "2026-12-10T22:06:51+00:00",
+    "collected_at": "2026-12-29T15:11:17+08:00",
+    "game_ids": [
+      "steam-5507480"
+    ],
+    "category": "industry",
+    "summary": "New achievement: The Human Drive (3 stars in Race the Express)World - Roads: New building types, 115 km/h bypasses and increased speed limitsRace the Express / Traffic Cam enhancementsCruise & Lane Keeping has been expanded and renamed AI Pilot (Supervised): it obeys traffic lights, navigates, indicates, and hands back to you with an alert if intervention is requiredAdditional ambient soundscapes in Race and Traffic CamFull day/night cycle with changing weather in Traffic Cam",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
     "id": "98a8a12950d35d04be22",
     "title": "Patch Notes for Dec 10",
     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137116307",
@@ -17386,6 +17510,27 @@
     "summary_language": null
   },
   {
+    "id": "ecfa83c9d622ec9c0372",
+    "title": "Maglev Driver v1.5.0",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567579537",
+    "source": "Steam 官方公告",
+    "published_at": "2026-12-04T19:11:42+00:00",
+    "collected_at": "2026-12-29T15:11:17+08:00",
+    "game_ids": [
+      "steam-5507480"
+    ],
+    "category": "industry",
+    "summary": "New mode, Race the Express: beat the maglev from Uenohara to Ogatayama by car. It's unlocked by the Master Driver achievement and comes with a sat-nav, cruise control, gamepad support and its own music. New achievement: Chase The Express. World: new traffic cars, supermarkets, signposted speed limits, and tidier junctions and tunnels. Fix: ATC signals no longer flicker when following another train in ATO.",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
     "id": "892cf7c579b279ed6845",
     "title": "Kins is compatible with Steam Deck!",
     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567579513",
@@ -21762,6 +21907,27 @@
     "summary_language": null
   },
   {
+    "id": "4ecb27ba36603d08fa1f",
+    "title": "Maglev Driver v1.4.0 - Environment and traffic polish",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853003855",
+    "source": "Steam 官方公告",
+    "published_at": "2026-12-01T15:15:21+00:00",
+    "collected_at": "2026-12-29T15:11:17+08:00",
+    "game_ids": [
+      "steam-5507480"
+    ],
+    "category": "industry",
+    "summary": "Fuller, higher quality trees Fully connected road network, with road tunnels through the hills Convenience stores and office/warehouse car parks Smarter traffic that no longer gets stuck Tidier junctions and assorted road network visual fixes",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
     "id": "908bdcf9351dbeb65d94",
     "title": "Skyblivion gets a delay-by-another-name as it announces it's 'officially locked in a release date' for 2027",
     "url": "https://www.pcgamer.com/games/the-elder-scrolls/skyblivion-gets-a-delay-by-another-name-as-it-announces-its-officially-locked-in-a-release-date-for-2027",
@@ -22847,160 +23013,6 @@
       "仅使用公开订阅摘要，未存储网页全文"
     ],
     "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "55a8c761d5b64b62026f",
-    "title": "PvE is finally coming back to Arc Raiders, but Embark still tries to manage expectations: 'We probably won't get everything right the first time'",
-    "url": "https://www.pcgamer.com/games/third-person-shooter/pve-is-finally-coming-back-to-arc-raiders-but-embark-still-tries-to-manage-expectations-we-probably-wont-get-everything-right-the-first-time",
-    "source": "PC Gamer",
-    "published_at": "2026-11-30T17:14:20+00:00",
-    "collected_at": "2026-12-01T06:44:46+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "You know what? I'll take it.",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "d0c424e2c2d55dc1ffdb",
-    "title": "Deus Ex: Invisible War's Xbox-y levels almost kicked its best part out of the game",
-    "url": "https://www.pcgamer.com/games/action/deus-ex-invisible-wars-xbox-y-levels-almost-kicked-its-best-part-out-of-the-game",
-    "source": "PC Gamer",
-    "published_at": "2026-11-30T17:06:49+00:00",
-    "collected_at": "2026-12-01T06:44:46+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Don't talk to me till I've had my Queequeg's.",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "06778db35b41f9f4eebe",
-    "title": "42.23.0 Pre-Release",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852999664",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-30T16:40:06+00:00",
-    "collected_at": "2026-12-12T10:39:09+08:00",
-    "game_ids": [],
-    "category": "release",
-    "summary": "We’re rolling out another update for our Pre-Release branch today, a little earlier than we might usually, because it changes how and where mods can save data. This is an important (but necessary) change that will impact some mods, so we want to give modders ample time to update before we push the update to our Stable branch. Attention, Modders! With this update we are introducing ModStorage, giving each mod its own dedicated space for file storage. By using getModStorage(), mods can now read an",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "2bc51075e717f00366a3",
-    "title": "Attack on Titan 3 demo launches December 1",
-    "url": "https://www.gematsu.com/2026/11/attack-on-titan-3-demo-launches-december-1",
-    "source": "Gematsu",
-    "published_at": "2026-11-30T16:35:26+00:00",
-    "collected_at": "2026-12-01T06:44:45+08:00",
-    "game_ids": [],
-    "category": "demo",
-    "summary": "A demo for publisher Koei Tecmo and developer Omega Force&#8217;s Attack on Titan 3 will &hellip;",
-    "verification_status": "reported",
-    "credibility_score": 80,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "2cfa5f3ea411a9324cfa",
-    "title": "Controller support and 11 new languages (v1.1.0 UPDATE)",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852999625",
-    "source": "Steam 官方公告",
-    "published_at": "2026-11-30T16:31:03+00:00",
-    "collected_at": "2026-12-14T11:55:55+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Hi everyone,Our first big post-launch update is here! Controller support was one of the most requested features by the community, so we've added it in this update.We have also added 11 new interface languages:FrenchItalianGermanSpanishJapanesePortuguesePortuguese (Brazil)RussianSimplified ChineseTraditional ChineseKoreanThanks everyone for playing and sharing your feedback since launch! If you run into any controller issues or find a translation that could be improved, please let us know!Happy m",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "d7bf919ea2103b7f54d5",
-    "title": "Devolver Direct: Volvy’s Game Factory set for December 3",
-    "url": "https://www.gematsu.com/2026/11/devolver-direct-volvys-game-factory-set-for-december-3",
-    "source": "Gematsu",
-    "published_at": "2026-11-30T16:11:15+00:00",
-    "collected_at": "2026-12-01T06:44:45+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Devolver Digital will host Devolver Direct: Volvy&#8217;s Game Factory on December 3 at 2:00 p.m. &hellip;",
-    "verification_status": "reported",
-    "credibility_score": 80,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "d0bf2622788baf305a03",
-    "title": "Warhammer 40,000: Dawn of War 4 review – The best RTS since StarCraft 2",
-    "url": "https://www.pcgamer.com/games/rts/warhammer-40-000-dawn-of-war-4-review",
-    "source": "PC Gamer",
-    "published_at": "2026-11-30T16:00:00+00:00",
-    "collected_at": "2026-12-01T06:44:46+08:00",
-    "game_ids": [
-      "steam-648800"
-    ],
-    "category": "industry",
-    "summary": "King Art's four-way war is sublime.",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "5e802e73444a538b4b8a",
-    "title": "Where Winds Meet’s Jiangnan expansion launches Dec 25",
-    "url": "https://blog.playstation.com/2026/11/30/where-winds-meets-jiangnan-expansion-launches-dec-25",
-    "source": "PlayStation Blog",
-    "published_at": "2026-11-30T15:00:58+00:00",
-    "collected_at": "2026-12-01T06:44:45+08:00",
-    "game_ids": [],
-    "category": "release",
-    "summary": "Hello, PlayStation players! Today, we’re thrilled to share a first look at Jiangnan, the largest expansion for Where Winds Meet since launch. Opening its gates on December 25 with its first gateway, Hangzhou, Jiangnan invites you into an “Eastern Venice”-style living metropolis built on water &#8211; a world as poetic as it is unpredictable. Before [&#8230;]",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
     "summary_status": "source_excerpt",
     "summary_language": null
   }
