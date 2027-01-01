@@ -5008,11 +5008,12 @@
     "signal_date": "2027-01-01",
     "etf_code": "516770",
     "data_cutoff_time": "2026-12-31T15:00:00+08:00",
-    "signal": "数据不足，暂停判断",
-    "signal_score": null,
+    "signal": "观察等待",
+    "signal_score": 0.0,
     "confidence_basis": "启发式规则，尚未经足够样本的独立验证；评分不是上涨概率",
     "reasons": [
-      "未核验最近应完成的交易日，无法确认行情是否已补齐；暂停操作判断"
+      "未同时满足已确认催化剂、趋势及受益关联条件",
+      "无个人持仓信息，不假设持有状态"
     ],
     "risks": [
       "事件热度不等于 ETF 成分股盈利",
@@ -5028,18 +5029,19 @@
       "prices:516770:2026-12-31"
     ],
     "score_breakdown": [],
-    "price_age_days": null,
-    "recorded_at": "2027-01-01T01:23:46+08:00"
+    "price_age_days": 1,
+    "recorded_at": "2027-01-01T10:59:58+08:00"
   },
   {
     "signal_date": "2027-01-01",
     "etf_code": "159869",
     "data_cutoff_time": "2026-12-31T15:00:00+08:00",
-    "signal": "数据不足，暂停判断",
-    "signal_score": null,
+    "signal": "观察等待",
+    "signal_score": 0.0,
     "confidence_basis": "启发式规则，尚未经足够样本的独立验证；评分不是上涨概率",
     "reasons": [
-      "未核验最近应完成的交易日，无法确认行情是否已补齐；暂停操作判断"
+      "未同时满足已确认催化剂、趋势及受益关联条件",
+      "无个人持仓信息，不假设持有状态"
     ],
     "risks": [
       "事件热度不等于 ETF 成分股盈利",
@@ -5055,18 +5057,19 @@
       "prices:159869:2026-12-31"
     ],
     "score_breakdown": [],
-    "price_age_days": null,
-    "recorded_at": "2027-01-01T01:23:46+08:00"
+    "price_age_days": 1,
+    "recorded_at": "2027-01-01T10:59:58+08:00"
   },
   {
     "signal_date": "2027-01-01",
     "etf_code": "516010",
     "data_cutoff_time": "2026-12-31T15:00:00+08:00",
-    "signal": "数据不足，暂停判断",
-    "signal_score": null,
+    "signal": "观察等待",
+    "signal_score": 0.0,
     "confidence_basis": "启发式规则，尚未经足够样本的独立验证；评分不是上涨概率",
     "reasons": [
-      "未核验最近应完成的交易日，无法确认行情是否已补齐；暂停操作判断"
+      "未同时满足已确认催化剂、趋势及受益关联条件",
+      "无个人持仓信息，不假设持有状态"
     ],
     "risks": [
       "事件热度不等于 ETF 成分股盈利",
@@ -5082,7 +5085,7 @@
       "prices:516010:2026-12-31"
     ],
     "score_breakdown": [],
-    "price_age_days": null,
-    "recorded_at": "2027-01-01T01:23:46+08:00"
+    "price_age_days": 1,
+    "recorded_at": "2027-01-01T10:59:58+08:00"
   }
 ]

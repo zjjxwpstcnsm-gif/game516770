@@ -9039,24 +9039,37 @@
     "limitation": "披露期持仓快照，非实时权重；公告时间缺失，不用于历史时点策略；披露可能仅前十大",
     "error": "ValueError"
   },
-  "calendar_verified": false,
+  "calendar_verified": true,
   "calendar": {
-    "status": "unavailable",
-    "verified": false,
-    "expected_last_session": null,
+    "status": "verified",
+    "verified": true,
+    "expected_last_session": "2026-12-31",
     "source_url": "https://www.sse.com.cn/disclosure/announcement/general/c/c_20251222_10802507.shtml",
-    "reason": "仅核验 2026 年官方休市表，其他年份暂停判断"
+    "coverage_year": 2026,
+    "coverage_years": [
+      2026,
+      2027
+    ],
+    "source_urls": [
+      "https://www.sse.com.cn/disclosure/announcement/general/c/c_20251222_10802507.shtml",
+      "https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20261224_10842072.shtml"
+    ],
+    "published_date": "2025-12-22",
+    "verified_date": "2026-11-02",
+    "timezone": "Asia/Shanghai",
+    "session_close": "15:00",
+    "limitation": "按已公布全年休市表；临时停市需另外核验，超出已核验年份暂停判断"
   },
-  "benchmark_verified": false,
+  "benchmark_verified": true,
   "benchmark": {
-    "status": "historical_snapshot",
+    "status": "ok",
     "code": "000300",
     "name": "沪深300指数",
     "price_type": "index_close",
     "source": "Sina",
     "source_url": "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_data=/CN_MarketDataService.getKLineData",
     "adjustment": "price_index_not_total_return",
-    "as_of": "2026-12-29",
+    "as_of": "2026-12-31",
     "prices": [
       {
         "date": "2023-01-03",
@@ -12925,10 +12938,17 @@
       {
         "date": "2026-12-29",
         "close": 3912.007
+      },
+      {
+        "date": "2026-12-30",
+        "close": 3950.52
+      },
+      {
+        "date": "2026-12-31",
+        "close": 3985.797
       }
     ],
-    "limitation": "宽基市场对照，并非 ETF 跟踪的动漫游戏指数；指数价格收益不含股息",
-    "error": "IndexError"
+    "limitation": "宽基市场对照，并非 ETF 跟踪的动漫游戏指数；指数价格收益不含股息"
   },
   "direct_relation_verified": false
 }
