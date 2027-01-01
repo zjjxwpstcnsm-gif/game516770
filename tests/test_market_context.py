@@ -9,7 +9,7 @@ def test_national_day_calendar():
 def test_calendar_utc_and_unknown_year():
     assert calendar_context('2026-11-02T06:59:00+00:00')['expected_last_session']=='2026-10-30'
     assert calendar_context('2026-11-02T07:00:00+00:00')['expected_last_session']=='2026-11-02'
-    assert not calendar_context('2027-01-04T17:00:00+08:00')['verified']
+    assert not calendar_context('2028-01-04T17:00:00+08:00')['verified']
     with pytest.raises(ValueError):calendar_context('2026-11-02T17:00:00')
 
 def test_benchmark_rejects_inflight_and_invalid():
@@ -45,3 +45,35 @@ def test_source_failure_is_missing_not_fake_zero():
         def get(self,*a,**kw):raise RuntimeError('failure')
     assert collect_holdings(HTTP(),'516770','2026-11-02T17:00:00+08:00')['holdings']==[]
     assert collect_benchmark(HTTP(),'2026-11-02T17:00:00+08:00')['as_of'] is None
+
+
+@pytest.mark.parametrize('as_of,session',[
+    ('2027-01-01T01:24:25+08:00','2026-12-31'),
+    ('2026-12-31T17:24:25+00:00','2026-12-31'),
+    ('2027-01-03T17:00:00+08:00','2026-12-31'),
+    ('2027-01-04T14:59:59+08:00','2026-12-31'),
+    ('2027-01-04T15:00:00+08:00','2027-01-04'),
+    ('2027-02-14T18:00:00+08:00','2027-02-04'),
+    ('2027-02-15T15:00:00+08:00','2027-02-15'),
+    ('2027-04-05T17:00:00+08:00','2027-04-02'),
+    ('2027-05-05T17:00:00+08:00','2027-04-30'),
+    ('2027-06-09T17:00:00+08:00','2027-06-08'),
+    ('2027-09-15T17:00:00+08:00','2027-09-14'),
+    ('2027-10-07T17:00:00+08:00','2027-09-30'),
+    ('2027-10-08T15:00:00+08:00','2027-10-08'),
+])
+def test_2027_official_calendar(as_of,session):
+    result=calendar_context(as_of)
+    assert result['verified'] and result['expected_last_session']==session
+
+def test_cross_year_provenance_and_unsupported_year():
+    result=calendar_context('2027-01-01T01:24:25+08:00')
+    assert result['coverage_years']==[2026,2027]
+    assert len(result['source_urls'])==2
+    assert calendar_context('2026-01-01T17:00:00+08:00')['verified'] is False
+    assert calendar_context('2028-01-01T17:00:00+08:00')['verified'] is False
+
+def test_jan_four_benchmark_excludes_inflight_data():
+    text='f([{"day":"2026-12-31","close":"2"},{"day":"2027-01-04","close":"3"}])'
+    assert parse_benchmark(text,'2027-01-04T14:59:59+08:00')[-1]['date']=='2026-12-31'
+    assert parse_benchmark(text,'2027-01-04T15:00:00+08:00')[-1]['date']=='2027-01-04'
