@@ -1,15 +1,15 @@
 {
   "status": "partial_failure",
-  "generated_at": "2027-01-01T14:58:33+08:00",
+  "generated_at": "2027-01-02T01:38:08+08:00",
   "last_success_at": null,
-  "last_partial_success_at": "2027-01-01T14:58:33+08:00",
+  "last_partial_success_at": "2027-01-02T01:38:08+08:00",
   "source_status": [
     {
       "id": "steam_discovery",
       "name": "Steam 动态游戏发现",
       "status": "ok",
       "records": 23,
-      "checked_at": "2027-01-01T14:57:52+08:00",
+      "checked_at": "2027-01-02T01:37:27+08:00",
       "url": "https://store.steampowered.com/api/featuredcategories",
       "error": null
     },
@@ -17,8 +17,8 @@
       "id": "steam_news",
       "name": "Steam 官方公告",
       "status": "ok",
-      "checked_at": "2027-01-01T14:58:06+08:00",
-      "records": 47,
+      "checked_at": "2027-01-02T01:37:42+08:00",
+      "records": 57,
       "url": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/",
       "error": null
     },
@@ -26,7 +26,7 @@
       "id": "playstation",
       "name": "PlayStation Blog",
       "status": "ok",
-      "checked_at": "2027-01-01T14:58:07+08:00",
+      "checked_at": "2027-01-02T01:37:42+08:00",
       "records": 10,
       "url": "https://blog.playstation.com/feed/",
       "error": null
@@ -35,7 +35,7 @@
       "id": "gematsu",
       "name": "Gematsu",
       "status": "ok",
-      "checked_at": "2027-01-01T14:58:07+08:00",
+      "checked_at": "2027-01-02T01:37:42+08:00",
       "records": 20,
       "url": "https://www.gematsu.com/feed",
       "error": null
@@ -44,7 +44,7 @@
       "id": "pcgamer",
       "name": "PC Gamer",
       "status": "ok",
-      "checked_at": "2027-01-01T14:58:08+08:00",
+      "checked_at": "2027-01-02T01:37:43+08:00",
       "records": 40,
       "url": "https://www.pcgamer.com/rss/",
       "error": null
@@ -53,7 +53,7 @@
       "id": "steam_details_2358720",
       "name": "黑神话：悟空 官方日期",
       "status": "ok",
-      "checked_at": "2027-01-01T14:57:52+08:00",
+      "checked_at": "2027-01-02T01:37:27+08:00",
       "records": 1,
       "url": "https://store.steampowered.com/app/2358720/",
       "error": null
@@ -62,142 +62,142 @@
       "id": "steam_reviews_2358720",
       "name": "黑神话：悟空 评价数据",
       "status": "error",
-      "checked_at": "2027-01-01T14:57:52+08:00",
+      "checked_at": "2027-01-02T01:37:27+08:00",
       "records": 0,
       "url": "https://store.steampowered.com/appreviews/2358720",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_5125720",
-      "name": "Tearable Choices 官方日期",
+      "id": "steam_details_1144800",
+      "name": "Drop In - VR F2P 官方日期",
       "status": "ok",
-      "checked_at": "2027-01-01T14:57:52+08:00",
+      "checked_at": "2027-01-02T01:37:27+08:00",
       "records": 1,
-      "url": "https://store.steampowered.com/app/5125720/",
+      "url": "https://store.steampowered.com/app/1144800/",
       "error": null
     },
     {
-      "id": "steam_reviews_5125720",
-      "name": "Tearable Choices 评价数据",
+      "id": "steam_reviews_1144800",
+      "name": "Drop In - VR F2P 评价数据",
       "status": "error",
-      "checked_at": "2027-01-01T14:57:52+08:00",
+      "checked_at": "2027-01-02T01:37:27+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/5125720",
+      "url": "https://store.steampowered.com/appreviews/1144800",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_5605650",
-      "name": "Sculptors 官方日期",
+      "id": "steam_details_5633260",
+      "name": "Solitaire After Dark 官方日期",
       "status": "ok",
-      "checked_at": "2027-01-01T14:57:52+08:00",
+      "checked_at": "2027-01-02T01:37:27+08:00",
       "records": 1,
-      "url": "https://store.steampowered.com/app/5605650/",
+      "url": "https://store.steampowered.com/app/5633260/",
       "error": null
     },
     {
-      "id": "steam_reviews_5605650",
-      "name": "Sculptors 评价数据",
+      "id": "steam_reviews_5633260",
+      "name": "Solitaire After Dark 评价数据",
       "status": "error",
-      "checked_at": "2027-01-01T14:57:52+08:00",
+      "checked_at": "2027-01-02T01:37:27+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/5605650",
+      "url": "https://store.steampowered.com/appreviews/5633260",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_5571490",
-      "name": "SUBJECT_53 官方日期",
+      "id": "steam_details_4239590",
+      "name": "剑客物语 官方日期",
       "status": "ok",
-      "checked_at": "2027-01-01T14:57:52+08:00",
+      "checked_at": "2027-01-02T01:37:27+08:00",
       "records": 1,
-      "url": "https://store.steampowered.com/app/5571490/",
+      "url": "https://store.steampowered.com/app/4239590/",
       "error": null
     },
     {
-      "id": "steam_reviews_5571490",
-      "name": "SUBJECT_53 评价数据",
+      "id": "steam_reviews_4239590",
+      "name": "剑客物语 评价数据",
       "status": "error",
-      "checked_at": "2027-01-01T14:57:52+08:00",
+      "checked_at": "2027-01-02T01:37:27+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/5571490",
+      "url": "https://store.steampowered.com/appreviews/4239590",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_5734740",
-      "name": "ALL PASSENGERS BUCKLE UP Demo 官方日期",
-      "status": "error",
-      "checked_at": "2027-01-01T14:57:52+08:00",
-      "records": 0,
-      "url": "https://store.steampowered.com/app/5734740/",
-      "error": "ValueError"
-    },
-    {
-      "id": "steam_reviews_5734740",
-      "name": "ALL PASSENGERS BUCKLE UP Demo 评价数据",
-      "status": "error",
-      "checked_at": "2027-01-01T14:57:52+08:00",
-      "records": 0,
-      "url": "https://store.steampowered.com/appreviews/5734740",
-      "error": "JSONDecodeError"
-    },
-    {
-      "id": "steam_details_4911820",
-      "name": "Fabulous Fool Demo 官方日期",
-      "status": "error",
-      "checked_at": "2027-01-01T14:57:52+08:00",
-      "records": 0,
-      "url": "https://store.steampowered.com/app/4911820/",
-      "error": "ValueError"
-    },
-    {
-      "id": "steam_reviews_4911820",
-      "name": "Fabulous Fool Demo 评价数据",
-      "status": "error",
-      "checked_at": "2027-01-01T14:57:52+08:00",
-      "records": 0,
-      "url": "https://store.steampowered.com/appreviews/4911820",
-      "error": "JSONDecodeError"
-    },
-    {
-      "id": "steam_details_1478500",
-      "name": "Big Walk 官方日期",
+      "id": "steam_details_5212790",
+      "name": "BATTLE SHRIMP 官方日期",
       "status": "ok",
-      "checked_at": "2027-01-01T14:57:52+08:00",
+      "checked_at": "2027-01-02T01:37:27+08:00",
       "records": 1,
-      "url": "https://store.steampowered.com/app/1478500/",
+      "url": "https://store.steampowered.com/app/5212790/",
       "error": null
     },
     {
-      "id": "steam_reviews_1478500",
-      "name": "Big Walk 评价数据",
+      "id": "steam_reviews_5212790",
+      "name": "BATTLE SHRIMP 评价数据",
       "status": "error",
-      "checked_at": "2027-01-01T14:57:52+08:00",
+      "checked_at": "2027-01-02T01:37:27+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/1478500",
+      "url": "https://store.steampowered.com/appreviews/5212790",
       "error": "JSONDecodeError"
     },
     {
-      "id": "steam_details_5589670",
-      "name": "Stuck On Me 官方日期",
+      "id": "steam_details_780270",
+      "name": "Brimstone Brawlers - Early Access 官方日期",
       "status": "ok",
-      "checked_at": "2027-01-01T14:57:52+08:00",
+      "checked_at": "2027-01-02T01:37:27+08:00",
       "records": 1,
-      "url": "https://store.steampowered.com/app/5589670/",
+      "url": "https://store.steampowered.com/app/780270/",
       "error": null
     },
     {
-      "id": "steam_reviews_5589670",
-      "name": "Stuck On Me 评价数据",
+      "id": "steam_reviews_780270",
+      "name": "Brimstone Brawlers - Early Access 评价数据",
       "status": "error",
-      "checked_at": "2027-01-01T14:57:52+08:00",
+      "checked_at": "2027-01-02T01:37:27+08:00",
       "records": 0,
-      "url": "https://store.steampowered.com/appreviews/5589670",
+      "url": "https://store.steampowered.com/appreviews/780270",
+      "error": "JSONDecodeError"
+    },
+    {
+      "id": "steam_details_5765340",
+      "name": "Krampus: A Christmas Horror 官方日期",
+      "status": "ok",
+      "checked_at": "2027-01-02T01:37:27+08:00",
+      "records": 1,
+      "url": "https://store.steampowered.com/app/5765340/",
+      "error": null
+    },
+    {
+      "id": "steam_reviews_5765340",
+      "name": "Krampus: A Christmas Horror 评价数据",
+      "status": "error",
+      "checked_at": "2027-01-02T01:37:27+08:00",
+      "records": 0,
+      "url": "https://store.steampowered.com/appreviews/5765340",
+      "error": "JSONDecodeError"
+    },
+    {
+      "id": "steam_details_4128730",
+      "name": "无尽勇者冒险 官方日期",
+      "status": "ok",
+      "checked_at": "2027-01-02T01:37:27+08:00",
+      "records": 1,
+      "url": "https://store.steampowered.com/app/4128730/",
+      "error": null
+    },
+    {
+      "id": "steam_reviews_4128730",
+      "name": "无尽勇者冒险 评价数据",
+      "status": "error",
+      "checked_at": "2027-01-02T01:37:27+08:00",
+      "records": 0,
+      "url": "https://store.steampowered.com/appreviews/4128730",
       "error": "JSONDecodeError"
     },
     {
       "id": "benchmark",
       "name": "沪深300市场对照",
       "status": "ok",
-      "checked_at": "2027-01-01T14:58:25+08:00",
+      "checked_at": "2027-01-02T01:38:01+08:00",
       "records": 969,
       "url": "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_data=/CN_MarketDataService.getKLineData",
       "error": null
@@ -206,7 +206,7 @@
       "id": "holdings_516770",
       "name": "游戏ETF华泰柏瑞持仓",
       "status": "error",
-      "checked_at": "2027-01-01T14:58:28+08:00",
+      "checked_at": "2027-01-02T01:38:05+08:00",
       "records": 15,
       "url": "https://fundf10.eastmoney.com/ccmx_516770.html",
       "error": "ValueError"
@@ -215,7 +215,7 @@
       "id": "prices_516770",
       "name": "游戏ETF华泰柏瑞行情",
       "status": "ok",
-      "checked_at": "2027-01-01T14:57:52+08:00",
+      "checked_at": "2027-01-02T01:37:27+08:00",
       "records": 969,
       "url": "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_data=/CN_MarketDataService.getKLineData?symbol=sh516770&scale=240&ma=no&datalen=1023",
       "error": "Eastmoney: RemoteProtocolError"
@@ -224,7 +224,7 @@
       "id": "holdings_159869",
       "name": "游戏ETF华夏持仓",
       "status": "error",
-      "checked_at": "2027-01-01T14:58:31+08:00",
+      "checked_at": "2027-01-02T01:38:06+08:00",
       "records": 10,
       "url": "https://fundf10.eastmoney.com/ccmx_159869.html",
       "error": "ValueError"
@@ -233,7 +233,7 @@
       "id": "prices_159869",
       "name": "游戏ETF华夏行情",
       "status": "ok",
-      "checked_at": "2027-01-01T14:57:52+08:00",
+      "checked_at": "2027-01-02T01:37:27+08:00",
       "records": 969,
       "url": "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_data=/CN_MarketDataService.getKLineData?symbol=sz159869&scale=240&ma=no&datalen=1023",
       "error": "Eastmoney: RemoteProtocolError"
@@ -242,7 +242,7 @@
       "id": "holdings_516010",
       "name": "游戏ETF国泰持仓",
       "status": "error",
-      "checked_at": "2027-01-01T14:58:33+08:00",
+      "checked_at": "2027-01-02T01:38:08+08:00",
       "records": 28,
       "url": "https://fundf10.eastmoney.com/ccmx_516010.html",
       "error": "ValueError"
@@ -251,7 +251,7 @@
       "id": "prices_516010",
       "name": "游戏ETF国泰行情",
       "status": "ok",
-      "checked_at": "2027-01-01T14:57:52+08:00",
+      "checked_at": "2027-01-02T01:37:27+08:00",
       "records": 969,
       "url": "https://quotes.sina.cn/cn/api/jsonp_v2.php/var%20_data=/CN_MarketDataService.getKLineData?symbol=sh516010&scale=240&ma=no&datalen=1023",
       "error": "Eastmoney: RemoteProtocolError"
@@ -274,6 +274,6 @@
   "latest_market_date": "2026-12-31",
   "market_calendar_status": "已核验 2026、2027 年上交所休市表；缺失应完成交易日行情时暂停判断",
   "build_status": "production_build_passed",
-  "build_commit": "32bff1635a863195e76a13d779273f77292fadc7",
-  "build_run_url": "https://github.com/zjjxwpstcnsm-gif/game516770/actions/runs/53103702576"
+  "build_commit": "7acb32396ecfeb3c14e6678a93e87350a5855cf1",
+  "build_run_url": "https://github.com/zjjxwpstcnsm-gif/game516770/actions/runs/53174371905"
 }
