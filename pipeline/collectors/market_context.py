@@ -12,22 +12,34 @@ CALENDAR_SOURCE = 'https://www.sse.com.cn/disclosure/announcement/general/c/c_20
 # Manually verified official 2026 notice, not a weekday-only calendar approximation.
 HOLIDAY_RANGES_2026 = [('01-01','01-03'),('02-15','02-23'),('04-04','04-06'),('05-01','05-05'),('06-19','06-21'),('09-25','09-27'),('10-01','10-07')]
 
+# SSE official 2027 closure table, verified on 2027-01-01 Shanghai time.
+CALENDAR_SOURCE_2027 = 'https://www.sse.com.cn/disclosure/dealinstruc/closed/c/c_20261224_10842072.shtml'
+HOLIDAY_RANGES_2027 = [('01-01','01-03'),('02-05','02-13'),('04-03','04-05'),('05-01','05-05'),('06-09','06-09'),('09-15','09-15'),('10-01','10-07')]
+CALENDARS = {
+    2026: (HOLIDAY_RANGES_2026, CALENDAR_SOURCE, '2025-12-22', '2026-11-02'),
+    2027: (HOLIDAY_RANGES_2027, CALENDAR_SOURCE_2027, '2026-12-24', '2027-01-01'),
+}
+
 def calendar_context(as_of):
     dt = datetime.fromisoformat(as_of.replace('Z','+00:00')) if isinstance(as_of,str) else as_of
     if dt.tzinfo is None: raise ValueError('aware as_of required')
     dt=dt.astimezone(SH)
-    if dt.year != 2026:
-        return {'status':'unavailable','verified':False,'expected_last_session':None,'source_url':CALENDAR_SOURCE,'reason':'仅核验 2026 年官方休市表，其他年份暂停判断'}
-    holidays=set()
-    for a,b in HOLIDAY_RANGES_2026:
-        d=date.fromisoformat('2026-'+a);end=date.fromisoformat('2026-'+b)
-        while d<=end: holidays.add(d);d+=timedelta(days=1)
+    if dt.year not in CALENDARS:
+        return {'status':'unavailable','verified':False,'expected_last_session':None,'source_url':None,'reason':f'{dt.year} 年官方休市表尚未核验，暂停判断'}
+    checked={dt.year}
     candidate=dt.date()
     if dt.time()<time(15,0):candidate-=timedelta(days=1)
-    while candidate.weekday()>=5 or candidate in holidays:candidate-=timedelta(days=1)
-    if candidate.year!=2026:
-        return {'status':'unavailable','verified':False,'expected_last_session':None,'source_url':CALENDAR_SOURCE,'reason':'上一个交易日超出已核验年份'}
-    return {'status':'verified','verified':True,'expected_last_session':candidate.isoformat(),'source_url':CALENDAR_SOURCE,'coverage_year':2026,'published_date':'2025-12-22','verified_date':'2026-11-02','timezone':'Asia/Shanghai','session_close':'15:00','limitation':'按已公布全年休市表；临时停市需另外核验，跨年自动暂停'}
+    while True:
+        if candidate.year not in CALENDARS:
+            return {'status':'unavailable','verified':False,'expected_last_session':None,'source_url':CALENDARS[dt.year][1],'reason':'上一个交易日超出已核验年份'}
+        checked.add(candidate.year)
+        ranges=CALENDARS[candidate.year][0]
+        closed=any(date.fromisoformat(f'{candidate.year}-{a}')<=candidate<=date.fromisoformat(f'{candidate.year}-{b}') for a,b in ranges)
+        if candidate.weekday()<5 and not closed:
+            break
+        candidate-=timedelta(days=1)
+    _,source,published,verified=CALENDARS[candidate.year]
+    return {'status':'verified','verified':True,'expected_last_session':candidate.isoformat(),'source_url':source,'coverage_year':candidate.year,'coverage_years':sorted(checked),'source_urls':[CALENDARS[y][1] for y in sorted(checked)],'published_date':published,'verified_date':verified,'timezone':'Asia/Shanghai','session_close':'15:00','limitation':'按已公布全年休市表；临时停市需另外核验，超出已核验年份暂停判断'}
 
 def parse_benchmark(text,as_of):
     start=text.find('[');end=text.rfind(']')
