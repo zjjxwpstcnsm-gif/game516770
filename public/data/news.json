@@ -1,5 +1,43 @@
 [
   {
+    "id": "571754627967cc27608c",
+    "title": "What we expect to see at CES 2027 – from next-gen Intel and AMD CPUs to stunning new OLED gaming monitors, I'm off to Vegas to cover the lot",
+    "url": "https://www.pcgamer.com/hardware/what-we-expect-to-see-at-ces-2027-from-next-gen-intel-and-amd-cpus-to-stunning-new-oled-gaming-monitors-im-off-to-vegas-to-cover-the-lot",
+    "source": "PC Gamer",
+    "published_at": "2027-01-01T18:00:00+00:00",
+    "collected_at": "2027-01-02T14:22:14+08:00",
+    "game_ids": [],
+    "category": "industry",
+    "summary": "Place your bets.",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "8a678b2ae679069278c2",
+    "title": "It's happening! Skyblivion finally has a release date",
+    "url": "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date",
+    "source": "PC Gamer",
+    "published_at": "2027-01-01T17:50:25+00:00",
+    "collected_at": "2027-01-02T14:22:14+08:00",
+    "game_ids": [],
+    "category": "release",
+    "summary": "And since it's Skyblivion, there's also over 30 minutes of new footage to gawk at.",
+    "verification_status": "reported",
+    "credibility_score": 75,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
     "id": "8adea28ffe5e0c8c9c90",
     "title": "14 most-wanted PS5 games of early 2027",
     "url": "https://blog.playstation.com/2027/01/01/14-most-wanted-ps5-games-of-early-2027",
@@ -509,6 +547,27 @@
       "仅使用公开订阅摘要，未存储网页全文"
     ],
     "source_type": "media",
+    "summary_status": "source_excerpt",
+    "summary_language": null
+  },
+  {
+    "id": "9c2a6ee37b66ed9093db",
+    "title": "Picrand v1.22 Update",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463777586",
+    "source": "Steam 官方公告",
+    "published_at": "2026-12-30T10:15:31+00:00",
+    "collected_at": "2027-01-02T14:22:08+08:00",
+    "game_ids": [
+      "steam-5013580"
+    ],
+    "category": "industry",
+    "summary": "Picrand v1.22 UpdateThis update introduces Smart Tag Categories and Favorites, Series Tags, Multi-Tag Temporary Galleries, XML/XMP Metadata Import and Export, PDF and Krita Project Previews, and GPU acceleration for additional semantic search models.We've focused on addressing your feedback about managing large numbers of tags, finding specific tags, and organizing your reference collections more efficiently. Thank you all for your continued suggestions and feedback!New FeaturesSmart Tag Categor",
+    "verification_status": "verified",
+    "credibility_score": 95,
+    "limitations": [
+      "仅使用公开订阅摘要，未存储网页全文"
+    ],
+    "source_type": "official",
     "summary_status": "source_excerpt",
     "summary_language": null
   },
@@ -22985,63 +23044,6 @@
       "仅使用公开订阅摘要，未存储网页全文"
     ],
     "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "e711f218d4dc1a543f96",
-    "title": "Hotfix 1.2.06: World map, a crash fix and what's next",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567570373",
-    "source": "Steam 官方公告",
-    "published_at": "2026-12-02T21:18:51+00:00",
-    "collected_at": "2026-12-25T14:03:23+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Online co-op: everyone needs version 1.2.06 to play together. Steam updates the game by itself. Crash fix Fixed a crash that could hit right after a quest step and then every time that world loaded. Those worlds load normally again. World map Press M by day and a map of your world unrolls. It's drawn from the world itself, so every path, pond, tree and house sits where it stands outside. Places you've discovered are on it with their names: lanterns, dungeons, goblin tunnels, wonders and the hidd",
-    "verification_status": "verified",
-    "credibility_score": 95,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "official",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "ffa6bec75de793470aff",
-    "title": "Rockstar co-founder Dan Houser's new GTA-like game is in 'full-scale development'",
-    "url": "https://www.pcgamer.com/games/action/rockstar-co-founder-dan-housers-new-gta-like-game-is-in-full-scale-development",
-    "source": "PC Gamer",
-    "published_at": "2026-12-02T21:13:12+00:00",
-    "collected_at": "2026-12-03T05:37:13+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "The former Rockstar head writer is developing his own satirical open world adventure.",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
-    "summary_status": "source_excerpt",
-    "summary_language": null
-  },
-  {
-    "id": "896684ed4c1cfaca87b3",
-    "title": "Bungie finally adds safe pockets to Marathon's extraction mode, but only if you play Rook",
-    "url": "https://www.pcgamer.com/games/fps/bungie-finally-adds-safe-pockets-to-marathons-extraction-mode-but-only-if-you-play-rook",
-    "source": "PC Gamer",
-    "published_at": "2026-12-02T20:30:15+00:00",
-    "collected_at": "2026-12-03T05:37:13+08:00",
-    "game_ids": [],
-    "category": "industry",
-    "summary": "Extraction will \"still be the fastest way to get rich\" in Marathon after Symbiosis update.",
-    "verification_status": "reported",
-    "credibility_score": 75,
-    "limitations": [
-      "仅使用公开订阅摘要，未存储网页全文"
-    ],
-    "source_type": "media",
     "summary_status": "source_excerpt",
     "summary_language": null
   }
